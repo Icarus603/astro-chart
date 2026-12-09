@@ -47,6 +47,8 @@ class AiChat {
   preparingId = $state<string | null>(null);
   runningId = $state<string | null>(null);
   loaded = false;
+  /** 舊對話讀完之後才允許寫檔，避免用空陣列蓋掉硬碟上的紀錄 */
+  private ready = false;
   private cancel: (() => void) | null = null;
   private saveTimer: ReturnType<typeof setTimeout> | null = null;
 
@@ -71,14 +73,28 @@ class AiChat {
     // 上次中途被關掉的回答不留空泡泡
     for (const c of this.convs) while (c.messages.at(-1)?.role === "ai" && !c.messages.at(-1)!.text && !c.messages.at(-1)!.error) c.messages.pop();
     if (!this.currentId) this.currentId = this.convs[0]?.id ?? null;
+    this.ready = true;
+    // 視窗關閉或切到背景時，把還沒寫的內容寫掉
+    window.addEventListener("pagehide", () => void this.flush());
+    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") void this.flush(); });
   }
 
-  private save() {
+  private async flush() {
+    if (this.saveTimer) { clearTimeout(this.saveTimer); this.saveTimer = null; }
+    if (!this.ready) return;
+    const data = $state.snapshot(this.convs).filter((c) => c.messages.length > 0);
+    try {
+      await api.saveData(FILE, JSON.stringify(data));
+    } catch (e) {
+      app.notify(`對話儲存失敗：${e}`, "error");
+    }
+  }
+
+  /** 關鍵時刻（送出、回完）立刻寫入；串流中的零碎更新才用延遲寫入 */
+  private save(now = true) {
+    if (now) { void this.flush(); return; }
     if (this.saveTimer) clearTimeout(this.saveTimer);
-    this.saveTimer = setTimeout(() => {
-      const data = $state.snapshot(this.convs).filter((c) => c.messages.length > 0);
-      api.saveData(FILE, JSON.stringify(data)).catch(() => {});
-    }, 400);
+    this.saveTimer = setTimeout(() => void this.flush(), 400);
   }
 
   /** 開新對話；如果目前這個還是空的，就直接沿用 */
@@ -97,7 +113,6 @@ class AiChat {
     this.convs = this.convs.filter((c) => c.id !== id);
     if (this.currentId === id) this.currentId = this.convs[0]?.id ?? null;
     this.save();
-    api.saveData(FILE, JSON.stringify($state.snapshot(this.convs).filter((c) => c.messages.length > 0))).catch(() => {});
   }
 
   toggle(id: string) {
@@ -160,6 +175,7 @@ class AiChat {
     c.messages.push({ role: "user", text: q });
     if (c.title === "新對話") c.title = q.length > 20 ? q.slice(0, 20) + "…" : q;
     c.updatedAt = new Date().toISOString();
+    this.save();
     let prompt = q;
     if (!c.started) {
       this.preparingId = c.id;
