@@ -12,7 +12,7 @@ function birthLine(p: Person): string {
   const b = p.birth;
   const pad = (n: number) => String(n).padStart(2, "0");
   const time = b.timePrecision === "unknown" ? "出生時間不詳" : `${pad(b.hour)}:${pad(b.minute)}${b.timePrecision === "approx" ? "（大約）" : ""}`;
-  const place = [p.place.name, p.place.region, p.place.country].filter(Boolean).join("，");
+  const place = [p.place?.name, p.place?.region, p.place?.country].filter(Boolean).join("，");
   return `出生：${b.year}-${pad(b.month)}-${pad(b.day)} ${time}，${place}（緯度 ${b.lat.toFixed(2)}、經度 ${b.lon.toFixed(2)}）`;
 }
 
@@ -30,6 +30,11 @@ export interface Conv {
 }
 
 const FILE = "ai-chats.json";
+
+/** 背景資料的每一步都設時限，卡住就略過，不讓整段對話停在「整理資料」 */
+function within<T>(p: Promise<T>, ms: number): Promise<T> {
+  return Promise.race([p, new Promise<T>((_, rej) => setTimeout(() => rej(new Error("逾時")), ms))]);
+}
 
 function blank(): Conv {
   const now = new Date().toISOString();
@@ -117,7 +122,7 @@ class AiChat {
     out.push(`【背景資料】現在是 ${now.toLocaleString("zh-TW", { dateStyle: "full", timeStyle: "short" })}。`);
     const h = app.settings.home;
     try {
-      const sky = await api.skyNow(null, h.lat, h.lon, snap(app.settings.chart));
+      const sky = await within(api.skyNow(null, h.lat, h.lon, snap(app.settings.chart)), 15000);
       out.push("此刻的天象：" + sky.chart.bodies.filter((b) => b.kind !== "angle").map((b) => `${bodyName(b.key)} ${fmtDeg(b.lon)}${b.retrograde ? "（逆行）" : ""}`).join("；"));
       if (sky.voidOfCourse) out.push(`月亮目前空亡，到 ${fmtDate(sky.voidOfCourse[1], true)} 結束。`);
     } catch { /* 天象取不到不影響對話 */ }
@@ -125,21 +130,21 @@ class AiChat {
     for (const p of people) {
       out.push("");
       out.push(`══ 人物：${p.name}${p.id === app.self?.id ? "（本人）" : ""} ══`);
-      if (p.tags.length) out.push(`標籤：${p.tags.join("、")}`);
-      if (p.note.trim()) out.push(`備註：${p.note.trim()}`);
+      if (p.tags?.length) out.push(`標籤：${p.tags.join("、")}`);
+      if (p.note?.trim()) out.push(`備註：${p.note.trim()}`);
       if (c.includeBirth) out.push(birthLine(p));
       try {
-        const c = await app.chart(p.birth);
+        const c = await within(app.chart(p.birth), 20000);
         out.push(chartBrief(c, p.name));
       } catch (e) { out.push(`（${p.name}的星盤計算失敗：${e}）`); }
       if (c.includeTransits) {
         try {
           const t0 = dateToJd(now);
-          const ev = await api.transits(snap(p.birth), {
+          const ev = await within(api.transits(snap(p.birth), {
             startJd: t0, endJd: t0 + 365,
             movers: ["jupiter", "saturn", "uranus", "neptune", "pluto", "chiron", "node"],
             aspects: ["conjunction", "sextile", "square", "trine", "opposition"], orb: 1,
-          }, snap(app.settings.chart));
+          }, snap(app.settings.chart)), 30000);
           const lines = ev.slice(0, 30).map((e) => `- ${bodyName(e.mover)} ${ASPECT_NAMES[e.kind]} 本命${bodyName(e.target)}：${fmtDate(e.start)} 至 ${fmtDate(e.end)}${e.exact.length ? `，精準日 ${e.exact.map((x) => fmtDate(x)).join("、")}` : ""}`);
           if (lines.length) out.push(`${p.name}未來一年的重要行運：\n${lines.join("\n")}`);
         } catch { /* 行運取不到就略過 */ }
@@ -158,15 +163,22 @@ class AiChat {
     let prompt = q;
     if (!c.started) {
       this.preparingId = c.id;
-      const ctx = await this.context(c);
-      this.preparingId = null;
-      prompt = `${ctx}\n\n【使用者的第一句話】\n${q}`;
-      c.started = true;
+      try {
+        const ctx = await this.context(c);
+        prompt = `${ctx}\n\n【使用者的第一句話】\n${q}`;
+        c.started = true;
+      } catch (e) {
+        c.messages.push({ role: "ai", text: "", error: `整理背景資料失敗：${e}` });
+        return;
+      } finally {
+        this.preparingId = null;
+      }
     }
     c.messages.push({ role: "ai", text: "" });
     const m = c.messages[c.messages.length - 1];
     this.runningId = c.id;
     this.save();
+    try {
     this.cancel = await runAi(prompt, (r) => {
       m.text = r.text;
       if (r.sessionId) c.sessionId = r.sessionId;
@@ -177,6 +189,10 @@ class AiChat {
         this.save();
       }
     }, c.sessionId, CHAT_SYSTEM_PROMPT);
+    } catch (e) {
+      m.error = String(e);
+      this.runningId = null;
+    }
   }
 
   stop() { this.cancel?.(); this.runningId = null; this.save(); }
