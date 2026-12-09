@@ -202,7 +202,7 @@ async fn rectify(query: tools::RectifyQuery, settings: ChartSettings) -> R<Vec<t
     blocking(move || tools::rectify(&query, &settings)).await
 }
 
-const DATA_FILES: [&str; 4] = ["people.json", "settings.json", "notes.json", "history.json"];
+const DATA_FILES: [&str; 5] = ["people.json", "settings.json", "notes.json", "history.json", "ai-chats.json"];
 
 #[tauri::command]
 fn load_data(name: String) -> R<Option<String>> {
@@ -304,6 +304,21 @@ pub fn run() {
             swe::init(&res.join("ephe").to_string_lossy());
             cities::load(&res.join("cities.tsv"));
             store::init(app.path().app_data_dir()?);
+
+            // 更新後重新啟動時，視窗常被正在使用的其他 App 壓在後面。
+            // 正式版啟動後稍等一下，請系統把自己叫到最前面（開發版不是 .app，不做這件事）。
+            #[cfg(all(target_os = "macos", not(debug_assertions)))]
+            {
+                let id = app.config().identifier.clone();
+                std::thread::spawn(move || {
+                    std::thread::sleep(std::time::Duration::from_millis(900));
+                    let _ = std::process::Command::new("/usr/bin/open").args(["-b", &id]).status();
+                });
+            }
+            if let Some(w) = app.get_webview_window("main") {
+                let _ = w.show();
+                let _ = w.set_focus();
+            }
 
             let menu = build_menu(app.handle())?;
             app.set_menu(menu)?;

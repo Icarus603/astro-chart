@@ -96,7 +96,8 @@ export function md(s: string): string {
       if (/^###\s/.test(t)) return `<h4>${t.replace(/^###\s/, "")}</h4>`;
       if (/^##\s/.test(t)) return `<h3>${t.replace(/^##\s/, "")}</h3>`;
       if (/^#\s/.test(t)) return `<h3>${t.replace(/^#\s/, "")}</h3>`;
-      if (/^[-*]\s/m.test(t)) return `<ul>${t.split("\n").map((l) => `<li>${l.replace(/^[-*]\s/, "")}</li>`).join("")}</ul>`;
+      if (/^\d+[.、]\s/m.test(t) && t.split("\n").every((l) => /^\d+[.、]\s/.test(l.trim()))) return `<ol>${t.split("\n").map((l) => `<li>${l.trim().replace(/^\d+[.、]\s/, "")}</li>`).join("")}</ol>`;
+      if (/^[-*]\s/m.test(t)) return `<ul>${t.split("\n").map((l) => `<li>${l.replace(/^[-*]\s(\d+[.、]\s)?/, "")}</li>`).join("")}</ul>`;
       return `<p>${t.replace(/\n/g, "<br>")}</p>`;
     })
     .join("")
