@@ -61,6 +61,9 @@ pub fn resolve(input: &BirthInput) -> Result<TimeResolution, String> {
         warnings.push("出生時間未知：以當地正午計算，上升、宮位與月亮度數僅供參考".into());
     }
 
+    if input.year < 1800 {
+        warnings.push("1800 年以前沒有內附的精密星曆，改用內建的低精度星曆（行星約 1 角秒、月亮約 3 角秒），星座與相位仍然可用。1582 年以前請以推算公曆輸入日期。".into());
+    }
     let (offset_min, dst, source) = if let Some(off) = input.offset_minutes {
         (off as f64, false, "manual".to_string())
     } else if input.lmt {

@@ -87,7 +87,7 @@
   </div>
 
   <div class="grid3">
-    <label class="field">出生日期<input type="date" bind:value={dateStr} min="1800-01-01" max="2399-12-31" /></label>
+    <label class="field">出生日期<input type="date" bind:value={dateStr} min="0100-01-01" max="2399-12-31" /></label>
     <label class="field">出生時間<input type="time" bind:value={timeStr} disabled={p.birth.timePrecision === "unknown"} /></label>
     <label class="field">時間精確度
       <select bind:value={p.birth.timePrecision}>

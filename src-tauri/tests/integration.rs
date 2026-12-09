@@ -67,3 +67,21 @@ fn dump_fixture() {
     std::fs::write(format!("{dir}/chart.json"), serde_json::to_string(&c).unwrap()).unwrap();
     std::fs::write(format!("{dir}/chart-unknown-time.json"), serde_json::to_string(&cu).unwrap()).unwrap();
 }
+
+#[test]
+fn ancient_date_before_ephemeris_range() {
+    // 星曆檔只涵蓋 1800–2400；更早的日期退回內建的 Moshier 星曆，仍須能起盤（例：宋徽宗，1082-11-02，開封，地方平時）
+    init();
+    let s = chart::ChartSettings::default();
+    let mut b = birth(1082, 11, 2, 12, 0);
+    b.time_precision = "unknown".into();
+    b.lat = 34.797;
+    b.lon = 114.307;
+    b.tz = None;
+    b.lmt = true;
+    let c = chart::compute(&b, &s).unwrap();
+    assert!(c.bodies.iter().any(|x| x.key == "sun"));
+    // 11 月初太陽應在天蠍座（黃經 210–240）；公曆 11 月 2 日對應的回歸黃經約 220°
+    let sun = c.bodies.iter().find(|x| x.key == "sun").unwrap();
+    assert!(sun.lon > 210.0 && sun.lon < 240.0, "sun lon {}", sun.lon);
+}
