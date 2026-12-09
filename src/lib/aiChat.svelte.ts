@@ -16,42 +16,102 @@ function birthLine(p: Person): string {
   return `出生：${b.year}-${pad(b.month)}-${pad(b.day)} ${time}，${place}（緯度 ${b.lat.toFixed(2)}、經度 ${b.lon.toFixed(2)}）`;
 }
 
+export interface Conv {
+  id: string;
+  title: string;
+  createdAt: string;
+  updatedAt: string;
+  sessionId: string | null;
+  started: boolean;
+  included: string[];
+  includeBirth: boolean;
+  includeTransits: boolean;
+  messages: Msg[];
+}
+
+const FILE = "ai-chats.json";
+
+function blank(): Conv {
+  const now = new Date().toISOString();
+  return { id: crypto.randomUUID(), title: "新對話", createdAt: now, updatedAt: now, sessionId: null, started: false, included: [], includeBirth: true, includeTransits: true, messages: [] };
+}
+
 class AiChat {
-  messages = $state<Msg[]>([]);
-  busy = $state(false);
-  preparing = $state(false);
-  included = $state<string[]>([]);
-  includeBirth = $state(true);
-  includeTransits = $state(true);
-  private sessionId: string | null = null;
+  convs = $state<Conv[]>([]);
+  currentId = $state<string | null>(null);
+  preparingId = $state<string | null>(null);
+  runningId = $state<string | null>(null);
+  loaded = false;
   private cancel: (() => void) | null = null;
-  private started = false;
+  private saveTimer: ReturnType<typeof setTimeout> | null = null;
 
-  get locked() { return this.started; }
+  get cur(): Conv | undefined { return this.convs.find((c) => c.id === this.currentId); }
+  get messages() { return this.cur?.messages ?? []; }
+  get included() { return this.cur?.included ?? []; }
+  get locked() { return this.cur?.started ?? false; }
+  get busy() { return !!this.cur && this.runningId === this.cur.id; }
+  get preparing() { return !!this.cur && this.preparingId === this.cur.id; }
+  get includeBirth() { return this.cur?.includeBirth ?? true; }
+  set includeBirth(v: boolean) { if (this.cur && !this.cur.started) { this.cur.includeBirth = v; this.save(); } }
+  get includeTransits() { return this.cur?.includeTransits ?? true; }
+  set includeTransits(v: boolean) { if (this.cur && !this.cur.started) { this.cur.includeTransits = v; this.save(); } }
 
-  reset() {
-    this.cancel?.();
-    this.messages = [];
-    this.sessionId = null;
-    this.started = false;
-    this.busy = false;
-    this.preparing = false;
+  async load() {
+    if (this.loaded) return;
+    this.loaded = true;
+    try {
+      const raw = await api.loadData(FILE);
+      if (raw) this.convs = (JSON.parse(raw) as Conv[]).sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
+    } catch { /* 讀不到就從空的開始 */ }
+    // 上次中途被關掉的回答不留空泡泡
+    for (const c of this.convs) while (c.messages.at(-1)?.role === "ai" && !c.messages.at(-1)!.text && !c.messages.at(-1)!.error) c.messages.pop();
+    if (!this.currentId) this.currentId = this.convs[0]?.id ?? null;
+  }
+
+  private save() {
+    if (this.saveTimer) clearTimeout(this.saveTimer);
+    this.saveTimer = setTimeout(() => {
+      const data = $state.snapshot(this.convs).filter((c) => c.messages.length > 0);
+      api.saveData(FILE, JSON.stringify(data)).catch(() => {});
+    }, 400);
+  }
+
+  /** 開新對話；如果目前這個還是空的，就直接沿用 */
+  newChat() {
+    const empty = this.convs.find((c) => !c.started && c.messages.length === 0);
+    if (empty) { this.currentId = empty.id; return; }
+    const c = blank();
+    this.convs = [c, ...this.convs];
+    this.currentId = c.id;
+  }
+
+  open(id: string) { this.currentId = id; }
+
+  remove(id: string) {
+    if (this.runningId === id) { this.cancel?.(); this.runningId = null; }
+    this.convs = this.convs.filter((c) => c.id !== id);
+    if (this.currentId === id) this.currentId = this.convs[0]?.id ?? null;
+    this.save();
+    api.saveData(FILE, JSON.stringify($state.snapshot(this.convs).filter((c) => c.messages.length > 0))).catch(() => {});
   }
 
   toggle(id: string) {
-    if (this.started) return;
-    this.included = this.included.includes(id) ? this.included.filter((x) => x !== id) : [...this.included, id];
+    const c = this.cur;
+    if (!c || c.started) return;
+    c.included = c.included.includes(id) ? c.included.filter((x) => x !== id) : [...c.included, id];
   }
 
-  /** 第一次進頁面時預設只帶「目前選中的人」 */
+  /** 沒有對話時建一個，預設只帶「目前選中的人」 */
   ensureDefault() {
-    if (this.started || this.included.length) return;
+    if (!this.cur) this.newChat();
+    const c = this.cur!;
+    if (c.started || c.included.length) return;
     const id = app.current?.id ?? app.people[0]?.id;
-    if (id) this.included = [id];
+    if (id) c.included = [id];
   }
 
-  private async context(): Promise<string> {
-    const people = this.included.map((id) => app.person(id)).filter((p): p is Person => !!p);
+  private async context(c: Conv): Promise<string> {
+    const people = c.included.map((id) => app.person(id)).filter((p): p is Person => !!p);
     const out: string[] = [];
     const now = new Date();
     out.push(`【背景資料】現在是 ${now.toLocaleString("zh-TW", { dateStyle: "full", timeStyle: "short" })}。`);
@@ -67,12 +127,12 @@ class AiChat {
       out.push(`══ 人物：${p.name}${p.id === app.self?.id ? "（本人）" : ""} ══`);
       if (p.tags.length) out.push(`標籤：${p.tags.join("、")}`);
       if (p.note.trim()) out.push(`備註：${p.note.trim()}`);
-      if (this.includeBirth) out.push(birthLine(p));
+      if (c.includeBirth) out.push(birthLine(p));
       try {
         const c = await app.chart(p.birth);
         out.push(chartBrief(c, p.name));
       } catch (e) { out.push(`（${p.name}的星盤計算失敗：${e}）`); }
-      if (this.includeTransits) {
+      if (c.includeTransits) {
         try {
           const t0 = dateToJd(now);
           const ev = await api.transits(snap(p.birth), {
@@ -89,29 +149,37 @@ class AiChat {
   }
 
   async send(text: string) {
+    const c = this.cur;
     const q = text.trim();
-    if (!q || this.busy || this.preparing) return;
-    this.messages.push({ role: "user", text: q });
+    if (!c || !q || this.runningId || this.preparingId) return;
+    c.messages.push({ role: "user", text: q });
+    if (c.title === "新對話") c.title = q.length > 20 ? q.slice(0, 20) + "…" : q;
+    c.updatedAt = new Date().toISOString();
     let prompt = q;
-    if (!this.started) {
-      this.preparing = true;
-      const ctx = await this.context();
-      this.preparing = false;
+    if (!c.started) {
+      this.preparingId = c.id;
+      const ctx = await this.context(c);
+      this.preparingId = null;
       prompt = `${ctx}\n\n【使用者的第一句話】\n${q}`;
-      this.started = true;
+      c.started = true;
     }
-    this.messages.push({ role: "ai", text: "" });
-    const idx = this.messages.length - 1;
-    this.busy = true;
+    c.messages.push({ role: "ai", text: "" });
+    const m = c.messages[c.messages.length - 1];
+    this.runningId = c.id;
+    this.save();
     this.cancel = await runAi(prompt, (r) => {
-      this.messages[idx].text = r.text;
-      if (r.sessionId) this.sessionId = r.sessionId;
-      if (r.status === "error") this.messages[idx].error = r.error;
-      if (r.status === "done" || r.status === "error") this.busy = false;
-    }, this.sessionId, CHAT_SYSTEM_PROMPT);
+      m.text = r.text;
+      if (r.sessionId) c.sessionId = r.sessionId;
+      if (r.status === "error") m.error = r.error;
+      if (r.status === "done" || r.status === "error") {
+        if (this.runningId === c.id) this.runningId = null;
+        c.updatedAt = new Date().toISOString();
+        this.save();
+      }
+    }, c.sessionId, CHAT_SYSTEM_PROMPT);
   }
 
-  stop() { this.cancel?.(); this.busy = false; }
+  stop() { this.cancel?.(); this.runningId = null; this.save(); }
 }
 
 export const aiChat = new AiChat();

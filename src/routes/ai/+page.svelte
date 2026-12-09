@@ -9,7 +9,11 @@
   let scroller = $state<HTMLDivElement>();
   const chat = aiChat;
 
-  $effect(() => { if (app.loaded) chat.ensureDefault(); });
+  $effect(() => { if (app.loaded) chat.load().then(() => chat.ensureDefault()); });
+  const when = (iso: string) => {
+    const d = new Date(iso), n = new Date();
+    return d.toDateString() === n.toDateString() ? d.toLocaleTimeString("zh-TW", { hour: "2-digit", minute: "2-digit", hour12: false }) : d.toLocaleDateString("zh-TW", { month: "numeric", day: "numeric" });
+  };
 
   const STARTERS = [
     "幫我看看我最近這段時間的整體狀態",
@@ -33,6 +37,22 @@
   });
 </script>
 
+<div class="shell" class:solo={!(app.settings.ai.enabled && app.people.length)}>
+{#if app.settings.ai.enabled && app.people.length}
+<aside class="rail">
+  <button class="new" onclick={() => chat.newChat()}><Icon name="plus" size={16} />新對話</button>
+  <p class="label">歷史對話</p>
+  <div class="convs">
+    {#each chat.convs.filter((c) => c.messages.length || c.id === chat.currentId) as c (c.id)}
+      <div class="conv" class:on={c.id === chat.currentId}>
+        <button class="conv-main" onclick={() => chat.open(c.id)}><span class="ct">{c.title}</span><span class="cd">{c.messages.length ? when(c.updatedAt) : ""}</span></button>
+        <button class="conv-x" aria-label="刪除這段對話" onclick={() => chat.remove(c.id)}><Icon name="close" size={14} /></button>
+      </div>
+    {/each}
+  </div>
+  <p class="tiny muted">對話會存在這台電腦上，重開 App 後還在，也能接著聊。</p>
+</aside>
+{/if}
 <div class="chat">
   <header class="head">
     <div class="title-row"><h1>AI 對話</h1><span class="en">Talk with Claude</span></div>
@@ -57,7 +77,7 @@
       </div>
       <label class="opt small"><input type="checkbox" bind:checked={chat.includeBirth} disabled={chat.locked} /> 出生日期與地點</label>
       <label class="opt small"><input type="checkbox" bind:checked={chat.includeTransits} disabled={chat.locked} /> 未來一年行運</label>
-      {#if chat.locked}<button class="ghost" onclick={() => chat.reset()}><Icon name="plus" size={16} />新對話</button>{/if}
+      {#if chat.locked}<button class="ghost" onclick={() => chat.newChat()}><Icon name="plus" size={16} />新對話</button>{/if}
     </section>
     <p class="note small muted">
       {#if chat.locked}這段對話的背景資料已經送出。要換人物或選項，請開新對話。{:else}送出第一句話時，才會把以上人物的名字、標籤、備註與星盤一併交給 Claude；星盤由 App 先算好，Claude 不會自己計算。{/if}
@@ -92,9 +112,27 @@
     </form>
   {/if}
 </div>
+</div>
 
 <style>
-  .chat { display: flex; flex-direction: column; height: 100vh; max-width: 860px; margin: 0 auto; padding: var(--top) 56px 28px; box-sizing: border-box; }
+  .shell { display: grid; grid-template-columns: auto minmax(0, 1fr); height: 100vh; max-width: 1180px; margin: 0 auto; padding: 0 56px; box-sizing: border-box; gap: 40px; }
+  .shell.solo { grid-template-columns: minmax(0, 1fr); }
+  .rail { width: 224px; padding: var(--top) 0 28px; display: flex; flex-direction: column; gap: 12px; min-height: 0; }
+  .rail .new { height: 40px; justify-content: center; border-radius: 20px; border-color: var(--gold-dim); color: var(--gold-2); }
+  .rail .label { margin: 8px 4px 0; }
+  .convs { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 2px; }
+  .conv { position: relative; display: flex; align-items: center; border-radius: 8px; }
+  .conv.on { background: rgba(212, 178, 106, .12); }
+  .conv-main { flex: 1; min-width: 0; height: 40px; display: flex; align-items: center; justify-content: space-between; gap: 8px; border: 0; background: transparent; padding: 0 12px; text-align: left; }
+  .conv-main:hover { background: rgba(212, 178, 106, .06); }
+  .conv.on .conv-main { color: var(--gold-2); }
+  .ct { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: var(--fs-small); }
+  .cd { flex: none; font-size: var(--fs-note); color: var(--muted); }
+  .conv-x { position: absolute; right: 4px; width: 28px; height: 28px; padding: 0; border: 0; border-radius: 14px; background: rgba(8, 12, 26, .9); color: var(--muted); display: none; align-items: center; justify-content: center; }
+  .conv:hover .conv-x { display: flex; }
+  .conv:hover .cd { visibility: hidden; }
+  .conv-x:hover { color: var(--danger); }
+  .chat { display: flex; flex-direction: column; height: 100vh; width: 100%; max-width: 820px; margin: 0 auto; padding: var(--top) 0 28px; box-sizing: border-box; min-width: 0; }
   .head .title-row { margin-bottom: 8px; }
   .sub { color: var(--text-2); font-size: var(--fs-small); margin: 0; }
   .gate { margin-top: 48px; display: flex; flex-direction: column; align-items: flex-start; gap: 14px; max-width: 560px; }
