@@ -77,10 +77,11 @@
       </div>
       <label class="opt small"><input type="checkbox" bind:checked={chat.includeBirth} disabled={chat.locked} /> 出生日期與地點</label>
       <label class="opt small"><input type="checkbox" bind:checked={chat.includeTransits} disabled={chat.locked} /> 未來一年行運</label>
+      <label class="opt small"><input type="checkbox" bind:checked={chat.includeHistory} disabled={chat.locked} /> 先前的對話</label>
       {#if chat.locked}<button class="ghost" onclick={() => chat.newChat()}><Icon name="plus" size={16} />新對話</button>{/if}
     </section>
     <p class="note small muted">
-      {#if chat.locked}這段對話的背景資料已經送出。要換人物或選項，請開新對話。{:else}送出第一句話時，才會把以上人物的名字、標籤、備註與星盤一併交給 Claude；星盤由 App 先算好，Claude 不會自己計算。{/if}
+      {#if chat.locked}這段對話的背景資料已經送出。要換人物或選項，請開新對話。{:else}送出第一句話時，才會把以上人物的名字、標籤、備註與星盤，一併交給 Claude；有勾選「先前的對話」時，也會告訴它歷史對話存放的位置，由它視需要自己讀取；星盤由 App 先算好，Claude 不會自己計算。{/if}
     </p>
 
     <div class="msgs" bind:this={scroller}>

@@ -75,6 +75,29 @@ fn workdir() -> PathBuf {
     d
 }
 
+/// 對話記憶：把歷史對話整理成 Markdown，放在 Claude 的工作目錄底下，讓它需要時自己去讀。
+/// 只接受簡單檔名，並移除已經不存在的舊檔。
+pub fn save_memory(files: Vec<(String, String)>) -> Result<(), String> {
+    let dir = workdir().join("memory");
+    std::fs::create_dir_all(&dir).map_err(|e| e.to_string())?;
+    let ok = |n: &str| n.ends_with(".md") && n.len() < 64 && n.chars().all(|c| c.is_ascii_alphanumeric() || c == '-' || c == '.');
+    for (n, _) in &files {
+        if !ok(n) {
+            return Err("不允許的檔名".into());
+        }
+    }
+    for e in std::fs::read_dir(&dir).map_err(|e| e.to_string())?.flatten() {
+        let name = e.file_name().to_string_lossy().into_owned();
+        if name.ends_with(".md") && !files.iter().any(|(n, _)| *n == name) {
+            let _ = std::fs::remove_file(e.path());
+        }
+    }
+    for (n, c) in files {
+        std::fs::write(dir.join(n), c).map_err(|e| e.to_string())?;
+    }
+    Ok(())
+}
+
 #[derive(Serialize)]
 #[serde(rename_all = "camelCase")]
 pub struct AiStatus {
@@ -102,7 +125,8 @@ pub fn start(app: AppHandle, req: AiRequest) -> Result<(), String> {
     let mut cmd = Command::new(exe);
     cmd.current_dir(&wd)
         .args(["-p", "--output-format", "stream-json", "--verbose", "--include-partial-messages"])
-        .args(["--tools", ""])
+        // 只給唯讀的檔案工具；檔案工具預設只能碰工作目錄，也就是對話記憶所在的資料夾
+        .args(["--tools", "Read,Grep,Glob"])
         .args(["--strict-mcp-config", "--setting-sources", ""])
         .arg("--system-prompt-file")
         .arg(&sys_file);

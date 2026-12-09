@@ -89,7 +89,7 @@ astro.com 的算法是好的，介面是上個世紀的。我想要一個**排�
 
 ## 接上 Claude（選配）
 
-在「設定 → AI」打開開關，App 會用這台電腦上的 `claude -p` 呼叫你已登入的 Claude Code。不需要 API key，呼叫時不帶任何工具，也不連 MCP。找不到指令時，在設定裡填入 `claude` 的路徑即可。
+在「設定 → AI」打開開關，App 會用這台電腦上的 `claude -p` 呼叫你已登入的 Claude Code。不需要 API key。Claude 只有唯讀的檔案工具，而且只能讀 App 為它準備的對話記憶資料夾，不能寫入、不能執行指令、不連你自己的 MCP。找不到指令時，在設定裡填入 `claude` 的路徑即可。
 
 <br>
 

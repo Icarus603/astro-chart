@@ -256,6 +256,11 @@ fn ai_start(app: AppHandle, request: ai::AiRequest) -> R<()> {
 }
 
 #[tauri::command]
+fn save_ai_memory(files: Vec<(String, String)>) -> R<()> {
+    ai::save_memory(files)
+}
+
+#[tauri::command]
 fn ai_cancel(id: String) {
     ai::cancel(&id)
 }
@@ -373,6 +378,7 @@ pub fn run() {
             ai_status,
             ai_start,
             ai_cancel,
+            save_ai_memory,
             print_page
         ])
         .run(tauri::generate_context!())

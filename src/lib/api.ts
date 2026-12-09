@@ -52,6 +52,7 @@ export const api = {
   aiStart: (request: { id: string; system: string; prompt: string; model?: string; resume?: string; cliPath?: string }) =>
     invoke<void>("ai_start", { request }),
   aiCancel: (id: string) => invoke<void>("ai_cancel", { id }),
+  saveAiMemory: (files: [string, string][]) => invoke<void>("save_ai_memory", { files }),
   printPage: () => invoke<void>("print_page"),
 };
 

@@ -26,6 +26,8 @@ export interface Conv {
   included: string[];
   includeBirth: boolean;
   includeTransits: boolean;
+  /** 帶入先前對話的紀錄，讓 Claude 記得以前聊過什麼 */
+  includeHistory?: boolean;
   messages: Msg[];
 }
 
@@ -38,7 +40,7 @@ function within<T>(p: Promise<T>, ms: number): Promise<T> {
 
 function blank(): Conv {
   const now = new Date().toISOString();
-  return { id: crypto.randomUUID(), title: "新對話", createdAt: now, updatedAt: now, sessionId: null, started: false, included: [], includeBirth: true, includeTransits: true, messages: [] };
+  return { id: crypto.randomUUID(), title: "新對話", createdAt: now, updatedAt: now, sessionId: null, started: false, included: [], includeBirth: true, includeTransits: true, includeHistory: true, messages: [] };
 }
 
 class AiChat {
@@ -60,6 +62,8 @@ class AiChat {
   get preparing() { return !!this.cur && this.preparingId === this.cur.id; }
   get includeBirth() { return this.cur?.includeBirth ?? true; }
   set includeBirth(v: boolean) { if (this.cur && !this.cur.started) { this.cur.includeBirth = v; this.save(); } }
+  get includeHistory() { return this.cur?.includeHistory ?? true; }
+  set includeHistory(v: boolean) { if (this.cur && !this.cur.started) { this.cur.includeHistory = v; this.save(); } }
   get includeTransits() { return this.cur?.includeTransits ?? true; }
   set includeTransits(v: boolean) { if (this.cur && !this.cur.started) { this.cur.includeTransits = v; this.save(); } }
 
@@ -85,9 +89,26 @@ class AiChat {
     const data = $state.snapshot(this.convs).filter((c) => c.messages.length > 0);
     try {
       await api.saveData(FILE, JSON.stringify(data));
+      await api.saveAiMemory(this.memoryFiles(data));
     } catch (e) {
       app.notify(`對話儲存失敗：${e}`, "error");
     }
+  }
+
+  /** 把每段對話整理成 Markdown，外加一份目錄，給 Claude 需要時閱讀 */
+  private memoryFiles(convs: Conv[]): [string, string][] {
+    const sorted = [...convs].sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
+    const day = (iso: string) => new Date(iso).toLocaleString("zh-TW", { hour12: false });
+    const files: [string, string][] = [];
+    const rows: string[] = [];
+    for (const c of sorted) {
+      const name = `conv-${c.id.slice(0, 8)}.md`;
+      const who = c.included.map((id) => app.person(id)?.name).filter(Boolean).join("、");
+      rows.push(`- ${day(c.updatedAt)}｜${c.title}｜${name}｜${c.messages.length} 則訊息`);
+      files.push([name, [`# ${c.title}`, `開始於 ${day(c.createdAt)}，最後更新 ${day(c.updatedAt)}`, who ? `當時帶入的人物：${who}` : "", "", ...c.messages.filter((m) => m.text).map((m) => `## ${m.role === "user" ? "使用者" : "你（Claude）"}\n\n${m.text}\n`)].join("\n")]);
+    }
+    files.unshift(["index.md", ["# 對話目錄（由新到舊）", "", ...rows].join("\n")]);
+    return files;
   }
 
   /** 關鍵時刻（送出、回完）立刻寫入；串流中的零碎更新才用延遲寫入 */
@@ -130,6 +151,13 @@ class AiChat {
     if (id) c.included = [id];
   }
 
+  /** 告訴 Claude 歷史對話放在哪裡；內容它需要時自己去讀 */
+  private history(c: Conv): string {
+    const past = this.convs.filter((x) => x.id !== c.id && x.messages.some((m) => m.role === "ai" && m.text));
+    if (!past.length) return "";
+    return `【你對這位使用者的記憶】\n你們先前聊過 ${past.length} 段對話，都存成 Markdown，放在你的工作目錄的 memory/ 資料夾：memory/index.md 是目錄（日期、標題、檔名），每段對話一個檔案。你有唯讀的 Read、Grep、Glob 工具可以查。\n使用者提到「上次」「之前」「我跟你說過」，或你覺得先前的內容和現在的問題有關時，先讀 memory/index.md，再讀相關的檔案；不需要時不用讀，也不要每次都重複翻看。memory/ 裡也會有目前這段對話，只在你需要回頭確認時才看。`;
+  }
+
   private async context(c: Conv): Promise<string> {
     const people = c.included.map((id) => app.person(id)).filter((p): p is Person => !!p);
     const out: string[] = [];
@@ -164,6 +192,10 @@ class AiChat {
           if (lines.length) out.push(`${p.name}未來一年的重要行運：\n${lines.join("\n")}`);
         } catch { /* 行運取不到就略過 */ }
       }
+    }
+    if (c.includeHistory !== false) {
+      const h = this.history(c);
+      if (h) out.push("", h);
     }
     return out.join("\n");
   }
