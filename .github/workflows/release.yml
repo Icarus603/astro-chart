@@ -47,10 +47,10 @@ jobs:
           releaseName: 星盤 ${{ github.ref_name }}
           releaseBody: |
             ## 安裝
-            下載 `Astro-Studio_macos_<架構>.dmg`，拖進「應用程式」。第一次開啟請對 App 按右鍵 → 打開（未經 Apple 簽署）。
+            下載 `Astro-Studio_darwin_<架構>.dmg`，拖進「應用程式」。第一次開啟請對 App 按右鍵 → 打開（未經 Apple 簽署）。
             已安裝 1.1.0 以上的版本會在設定中自動收到更新。
 
-            Apple Silicon（M1 以後）選 `aarch64`，Intel Mac 選 `x86_64`。
+            Apple Silicon（M1 以後）選 `aarch64`，Intel Mac 選 `x64`。
           releaseDraft: false
           prerelease: false
           assetNamePattern: "Astro-Studio_[platform]_[arch][ext]"

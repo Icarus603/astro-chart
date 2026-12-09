@@ -9,7 +9,7 @@
 
 <br>
 
-[![下載 macOS 版](https://img.shields.io/badge/下載-macOS%20%C2%B7%20Apple%20Silicon-d4b26a?style=for-the-badge&labelColor=0a0f1f&logo=apple&logoColor=f1dca4)](https://github.com/Icarus603/astro-chart/releases/latest/download/Astro-Studio_macos_aarch64.dmg)
+[![下載 macOS 版](https://img.shields.io/badge/下載-macOS%20%C2%B7%20Apple%20Silicon-d4b26a?style=for-the-badge&labelColor=0a0f1f&logo=apple&logoColor=f1dca4)](https://github.com/Icarus603/astro-chart/releases/latest/download/Astro-Studio_darwin_aarch64.dmg)
 
 [![CI](https://img.shields.io/github/actions/workflow/status/Icarus603/astro-chart/ci.yml?branch=main&style=flat-square&labelColor=0a0f1f&label=CI)](https://github.com/Icarus603/astro-chart/actions)
 [![版本](https://img.shields.io/github/v/release/Icarus603/astro-chart?style=flat-square&color=d4b26a&labelColor=0a0f1f&label=版本)](https://github.com/Icarus603/astro-chart/releases/latest)
@@ -71,7 +71,7 @@ astro.com 的算法是好的，介面是上個世紀的。我想要一個**排�
 
 ## 下載與安裝
 
-1. 到 **[Releases](https://github.com/Icarus603/astro-chart/releases/latest)** 下載：Apple Silicon（M1 以後）選 `Astro-Studio_macos_aarch64.dmg`，Intel Mac 選 `Astro-Studio_macos_x86_64.dmg`。
+1. 到 **[Releases](https://github.com/Icarus603/astro-chart/releases/latest)** 下載：Apple Silicon（M1 以後）選 `Astro-Studio_darwin_aarch64.dmg`，Intel Mac 選 `Astro-Studio_darwin_x64.dmg`。
 2. 打開 DMG，把「星盤」拖進「應用程式」。
 3. **第一次開啟請按右鍵 → 打開。** 這個版本沒有 Apple 開發者簽名，直接雙擊會被 Gatekeeper 擋下。
 
