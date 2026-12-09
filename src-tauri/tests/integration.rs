@@ -1,0 +1,69 @@
+use astro_chart_lib::{chart, swe, synastry, time::BirthInput, tools};
+
+fn init() {
+    swe::init(concat!(env!("CARGO_MANIFEST_DIR"), "/resources/ephe"));
+}
+
+fn birth(y: i32, m: u32, d: u32, h: u32, mi: u32) -> BirthInput {
+    BirthInput {
+        year: y, month: m, day: d, hour: h, minute: mi, second: 0, time_precision: "exact".into(),
+        lat: 25.0531, lon: 121.5264, tz: Some("Asia/Taipei".into()), offset_minutes: None, lmt: false,
+    }
+}
+
+#[test]
+fn synastry_and_composite() {
+    init();
+    let s = chart::ChartSettings::default();
+    let a = chart::compute(&birth(1992, 8, 21, 9, 40), &s).unwrap();
+    let b = chart::compute(&birth(1990, 3, 3, 22, 15), &s).unwrap();
+    let syn = synastry::synastry(&a, &b, &s);
+    assert!(!syn.aspects.is_empty());
+    assert!(syn.overlays.iter().all(|o| (1..=12).contains(&o.house)));
+    let c = synastry::composite(&a, &b, &s).unwrap();
+    assert_eq!(c.houses.len(), 12);
+    let d = synastry::davison(&a, &b, &s).unwrap();
+    assert!(d.jd_ut > b.jd_ut && d.jd_ut < a.jd_ut);
+}
+
+#[test]
+fn election_respects_required_void() {
+    init();
+    let s = chart::ChartSettings::default();
+    let start = swe::julday(2024, 4, 1, 0.0);
+    let q = tools::ElectionQuery {
+        start_jd: start, end_jd: start + 7.0, lat: 25.05, lon: 121.53, step_minutes: 60.0,
+        conditions: vec![("moonNotVoid".into(), true), ("mercuryDirect".into(), false)], asc_signs: vec![],
+    };
+    let w = tools::elect(&q, &s).unwrap();
+    assert!(!w.is_empty());
+    assert!(w.iter().all(|x| x.met.contains(&"moonNotVoid".to_string())));
+}
+
+#[test]
+fn rectify_ranks_candidates() {
+    init();
+    let s = chart::ChartSettings::default();
+    let q = tools::RectifyQuery {
+        birth: birth(1992, 8, 21, 9, 40), from_minute: 8 * 60, to_minute: 11 * 60, step_minutes: 15,
+        events: vec![tools::LifeEventInput { date: "2015-06-01".into(), label: "結婚".into() }],
+    };
+    let r = tools::rectify(&q, &s).unwrap();
+    assert_eq!(r.len(), 13);
+    assert!(r.windows(2).all(|w| w[0].score >= w[1].score));
+}
+
+/// 產生前端測試用的星盤樣本
+#[test]
+fn dump_fixture() {
+    init();
+    let s = chart::ChartSettings::default();
+    let c = chart::compute(&birth(1992, 8, 21, 9, 40), &s).unwrap();
+    let mut u = birth(1985, 11, 2, 0, 0);
+    u.time_precision = "unknown".into();
+    let cu = chart::compute(&u, &s).unwrap();
+    let dir = concat!(env!("CARGO_MANIFEST_DIR"), "/../tests/fixtures");
+    std::fs::create_dir_all(dir).unwrap();
+    std::fs::write(format!("{dir}/chart.json"), serde_json::to_string(&c).unwrap()).unwrap();
+    std::fs::write(format!("{dir}/chart-unknown-time.json"), serde_json::to_string(&cu).unwrap()).unwrap();
+}

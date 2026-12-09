@@ -1,0 +1,51 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "星盤",
+  "version": "1.0.0",
+  "identifier": "com.local.astrochart",
+  "build": {
+    "beforeDevCommand": "bun run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "bun run build",
+    "frontendDist": "../build"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "星盤",
+        "width": 1400,
+        "height": 900,
+        "minWidth": 1080,
+        "minHeight": 700,
+        "titleBarStyle": "Overlay",
+        "hiddenTitle": true,
+        "backgroundColor": "#0b1020",
+        "dragDropEnabled": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'self'; connect-src ipc: http://ipc.localhost"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "resources": {
+      "resources/ephe/": "ephe/",
+      "resources/cities.tsv": "cities.tsv"
+    },
+    "category": "Lifestyle",
+    "copyright": "AGPL-3.0-or-later. Swiss Ephemeris © Astrodienst AG (AGPL). City data © GeoNames (CC BY 4.0).",
+    "macOS": {
+      "minimumSystemVersion": "12.0"
+    }
+  }
+}
