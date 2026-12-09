@@ -1,6 +1,6 @@
 {
   "name": "astro-chart",
-  "version": "1.2.4",
+  "version": "1.2.5",
   "description": "星盤：本機計算的桌面星盤 App",
   "type": "module",
   "scripts": {

@@ -354,6 +354,15 @@ pub fn run() {
             });
             Ok(())
         })
+        // 紅色關閉鈕對主視窗只是最小化到 Dock，不結束 App；要結束請用 ⌘Q。其他視窗照常關閉。
+        .on_window_event(|window, event| {
+            if let tauri::WindowEvent::CloseRequested { api, .. } = event {
+                if window.label() == "main" {
+                    api.prevent_close();
+                    let _ = window.minimize();
+                }
+            }
+        })
         .invoke_handler(tauri::generate_handler![
             compute_chart,
             compute_chart_at,
