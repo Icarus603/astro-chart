@@ -9,8 +9,9 @@
 
 <br>
 
-[![下載 macOS 版](https://img.shields.io/badge/下載-macOS%20%C2%B7%20Apple%20Silicon-d4b26a?style=for-the-badge&labelColor=0a0f1f&logo=apple&logoColor=f1dca4)](https://github.com/Icarus603/astro-chart/releases/latest/download/Astro-Studio_1.0.0_aarch64.dmg)
+[![下載 macOS 版](https://img.shields.io/badge/下載-macOS%20%C2%B7%20Apple%20Silicon-d4b26a?style=for-the-badge&labelColor=0a0f1f&logo=apple&logoColor=f1dca4)](https://github.com/Icarus603/astro-chart/releases/latest/download/Astro-Studio_macos_aarch64.dmg)
 
+[![CI](https://img.shields.io/github/actions/workflow/status/Icarus603/astro-chart/ci.yml?branch=main&style=flat-square&labelColor=0a0f1f&label=CI)](https://github.com/Icarus603/astro-chart/actions)
 [![版本](https://img.shields.io/github/v/release/Icarus603/astro-chart?style=flat-square&color=d4b26a&labelColor=0a0f1f&label=版本)](https://github.com/Icarus603/astro-chart/releases/latest)
 [![授權](https://img.shields.io/badge/授權-AGPL--3.0-8a91b4?style=flat-square&labelColor=0a0f1f)](LICENSE)
 [![星曆](https://img.shields.io/badge/星曆-Swiss%20Ephemeris-8a91b4?style=flat-square&labelColor=0a0f1f)](https://www.astro.com/swisseph/)
@@ -70,11 +71,13 @@ astro.com 的算法是好的，介面是上個世紀的。我想要一個**排�
 
 ## 下載與安裝
 
-1. 到 **[Releases](https://github.com/Icarus603/astro-chart/releases/latest)** 下載 `Astro-Studio_1.0.0_aarch64.dmg`。
+1. 到 **[Releases](https://github.com/Icarus603/astro-chart/releases/latest)** 下載：Apple Silicon（M1 以後）選 `Astro-Studio_macos_aarch64.dmg`，Intel Mac 選 `Astro-Studio_macos_x86_64.dmg`。
 2. 打開 DMG，把「星盤」拖進「應用程式」。
 3. **第一次開啟請按右鍵 → 打開。** 這個版本沒有 Apple 開發者簽名，直接雙擊會被 Gatekeeper 擋下。
 
-> 目前只提供 **Apple Silicon（M1 以後）** 的 macOS 版。Intel Mac 和其他系統可以自己從原始碼編譯，見下方。
+> 目前提供 macOS 版（Apple Silicon 與 Intel）。其他系統可以自己從原始碼編譯，見下方。
+
+**自動更新。** 1.1.0 起，App 會在啟動時檢查 GitHub 上的新版，下載後用內建公鑰驗證簽章再安裝，可在「設定 → 更新」關閉。檢查更新只連到 github.com，不送出任何出生資料。
 
 <br>
 
@@ -109,6 +112,16 @@ bun run tauri build --bundles app,dmg      # 打包
 cd src-tauri && cargo nextest run          # 計算引擎
 bun test                                   # 解讀引擎與報告
 ```
+
+### 發版
+
+推送版本標籤就會自動打包、簽署並發布，不需要在本機打包：
+
+```sh
+bun run release 1.2.0     # 檢查與測試 → 改版本號 → 提交 → 打標籤 → 推送
+```
+
+GitHub Actions 會建出 Apple Silicon 與 Intel 兩個 DMG、簽署過的更新包，以及 App 內自動更新讀取的 `latest.json`。每次推送與 PR 也會跑完整的 CI：型別檢查、解讀引擎測試、Rust 計算引擎測試與試打包。
 
 技術棧：Tauri 2、Svelte 5、SvelteKit、TypeScript、Rust；Swiss Ephemeris（C）以 `cc` 直接編譯進執行檔。設計決策見 [DESIGN.md](DESIGN.md)，完整功能清單見 [PLAN.md](PLAN.md)。
 

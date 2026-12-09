@@ -1,7 +1,7 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "星盤",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "identifier": "com.local.astrochart",
   "build": {
     "beforeDevCommand": "bun run dev",
@@ -30,7 +30,10 @@
   },
   "bundle": {
     "active": true,
-    "targets": "all",
+    "targets": [
+      "app",
+      "dmg"
+    ],
     "icon": [
       "icons/32x32.png",
       "icons/128x128.png",
@@ -46,6 +49,15 @@
     "copyright": "AGPL-3.0-or-later. Swiss Ephemeris © Astrodienst AG (AGPL). City data © GeoNames (CC BY 4.0).",
     "macOS": {
       "minimumSystemVersion": "12.0"
+    },
+    "createUpdaterArtifacts": true
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEU2N0FFMjI3MkQ3ODNBNkMKUldSc09uZ3RKK0o2NXFkM0pJVjhiY3FDTFhsL1BDTFZzR2l6d2ZyeWx6bHorUk5CZ3piVWh3MisK",
+      "endpoints": [
+        "https://github.com/Icarus603/astro-chart/releases/latest/download/latest.json"
+      ]
     }
   }
 }

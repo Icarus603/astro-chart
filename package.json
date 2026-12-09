@@ -1,6 +1,6 @@
 {
   "name": "astro-chart",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "星盤：本機計算的桌面星盤 App",
   "type": "module",
   "scripts": {
@@ -12,13 +12,16 @@
     "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
     "tauri": "tauri",
     "test": "bun test tests && cd src-tauri && cargo nextest run",
-    "build:cities": "bun scripts/build-cities.ts"
+    "build:cities": "bun scripts/build-cities.ts",
+    "release": "bash scripts/release.sh"
   },
   "license": "AGPL-3.0-or-later",
   "dependencies": {
     "@tauri-apps/api": "^2",
     "@tauri-apps/plugin-dialog": "^2.9.0",
-    "@tauri-apps/plugin-opener": "^2"
+    "@tauri-apps/plugin-opener": "^2",
+    "@tauri-apps/plugin-process": "^2.4.0",
+    "@tauri-apps/plugin-updater": "^2.14.1"
   },
   "devDependencies": {
     "@sveltejs/adapter-static": "^3.0.10",

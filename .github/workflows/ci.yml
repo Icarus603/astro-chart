@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  frontend:
+    name: 前端檢查與測試
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: bun run check
+      - run: bun test tests
+
+  engine:
+    name: 計算引擎測試（macOS）
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+      - uses: taiki-e/install-action@nextest
+      - name: 建立空的前端產物（tauri-build 需要 frontendDist 存在）
+        run: mkdir -p build
+      - run: cargo nextest run --manifest-path src-tauri/Cargo.toml
+
+  bundle:
+    name: 試打包（macOS，不上傳）
+    needs: [frontend, engine]
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+      - run: bun install --frozen-lockfile
+      # CI 沒有簽署金鑰，所以關掉更新包
+      - run: bun run tauri build --bundles app --config '{"bundle":{"createUpdaterArtifacts":false}}'

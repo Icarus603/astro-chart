@@ -3,6 +3,8 @@
   import { api } from "$lib/api";
   import { runAi } from "$lib/ai";
   import { HOUSE_SYSTEMS, AYANAMSAS, ASPECT_NAMES, BODY_NAMES } from "$lib/labels";
+  import { updater } from "$lib/updater.svelte";
+  import { onMount } from "svelte";
   import CitySearch from "$lib/components/CitySearch.svelte";
 
   const s = app.settings;
@@ -10,6 +12,7 @@
   let aiStatus = $state<{ found: boolean; path: string | null; version: string | null } | null>(null);
   let testing = $state(false);
   let testResult = $state("");
+  onMount(() => { updater.init(); });
   const EXTRAS = ["chiron", "node", "lilith", "ceres", "pallas", "juno", "vesta", "fortune", "vertex"];
 
   async function save() {
@@ -136,6 +139,26 @@
       </div>
       {#if testResult}<p class="small">{testResult}</p>{/if}
     {/if}
+  </section>
+
+  <section>
+    <h3>更新</h3>
+    <p class="small dim">目前版本 <span class="gold">{updater.current || "—"}</span>。更新從 GitHub 的 Release 下載，並用內建的公鑰驗證簽章，通過才會安裝。檢查更新只會連到 github.com，不會送出任何出生資料。</p>
+    <label class="row small"><input type="checkbox" bind:checked={s.autoUpdate} onchange={save} /> 啟動時自動檢查更新</label>
+    <div class="row">
+      {#if updater.status === "available"}
+        <button class="btn primary" onclick={() => updater.install()}>下載並安裝 {updater.latest}</button>
+      {:else if updater.status === "downloading"}
+        <span class="small gold">下載中 {Math.round(updater.progress * 100)}%</span>
+      {:else if updater.status === "ready"}
+        <button class="btn primary" onclick={() => updater.restart()}>重新啟動以完成更新</button>
+      {:else}
+        <button class="ghost" disabled={updater.status === "checking"} onclick={() => updater.check()}>{updater.status === "checking" ? "檢查中…" : "檢查更新"}</button>
+      {/if}
+      {#if updater.status === "uptodate"}<span class="small" style="color:var(--ok)">已是最新版</span>{/if}
+      {#if updater.status === "error"}<span class="small" style="color:var(--danger)">檢查失敗：{updater.error}</span>{/if}
+    </div>
+    {#if updater.status === "available" && updater.notes}<p class="small dim" style="white-space:pre-line">{updater.notes}</p>{/if}
   </section>
 
   <section>

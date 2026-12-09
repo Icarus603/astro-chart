@@ -9,6 +9,7 @@
   import { app } from "$lib/state.svelte";
   import { api } from "$lib/api";
   import { importPeopleText } from "$lib/io";
+  import { updater } from "$lib/updater.svelte";
   import { exportCurrentChart } from "$lib/exporter";
   import Icon from "$lib/components/Icon.svelte";
   import PersonSwitcher from "$lib/components/PersonSwitcher.svelte";
@@ -25,7 +26,11 @@
   ];
 
   onMount(() => {
-    app.load();
+    app.load().then(() => {
+      updater.init();
+      // 啟動後稍等一下再靜默檢查，不搶開機的運算
+      if (app.settings.autoUpdate) setTimeout(() => updater.check(true), 6000);
+    });
     const un: (() => void)[] = [];
     listen<string>("menu", async (e) => {
       const id = e.payload;
@@ -92,6 +97,11 @@
     </div>
     <div class="foot">
       <a href="/settings" class:on={active("/settings")}><Icon name="settings" />設定</a>
+      {#if updater.status === "available" || updater.status === "downloading" || updater.status === "ready"}
+        <button class="upd" onclick={() => (updater.status === "ready" ? updater.restart() : updater.status === "available" ? updater.install() : null)}>
+          {#if updater.status === "available"}有新版 {updater.latest}，點此更新{:else if updater.status === "downloading"}下載中 {Math.round(updater.progress * 100)}%{:else}更新完成，點此重新啟動{/if}
+        </button>
+      {/if}
       <div class="tiny muted">資料只存在這台電腦</div>
     </div>
   </nav>
@@ -128,6 +138,7 @@
   .foot { margin-top: auto; display: flex; flex-direction: column; gap: 4px; }
   .foot .tiny { padding: 0 12px; color: var(--slate); }
   main { flex: 1; overflow-y: auto; position: relative; }
+  .upd { height: 32px; margin-bottom: 8px; border-radius: 16px; font-size: var(--fs-note); color: var(--gold-2); background: rgba(212, 178, 106, .12); border: 1px solid var(--gold-dim); }
   .toast {
     position: fixed; bottom: 24px; right: 24px; z-index: 100; padding: 12px 18px; border-radius: 8px; font-size: 14px;
     background: var(--bg-4); border: 1px solid var(--gold-dim); color: var(--gold-2); max-width: 420px;

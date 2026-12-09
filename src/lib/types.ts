@@ -259,4 +259,5 @@ export interface AppSettings {
   ai: { enabled: boolean; model: string; cliPath: string; acknowledged: boolean };
   selfId: string | null;
   showMinorAspects: boolean;
+  autoUpdate: boolean;
 }

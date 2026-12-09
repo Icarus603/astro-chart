@@ -27,6 +27,7 @@ export function defaultSettings(): AppSettings {
     ai: { enabled: false, model: "", cliPath: "", acknowledged: false },
     selfId: null,
     showMinorAspects: false,
+    autoUpdate: true,
   };
 }
 
