@@ -133,7 +133,8 @@
   .people { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 20px; }
   .person { display: flex; flex-direction: column; gap: 18px; transition: border-color .2s; }
   .person.current { border-color: var(--gold-dim); }
-  .name-row { display: flex; align-items: center; gap: 10px; }
+  .name-row { display: flex; align-items: center; gap: 10px; height: 34px; }
+  .name-row .tag { flex: none; height: 22px; box-sizing: border-box; display: inline-flex; align-items: center; padding-top: 0; padding-bottom: 0; }
   .name { font-size: 28px; -webkit-text-stroke: .3px currentColor; color: var(--gold-2); line-height: 1.2; }
   .meta { margin-top: 6px; color: var(--text-2); font-size: var(--fs-small); font-variant-numeric: tabular-nums; }
   .triad { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }

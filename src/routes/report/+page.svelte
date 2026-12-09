@@ -5,7 +5,6 @@
   import { buildReport, reportToMarkdown } from "$lib/interp/report";
   import { saveText } from "$lib/exporter";
   import NoPerson from "$lib/components/NoPerson.svelte";
-  import AiPanel from "$lib/components/AiPanel.svelte";
   import Icon from "$lib/components/Icon.svelte";
 
   const cur = useCurrentChart();
@@ -36,7 +35,6 @@
         {#each report.sections as s (s.id)}
           <a href="#{s.id}" class:on={active === s.id}>{s.title}</a>
         {/each}
-        {#if app.settings.ai.enabled}<a href="#ai" class:on={active === "ai"}>AI 深入整合</a>{/if}
       </nav>
       <div class="tools">
         <button class="chip" class:on={showEvidence} onclick={() => (showEvidence = !showEvidence)}>顯示依據</button>
@@ -77,12 +75,6 @@
         </section>
       {/each}
 
-      {#if app.settings.ai.enabled}
-        <section id="ai" class="no-print">
-          <h2>AI 深入整合</h2>
-          <AiPanel chart={cur.chart} mode="report" />
-        </section>
-      {/if}
       <p class="colophon">本報告由規則與預寫文本組合而成，完全在本機產生，僅供自我探索參考。</p>
     </article>
   </div>

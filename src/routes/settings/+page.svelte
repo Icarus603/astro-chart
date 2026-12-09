@@ -116,11 +116,12 @@
         <span class="knob"></span><span class="tl">{s.ai.enabled ? "已開啟" : "已關閉"}</span>
       </button>
     </div>
-    <p class="small dim">預設關閉。開啟後，報告、問答與關係頁會多出「用 AI 深入整合」按鈕。App 平常的解讀全部是本機規則生成，不需要 AI。</p>
+    <p class="small dim">預設關閉。開啟後，側邊欄會出現「AI 對話」，可以直接和 Claude 聊，它看得到你選擇讓它知道的人物資料與星盤。App 平常的解讀全部是本機規則生成，不需要 AI。</p>
     <ul class="small dim notice">
       <li>會呼叫這台電腦上的 <span class="gold">Claude Code</span>（<code>claude -p</code>），不需要 API key。</li>
       <li>每次使用會消耗你自己的 Claude 訂閱額度。</li>
-      <li>盤面資料（行星位置、相位、你輸入的名字與問題）會送到 Anthropic 處理。出生日期與地點不會直接送出，但盤面本身可推算出生時間。</li>
+      <li>你在 AI 對話中勾選的人物（名字、備註、標籤、星盤，以及你勾選時的出生日期與地點、未來一年行運）和你說的話，會送到 Anthropic 處理。沒勾選的人物不會送出。</li>
+      <li>Claude Code 會把對話紀錄存在這台電腦的 <code>~/.claude/projects/</code>，其中包含你送出的人物資料與星盤；不需要時可自行刪除。</li>
       <li>AI 只負責整合與改寫：位置與相位由 App 計算後交給它，它被設定為不能使用任何工具、不讀取檔案、不載入你自己的 MCP 與設定。</li>
     </ul>
     {#if s.ai.enabled}

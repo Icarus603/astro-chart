@@ -73,8 +73,8 @@
   }
   .avatar.sm { width: 30px; height: 30px; font-size: 17px; }
   .text { display: flex; flex-direction: column; gap: 3px; min-width: 0; flex: 1; }
-  .name { color: var(--gold-2); font-size: var(--fs-ui); line-height: 1.2; display: flex; align-items: center; gap: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .me { font-size: 11px; line-height: 1; padding: 3px 6px; border-radius: 8px; border: 1px solid var(--gold-dim); color: var(--gold); }
+  .name { color: var(--gold-2); font-size: var(--fs-ui); line-height: 20px; height: 20px; display: flex; align-items: center; gap: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .me { flex: none; display: inline-flex; align-items: center; height: 18px; box-sizing: border-box; font-size: 11px; line-height: 1; padding: 0 6px; border-radius: 9px; border: 1px solid var(--gold-dim); color: var(--gold); }
   .sub { color: var(--muted); font-size: var(--fs-note); line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .chev { flex: none; color: var(--muted); }
   .menu {

@@ -6,7 +6,6 @@
   import { signature } from "$lib/interp/engine";
   import { aspectNature, glyph } from "$lib/labels";
   import Wheel from "$lib/components/Wheel.svelte";
-  import AiPanel from "$lib/components/AiPanel.svelte";
   import Stage from "$lib/components/Stage.svelte";
   import Segmented from "$lib/components/Segmented.svelte";
   import PersonPicker from "$lib/components/PersonPicker.svelte";
@@ -142,9 +141,6 @@
                   {/each}
                 </div>
               </section>
-            {/if}
-            {#if app.settings.ai.enabled}
-              <section><AiPanel chart={data.a} mode="relation" context={relationBrief(A.name, B.name, data.synastry, data.composite)} label="用 AI 寫關係解讀" /></section>
             {/if}
           </div>
         {/key}

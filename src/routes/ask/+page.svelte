@@ -5,14 +5,13 @@
   import { useCurrentChart } from "$lib/useChart.svelte";
   import { answer, INTENTS, type Answer } from "$lib/interp/qa";
   import NoPerson from "$lib/components/NoPerson.svelte";
-  import AiPanel from "$lib/components/AiPanel.svelte";
   import Wheel from "$lib/components/Wheel.svelte";
   import Segmented from "$lib/components/Segmented.svelte";
   import type { AspectEvent } from "$lib/types";
 
   const cur = useCurrentChart();
   let input = $state("");
-  let thread = $state<{ q: string; a: Answer; aiOpen?: boolean }[]>([]);
+  let thread = $state<{ q: string; a: Answer }[]>([]);
   let upcoming = $state<AspectEvent[]>([]);
   let highlight = $state<string | null>(null);
   let scroller = $state<HTMLDivElement>();
@@ -76,12 +75,8 @@
                 {#each t.a.followups as f (f)}<button class="chip" onclick={() => ask(f)}>{f}</button>{/each}
               </div>
             {/if}
-            {#if app.settings.ai.enabled && t.a.intent}
-              {#if t.aiOpen}
-                <AiPanel chart={cur.chart} mode="answer" question={t.q} context={`規則引擎的回答：\n${t.a.paragraphs.join("\n")}`} label="用 AI 再展開" />
-              {:else}
-                <button class="ghost more" onclick={() => (thread[i].aiOpen = true)}>用 AI 再展開</button>
-              {/if}
+            {#if app.settings.ai.enabled}
+              <a class="ghost more" href="/ai">到 AI 對話繼續聊 ›</a>
             {/if}
           </article>
         {/each}

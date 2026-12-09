@@ -19,7 +19,7 @@
   // 依用途分組：同組的頁面在導覽中靠在一起
   const groups: { title: string; items: [string, string, string][] }[] = [
     { title: "", items: [["/", "今日天空", "today"], ["/people", "人物庫", "people"]] },
-    { title: "本命", items: [["/chart", "星盤", "chart"], ["/report", "解讀報告", "report"], ["/ask", "問答", "ask"]] },
+    { title: "本命", items: [["/chart", "星盤", "chart"], ["/report", "解讀報告", "report"], ["/ask", "問答", "ask"], ["/ai", "AI 對話", "ai"]] },
     { title: "預測", items: [["/timeline", "行運時間軸", "timeline"], ["/forecast", "推運與回歸", "forecast"], ["/calendar", "天象日曆", "calendar"]] },
     { title: "關係與工具", items: [["/relations", "關係", "relations"], ["/tools", "擇時與校正", "tools"]] },
     { title: "學習", items: [["/guide", "新手導讀", "guide"], ["/encyclopedia", "百科", "encyclopedia"]] },

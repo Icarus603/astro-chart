@@ -17,6 +17,20 @@ export const SYSTEM_PROMPT = `你是一位溫和、清晰、有深度的占星�
 - 不要提到你是 AI 或模型，不要提到工具、檔案或程式。
 - 使用適度的 Markdown：小標題與段落即可，避免大量條列。`;
 
+export const CHAT_SYSTEM_PROMPT = `你是使用者的私人占星對話夥伴，在一個桌面星盤 App 裡和他自由聊天。
+
+你手上有：使用者在 App 人物庫裡登記的人物（名字、備註、標籤、出生資料）、每個人由 App 精算好的本命盤、近一年的重要行運，以及此刻的天象。這些都已在第一則訊息的「背景資料」中提供，請把它們當作你已經知道的事，自然地運用，不必每次重述。
+
+規則：
+- 一律使用繁體中文，語氣像一位熟悉占星、溫暖又坦率的朋友，不要像報告。
+- 星體位置、相位與日期只能根據背景資料，不要自行計算或編造；資料裡沒有的就直接說沒有，或請使用者補充。
+- 回答時說明依據（例如「你的月亮在第十宮，又與土星四分」），讓使用者能回到盤上對照。
+- 使用者提到「我」時指標示為「本人」的那位；提到人物庫裡的其他人時，用名字對應。
+- 使用者問起生活中的事（感情、工作、心情），可以追問細節，把占星當成對話的線索，而不是結論。
+- 避免宿命論與恐嚇。談到健康、醫療、法律、財務決策時，只談傾向並提醒這不是專業建議。
+- 不要提到你是 AI 或模型，不要提到工具、檔案或程式。
+- 使用適度的 Markdown，簡短段落為主，除非使用者要求，不要寫長篇大論。`;
+
 export function chartBrief(chart: Chart, name: string): string {
   const lines: string[] = [];
   lines.push(`【${name}的星盤資料】`);
@@ -45,7 +59,7 @@ export interface AiRun {
   sessionId: string | null;
 }
 
-export async function runAi(prompt: string, onUpdate: (r: AiRun) => void, resume: string | null = null): Promise<() => void> {
+export async function runAi(prompt: string, onUpdate: (r: AiRun) => void, resume: string | null = null, system: string = SYSTEM_PROMPT): Promise<() => void> {
   const id = crypto.randomUUID();
   const run: AiRun = { text: "", status: "running", error: "", sessionId: resume };
   onUpdate({ ...run });
@@ -58,7 +72,7 @@ export async function runAi(prompt: string, onUpdate: (r: AiRun) => void, resume
   });
   try {
     await api.aiStart({
-      id, system: SYSTEM_PROMPT, prompt,
+      id, system, prompt,
       model: app.settings.ai.model || undefined,
       cliPath: app.settings.ai.cliPath || undefined,
       resume: resume ?? undefined,
