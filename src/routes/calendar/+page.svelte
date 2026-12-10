@@ -130,7 +130,7 @@
   .day {
     display: flex; flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 8px;
     height: 104px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px;
-    background: rgba(14,20,40,.5); overflow: hidden; white-space: normal; text-align: left;
+    background: rgba(10, 13, 22,.5); overflow: hidden; white-space: normal; text-align: left;
   }
   .top { display: flex; align-items: center; justify-content: space-between; height: 24px; }
   .day.today { border-color: var(--gold); }

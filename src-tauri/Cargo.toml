@@ -1,6 +1,6 @@
 [package]
 name = "astro-chart"
-version = "1.2.7"
+version = "1.2.8"
 description = "Astro Chart: a desktop natal chart studio"
 authors = ["astro-chart"]
 license = "AGPL-3.0-or-later"
@@ -29,6 +29,7 @@ chrono = { version = "0.4", features = ["serde"] }
 chrono-tz = "0.10"
 tauri-plugin-updater = "2.14.1"
 tauri-plugin-process = "2.4.0"
+tauri-plugin-window-state = "2.5.1"
 
 
 # Read the optimization guideline for more details: https://tauri.app/concept/size/#cargo-configuration

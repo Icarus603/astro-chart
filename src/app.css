@@ -23,10 +23,10 @@
 
 :root {
   /* 色彩 */
-  --bg: #0a0f1f;        /* Night：視窗底 */
-  --bg-2: #0f1529;      /* Vault：側欄與面板 */
-  --bg-3: #141b33;
-  --bg-4: #1a2240;
+  --bg: #07090f;        /* Night：視窗底 */
+  --bg-2: #0c0f18;      /* Vault：側欄與面板 */
+  --bg-3: #11151f;
+  --bg-4: #171c29;
   --line: rgba(212, 178, 106, 0.14);   /* 髮絲線 */
   --line-2: rgba(212, 178, 106, 0.3);
   --gold: #d4b26a;
@@ -79,7 +79,7 @@ body {
     radial-gradient(1px 1px at 52% 58%, rgba(255,255,255,.15), transparent 60%),
     radial-gradient(1.4px 1.4px at 92% 88%, rgba(255,255,255,.2), transparent 60%),
     radial-gradient(1px 1px at 6% 64%, rgba(241,220,164,.22), transparent 60%),
-    radial-gradient(ellipse at 70% -10%, rgba(60, 72, 140, .16), transparent 60%);
+    radial-gradient(ellipse at 70% -10%, rgba(70, 80, 130, .07), transparent 60%);
   background-attachment: fixed;
   color: var(--text);
   font-family: var(--sans);
@@ -169,7 +169,7 @@ a:hover { color: var(--gold-2); }
 
 /* 面板：低存在感；只有可操作物件才有明顯框線 */
 .card {
-  background: rgba(17, 24, 49, .55);
+  background: rgba(14, 17, 26, .55);
   border: 1px solid var(--line);
   border-radius: var(--radius);
   padding: 24px 26px;
@@ -215,7 +215,7 @@ input, select, textarea {
   font: inherit;
   font-size: var(--fs-ui);
   color: var(--text);
-  background: rgba(8, 12, 26, .7);
+  background: rgba(4, 6, 11, .7);
   border: 1px solid var(--line);
   border-radius: 6px;
   padding: 0 10px;

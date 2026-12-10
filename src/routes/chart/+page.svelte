@@ -265,7 +265,7 @@
   .meta { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 6px 0 0; font-size: var(--fs-small); color: var(--text-2); font-variant-numeric: tabular-nums; }
   .controls { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
   .warn { color: var(--tense); font-size: var(--fs-small); margin: 8px 0 0; }
-  .slider { max-width: 860px; margin: 0 auto; padding: 14px 18px; border: 1px solid var(--line); border-radius: 12px; background: rgba(17, 24, 49, .55); }
+  .slider { max-width: 860px; margin: 0 auto; padding: 14px 18px; border: 1px solid var(--line); border-radius: 12px; background: rgba(14, 17, 26, .55); }
   .slider-row { display: flex; align-items: center; gap: 12px; }
   .cross { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
   .panel { scroll-margin-top: 80px; padding-top: 36px; min-height: 60vh; }

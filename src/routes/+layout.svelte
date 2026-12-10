@@ -49,7 +49,7 @@
           height: 860,
           titleBarStyle: "overlay",
           hiddenTitle: true,
-          backgroundColor: "#0b1020",
+          backgroundColor: "#07090f",
         });
       }
     }).then((u) => un.push(u));
@@ -122,7 +122,7 @@
   .drag { position: fixed; top: 0; left: 0; right: 0; height: 28px; z-index: 10; }
   nav.side {
     width: 264px; flex-shrink: 0; padding: var(--top) 20px 14px; display: flex; flex-direction: column; gap: 16px; overflow-y: auto;
-    border-right: 1px solid var(--line); background: rgba(8, 12, 26, .6);
+    border-right: 1px solid var(--line); background: rgba(4, 6, 11, .6);
   }
   .brand { padding: 0 12px; display: flex; align-items: baseline; gap: 12px; }
   .logo { font-size: var(--d-1); --stroke: 0; color: var(--gold-2); letter-spacing: -0.02em; line-height: 1.2; margin: 0; white-space: nowrap; flex-shrink: 0; }

@@ -117,8 +117,8 @@
   <svg class="wheel" class:intro viewBox="-30 -30 1060 1060" role="img" aria-label="星盤圖">
     <defs>
       <radialGradient id="wheel-bg" cx="50%" cy="50%" r="50%">
-        <stop offset="0%" stop-color="#121a36" />
-        <stop offset="100%" stop-color="#0a0f1f" />
+        <stop offset="0%" stop-color="#0f1420" />
+        <stop offset="100%" stop-color="#07090f" />
       </radialGradient>
     </defs>
     <circle cx={C} cy={C} r={R.zo + 14} fill="url(#wheel-bg)" />
@@ -152,7 +152,7 @@
     <circle cx={C} cy={C} r={R.zo + 50} fill="none" stroke="none" />
     <!-- 宮位 -->
     <circle cx={C} cy={C} r={R.houseO} fill="none" stroke="var(--slate)" stroke-width="0.8" />
-    <circle cx={C} cy={C} r={R.houseI} fill="rgba(10,15,31,.55)" stroke="var(--gold-dim)" stroke-width="0.8" />
+    <circle cx={C} cy={C} r={R.houseI} fill="rgba(7, 9, 15,.55)" stroke="var(--gold-dim)" stroke-width="0.8" />
     {#if bi}<circle cx={C} cy={C} r={R.sep} fill="none" stroke="var(--slate)" stroke-width="0.7" stroke-dasharray="2 4" />{/if}
     {#each chart.houses as h, i (h.house)}
       {@const isAngle = chart.timeKnown && (i === 0 || i === 3 || i === 6 || i === 9)}
@@ -175,7 +175,7 @@
         onmouseenter={(e) => { highlight = a.k; showTip(e, `${bodyName(a.k)}　${fmtDeg(a.lon)}`); }}
         onmouseleave={() => { highlight = null; tip = null; }}
         onclick={() => onselect?.(a.k, "inner")} onkeydown={() => {}}>
-        <circle cx={lx} cy={ly} r="20" fill="#0a0f1f" stroke="var(--gold)" stroke-width="1" />
+        <circle cx={lx} cy={ly} r="20" fill="#07090f" stroke="var(--gold)" stroke-width="1" />
         <text x={lx} y={ly} text-anchor="middle" dominant-baseline="central" class="angle-text">{a.k.toUpperCase().replace("ASC", "AC").replace("DSC", "DC")}</text>
       </g>
     {/each}
@@ -290,7 +290,7 @@
   @keyframes aspectsIn { from { opacity: 0; } to { opacity: 1; } }
   @media (prefers-reduced-motion: reduce) { .intro .layer { animation: none; } }
   .tip {
-    position: absolute; pointer-events: none; z-index: 5; background: rgba(14,20,40,.96); border: 1px solid var(--gold-dim);
+    position: absolute; pointer-events: none; z-index: 5; background: rgba(10, 13, 22,.96); border: 1px solid var(--gold-dim);
     color: var(--gold-2); font-size: 13px; line-height: 1.4; padding: 7px 11px; border-radius: 6px; white-space: nowrap;
   }
 </style>

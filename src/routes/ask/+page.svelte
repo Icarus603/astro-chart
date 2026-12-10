@@ -106,11 +106,11 @@
   .qs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .q-pick {
     justify-content: flex-start; text-align: left; white-space: normal; min-height: 52px; padding: 12px 16px;
-    border-radius: 12px; border-color: var(--line); background: rgba(17, 24, 49, .5); color: var(--text); font-size: var(--fs-body);
+    border-radius: 12px; border-color: var(--line); background: rgba(14, 17, 26, .5); color: var(--text); font-size: var(--fs-body);
   }
   .q-pick:hover { border-color: var(--gold-dim); color: var(--gold-2); }
   .q { align-self: flex-end; max-width: 78%; padding: 10px 16px; border-radius: 16px 16px 4px 16px; background: rgba(212,178,106,.14); border: 1px solid rgba(212,178,106,.4); color: var(--gold-2); }
-  .a { max-width: 92%; padding: 22px 24px; border: 1px solid var(--line); border-radius: 4px 16px 16px 16px; background: rgba(17, 24, 49, .55); display: flex; flex-direction: column; gap: 12px; }
+  .a { max-width: 92%; padding: 22px 24px; border: 1px solid var(--line); border-radius: 4px 16px 16px 16px; background: rgba(14, 17, 26, .55); display: flex; flex-direction: column; gap: 12px; }
   .a-tags { display: flex; gap: 6px; }
   .para { margin: 0; line-height: 2; }
   .ev { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }

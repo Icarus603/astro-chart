@@ -48,7 +48,7 @@ export async function exportCurrentChart(name = "星盤") {
     canvas.width = size;
     canvas.height = size;
     const ctx = canvas.getContext("2d")!;
-    ctx.fillStyle = "#0a0f1f";
+    ctx.fillStyle = "#07090f";
     ctx.fillRect(0, 0, size, size);
     ctx.drawImage(img, 0, 0, size, size);
     URL.revokeObjectURL(url);

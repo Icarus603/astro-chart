@@ -54,7 +54,7 @@
   .bar { display: flex; justify-content: center; padding: 14px 0; }
   .bar.sticky {
     position: sticky; top: 0; z-index: 20; margin: 0 -56px; padding: 16px 56px;
-    background: linear-gradient(180deg, rgba(10, 15, 31, .82), rgba(10, 15, 31, .62));
+    background: linear-gradient(180deg, rgba(7, 9, 15, .82), rgba(7, 9, 15, .62));
     backdrop-filter: blur(20px) saturate(1.5); -webkit-backdrop-filter: blur(20px) saturate(1.5);
     border-bottom: 1px solid var(--line);
   }

@@ -66,7 +66,7 @@
   .head { align-self: stretch; position: relative; z-index: 3; }
   .glow {
     position: absolute; left: 50%; top: 52%; width: 90vh; height: 90vh; margin: -45vh 0 0 -45vh; pointer-events: none;
-    background: radial-gradient(closest-side, rgba(70, 86, 160, .24), rgba(212, 178, 106, .05) 60%, transparent 78%);
+    background: radial-gradient(closest-side, rgba(70, 80, 130, .1), rgba(212, 178, 106, .05) 60%, transparent 78%);
   }
   .wheel {
     position: relative; flex: none; aspect-ratio: 1; max-width: 100%;
@@ -83,7 +83,7 @@
      還沒升進畫面前完全看不到，不會在星盤下方留下霧氣 */
   :global(.cover) {
     position: relative; z-index: 2; margin-top: -100vh; padding-top: 56px;
-    background: linear-gradient(180deg, rgba(10, 15, 31, 0) 0, var(--bg) 72px);
+    background: linear-gradient(180deg, rgba(7, 9, 15, 0) 0, var(--bg) 72px);
   }
   .still ~ :global(.cover) { margin-top: 0; padding-top: 0; background: none; }
 </style>

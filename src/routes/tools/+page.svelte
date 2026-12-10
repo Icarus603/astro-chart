@@ -205,7 +205,7 @@
   .results { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
   .win {
     display: flex; flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 8px; text-align: left;
-    padding: 18px 20px; border: 1px solid var(--line); border-radius: 12px; background: rgba(17, 24, 49, .5); min-height: 0; white-space: normal;
+    padding: 18px 20px; border: 1px solid var(--line); border-radius: 12px; background: rgba(14, 17, 26, .5); min-height: 0; white-space: normal;
   }
   .cand:hover, .cand.opened { border-color: var(--gold-dim); }
   .w-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
