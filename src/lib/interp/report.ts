@@ -99,7 +99,6 @@ export function reportToMarkdown(r: Report, name: string): string {
     for (const p of s.paragraphs) lines.push(p.text, "");
     if (s.advice) lines.push(`> ${s.advice}`, "");
   }
-  lines.push("---", "由「星盤」App 依規則與預寫文本生成，僅供自我探索參考。");
   return lines.join("\n");
 }
 

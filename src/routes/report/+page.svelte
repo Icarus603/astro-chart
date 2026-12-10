@@ -1,13 +1,17 @@
 <script lang="ts">
   import { app } from "$lib/state.svelte";
-  import { api } from "$lib/api";
   import { useCurrentChart } from "$lib/useChart.svelte";
   import { buildReport, reportToMarkdown } from "$lib/interp/report";
   import { saveText } from "$lib/exporter";
+  import { printDoc } from "$lib/print";
   import NoPerson from "$lib/components/NoPerson.svelte";
   import Icon from "$lib/components/Icon.svelte";
 
   const cur = useCurrentChart();
+  $effect(() => {
+    app.printTitle = app.current ? `${app.current.name}的星盤解讀` : null;
+    return () => { app.printTitle = null; };
+  });
   const report = $derived(cur.chart ? buildReport(cur.chart, app.current?.name ?? "你") : null);
   let showEvidence = $state(false);
   let active = $state("");
@@ -39,7 +43,7 @@
       <div class="tools">
         <button class="chip" class:on={showEvidence} onclick={() => (showEvidence = !showEvidence)}>顯示依據</button>
         <button class="ghost" onclick={() => saveText(`${app.current?.name}的星盤解讀.md`, reportToMarkdown(report, app.current?.name ?? ""), "md")}><Icon name="export" size={16} />匯出 Markdown</button>
-        <button class="ghost" onclick={() => api.printPage()}><Icon name="report" size={16} />列印或存成 PDF</button>
+        <button class="ghost" onclick={() => printDoc()}><Icon name="report" size={16} />列印或存成 PDF</button>
       </div>
     </aside>
     <article class="prose">
@@ -75,7 +79,7 @@
         </section>
       {/each}
 
-      <p class="colophon">本報告由規則與預寫文本組合而成，完全在本機產生，僅供自我探索參考。</p>
+      <p class="colophon no-print">本報告由規則與預寫文本組合而成，完全在本機產生，僅供自我探索參考。</p>
     </article>
   </div>
 {:else}

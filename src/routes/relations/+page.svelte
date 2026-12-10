@@ -24,6 +24,10 @@
 
   const A = $derived(app.person(aId));
   const B = $derived(app.person(bId));
+  $effect(() => {
+    app.printTitle = A && B ? `${A.name}與${B.name}的關係` : null;
+    return () => { app.printTitle = null; };
+  });
 
   $effect(() => {
     const a = A, b = B;

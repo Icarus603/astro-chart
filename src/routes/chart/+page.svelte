@@ -27,6 +27,10 @@
   import type { Aspect, Chart } from "$lib/types";
 
   const cur = useCurrentChart();
+  $effect(() => {
+    app.printTitle = app.current ? `${app.current.name}的星盤` : null;
+    return () => { app.printTitle = null; };
+  });
   let tab = $state<"overview" | "bodies" | "houses" | "aspects" | "patterns" | "stats">("overview");
   let selected = $state<string | null>(null);
   let highlight = $state<string | null>(null);

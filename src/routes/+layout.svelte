@@ -9,6 +9,7 @@
   import { app } from "$lib/state.svelte";
   import { api } from "$lib/api";
   import { importPeopleText } from "$lib/io";
+  import { printDoc } from "$lib/print";
   import { updater } from "$lib/updater.svelte";
   import { exportCurrentChart } from "$lib/exporter";
   import Icon from "$lib/components/Icon.svelte";
@@ -38,7 +39,7 @@
       else if (id === "go-today") goto("/");
       else if (id === "go-people") goto("/people");
       else if (id === "go-calendar") goto("/calendar");
-      else if (id === "print") api.printPage();
+      else if (id === "print") printDoc();
       else if (id === "export-chart") exportCurrentChart();
       else if (id === "new-window") {
         const label = `chart-${Date.now()}`;

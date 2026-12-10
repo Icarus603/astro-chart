@@ -36,6 +36,8 @@ class AppState {
   people = $state<Person[]>([]);
   loaded = $state(false);
   currentId = $state<string | null>(null);
+  /** 目前頁面要列印時使用的檔名（不含副檔名），由各頁面自己設定 */
+  printTitle = $state<string | null>(null);
   toast = $state<{ text: string; kind: "info" | "error" } | null>(null);
   private cache = new Map<string, Promise<Chart>>();
 
