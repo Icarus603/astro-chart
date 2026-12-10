@@ -354,12 +354,12 @@ pub fn run() {
             });
             Ok(())
         })
-        // 紅色關閉鈕對主視窗只是最小化到 Dock，不結束 App；要結束請用 ⌘Q。其他視窗照常關閉。
+        // 紅色關閉鈕對主視窗只是把視窗收起來，不結束 App；點 Dock 圖示或選單列的月相圖示就會回來；要結束請用 ⌘Q。其他視窗照常關閉。
         .on_window_event(|window, event| {
             if let tauri::WindowEvent::CloseRequested { api, .. } = event {
                 if window.label() == "main" {
                     api.prevent_close();
-                    let _ = window.minimize();
+                    let _ = window.hide();
                 }
             }
         })
@@ -390,6 +390,19 @@ pub fn run() {
             save_ai_memory,
             print_page
         ])
-        .run(tauri::generate_context!())
-        .expect("error while running tauri application");
+        .build(tauri::generate_context!())
+        .expect("error while building tauri application")
+        .run(|app, event| {
+            // 視窗被收起來之後，點 Dock 圖示要能把它叫回來
+            #[cfg(target_os = "macos")]
+            if let tauri::RunEvent::Reopen { .. } = event {
+                if let Some(w) = app.get_webview_window("main") {
+                    let _ = w.show();
+                    let _ = w.unminimize();
+                    let _ = w.set_focus();
+                }
+            }
+            #[cfg(not(target_os = "macos"))]
+            let _ = (app, event);
+        });
 }

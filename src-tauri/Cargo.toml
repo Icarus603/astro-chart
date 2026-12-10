@@ -1,6 +1,6 @@
 [package]
 name = "astro-chart"
-version = "1.2.5"
+version = "1.2.6"
 description = "Astro Chart: a desktop natal chart studio"
 authors = ["astro-chart"]
 license = "AGPL-3.0-or-later"
