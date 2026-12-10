@@ -5443,10 +5443,10 @@
 1279891	Tengyue	Tengyue	騰越|腾越	CN	Yunnan	24.9949	98.5128	127133	Asia/Shanghai
 1279945	Jiuquan	Jiuquan	肅州|酒泉|酒泉市|肃州	CN	Gansu	39.7432	98.5174	428346	Asia/Shanghai
 1280003	Gar	Gar	噶爾縣|森格居委會|藏布居委會|阿里地區|噶尔县|森格居委会|藏布居委会|阿里地区	CN	Tibet	32.5012	80.0976	24910	Asia/Shanghai
-1280006	Shigu	Shigu		CN	Yunnan	26.8685	99.9563	21006	Asia/Shanghai
+1280006	Shigu	Shigu	石鼓區|石鼓区	CN	Yunnan	26.8685	99.9563	21006	Asia/Shanghai
 1280023	Shangyun	Shangyun		CN	Yunnan	23.0519	99.8284	44918	Asia/Shanghai
 1280031	Shangpa	Shangpa	上帕	CN	Yunnan	26.9195	98.9516	30129	Asia/Shanghai
-1280037	Shache	Shache		CN	Xinjiang	38.4167	77.2406	128145	Asia/Shanghai
+1280037	Shache	Shache	莎車縣|莎车县	CN	Xinjiang	38.4167	77.2406	128145	Asia/Shanghai
 1280124	Ruidian	Ruidian		CN	Yunnan	25.5317	98.4086	28612	Asia/Shanghai
 1280186	Qushi	Qushi		CN	Yunnan	25.2167	98.6000	42380	Asia/Shanghai
 1280249	Qiemo	Qiemo	且末|且末縣|且末县	CN	Xinjiang	38.1339	85.5299	18893	Asia/Shanghai
@@ -5519,7 +5519,7 @@
 1529452	Hoxtolgay	Hoxtolgay	和什托洛蓋|和什托洛蓋鎮|和什托洛盖|和什托洛盖镇	CN	Xinjiang	46.5187	86.0021	22000	Asia/Urumqi
 1529475	Hejing	Hejing	和靜|和靜縣|和静|和静县	CN	Xinjiang	42.3107	86.3910	46600	Asia/Shanghai
 1529484	Hami	Hami	クムル市|哈密地區|哈密市|哈密地区	CN	Xinjiang	42.8339	93.5060	246373	Asia/Shanghai
-1529504	Fuyun	Fuyun		CN	Xinjiang	46.9919	89.5212	19772	Asia/Shanghai
+1529504	Fuyun	Fuyun	富蘊縣|富蕴县	CN	Xinjiang	46.9919	89.5212	19772	Asia/Shanghai
 1529522	Emin	Emin	額敏|額敏鎮|额敏|额敏镇	CN	Xinjiang	46.5258	83.6342	57782	Asia/Urumqi
 1529528	Xininglu	Xininglu	獨山子|獨山子區|瑪依塔柯山|西寧路|独山子|独山子区|玛依塔柯山|西宁路	CN	Xinjiang	44.3396	84.9043	69361	Asia/Shanghai
 1529529	Dure	Dure	杜熱|杜熱鄉|杜热|杜热乡	CN	Xinjiang	46.5119	88.5339	15253	Asia/Urumqi
@@ -5541,7 +5541,7 @@
 1538378	Panjim	Panjim	潘津	CN	Xinjiang	44.0075	81.4247	25307	Asia/Urumqi
 1549360	Liangji	Liangji		CN	Jiangsu	33.9639	117.9694	52048	Asia/Shanghai
 1549362	Lanshan	Lanshan		CN	Jiangsu	33.9361	117.7250	55442	Asia/Shanghai
-1549365	Qing’an	Qing'an		CN	Jiangsu	33.9694	117.8806	48234	Asia/Shanghai
+1549365	Qing’an	Qing'an	慶安縣|庆安县	CN	Jiangsu	33.9694	117.8806	48234	Asia/Shanghai
 1549428	Malingshan	Malingshan		CN	Jiangsu	34.2035	118.3565	52711	Asia/Shanghai
 1549500	Chenlou	Chenlou		CN	Jiangsu	34.3889	118.0500	48327	Asia/Shanghai
 1549510	Hegou	Hegou		CN	Jiangsu	34.4083	118.1222	44747	Asia/Shanghai
@@ -5562,12 +5562,12 @@
 1549750	Huzhai	Huzhai		CN	Jiangsu	34.6694	117.0083	32231	Asia/Shanghai
 1549754	Heqiao	Heqiao		CN	Jiangsu	34.4528	116.9000	35118	Asia/Shanghai
 1549756	Fanlou	Fanlou		CN	Jiangsu	34.4809	116.8525	62859	Asia/Shanghai
-1549771	Hekou	Hekou		CN	Jiangsu	34.5778	116.8139	47281	Asia/Shanghai
+1549771	Hekou	Hekou	河口區|河口区	CN	Jiangsu	34.5778	116.8139	47281	Asia/Shanghai
 1549774	Songlou	Songlou		CN	Jiangsu	34.5723	116.6024	79763	Asia/Shanghai
 1549795	Sunlou	Sunlou		CN	Jiangsu	34.6667	116.5833	46941	Asia/Shanghai
 1549804	Zhuzhai	Zhuzhai		CN	Jiangsu	34.7611	116.8139	56908	Asia/Shanghai
 1549810	Zhaozhuang	Zhaozhuang		CN	Jiangsu	34.7389	116.4556	53193	Asia/Shanghai
-1549817	Anguo	Anguo		CN	Jiangsu	34.8306	116.8194	82181	Asia/Shanghai
+1549817	Anguo	Anguo	安國市|安国市	CN	Jiangsu	34.8306	116.8194	82181	Asia/Shanghai
 1549819	Shizhai	Shizhai		CN	Jiangsu	34.8056	116.6389	62956	Asia/Shanghai
 1783554	Yaxing	Yaxing	雅星|雅星鎮|雅星镇	CN	Hainan	19.4478	109.2627	76427	Asia/Shanghai
 1783557	Lintan Chengguanzhen	Lintan Chengguanzhen	臨潭|臨潭縣|臨潭城關鎮|临潭|临潭县|临潭城关镇	CN	Gansu	34.6889	103.3524	23035	Asia/Shanghai
@@ -5592,12 +5592,12 @@
 1783940	Zhuji	Zhuji	諸暨|諸暨市|诸暨|诸暨市	CN	Zhejiang	29.7188	120.2423	110721	Asia/Shanghai
 1783956	Zhouqu Chengguanzhen	Zhouqu Chengguanzhen	舟曲|舟曲縣|舟曲城關鎮|舟曲县|舟曲城关镇	CN	Gansu	33.7842	104.3628	21967	Asia/Shanghai
 1783988	Zhucheng	Zhucheng	密州	CN	Shandong	35.9947	119.3975	499285	Asia/Shanghai
-1784055	Zhuanghe	Zhuanghe		CN	Liaoning	39.7008	122.9911	742496	Asia/Shanghai
+1784055	Zhuanghe	Zhuanghe	莊河市|庄河市	CN	Liaoning	39.7008	122.9911	742496	Asia/Shanghai
 1784074	Zhouzhuang	Zhouzhuang	周莊|周莊鎮|周庄|周庄镇	CN	Jiangsu	31.1179	120.8443	22000	Asia/Shanghai
 1784089	Zhouxi	Zhouxi		CN	Guizhou	26.4833	107.9167	16859	Asia/Shanghai
 1784130	Zhoukou	Zhoukou	周口|周口市	CN	Henan	33.6147	114.6499	505171	Asia/Shanghai
 1784157	Zhoujia	Zhoujia	周嘉|周嘉鎮|周嘉镇	CN	Chongqing	30.4191	107.5385	32562	Asia/Shanghai
-1784178	Zhoucun	Zhoucun		CN	Shandong	36.8167	117.8167	122402	Asia/Shanghai
+1784178	Zhoucun	Zhoucun	周村區|周村区	CN	Shandong	36.8167	117.8167	122402	Asia/Shanghai
 1784185	Yuxi	Yuxi	玉渓市|玉溪|玉溪市|紅塔|紅塔區|红塔|红塔区	CN	Yunnan	24.3550	102.5422	103829	Asia/Shanghai
 1784199	Báigōng Jiēdào	Baigong Jiedao	忠縣|忠州|忠州鎮|忠县|忠州镇	CN	Chongqing	30.2949	108.0337	26341	Asia/Shanghai
 1784207	Zhongzhai	Zhongzhai	中寨	CN	Gansu	33.1913	104.4201	19641	Asia/Shanghai
@@ -5625,7 +5625,7 @@
 1784712	Zhengding	Zhengding	正定	CN	Hebei	38.1450	114.5656	193524	Asia/Shanghai
 1784750	Zhelou	Zhelou		CN	Guizhou	24.9667	105.8167	34250	Asia/Shanghai
 1784818	Yongji	Yongji	永濟|永濟市|趙伊|永济|永济市|赵伊	CN	Shanxi	34.8661	110.4403	452000	Asia/Shanghai
-1784820	Xinghua	Xinghua		CN	Jiangsu	32.9392	119.8342	105918	Asia/Shanghai
+1784820	Xinghua	Xinghua	興化市|兴化市	CN	Jiangsu	32.9392	119.8342	105918	Asia/Shanghai
 1784841	Zhaotong	Zhaotong	昭通|昭通市	CN	Yunnan	27.3167	103.7167	787845	Asia/Shanghai
 1784853	Zhaoqing	Zhaoqing	肇慶|肇慶市|肇庆|肇庆市	CN	Guangdong	23.0489	112.4609	1553109	Asia/Shanghai
 1784929	Zhaogezhuang	Zhaogezhuang	趙各莊|赵各庄	CN	Hebei	39.7654	118.4119	86555	Asia/Shanghai
@@ -5643,7 +5643,7 @@
 1785345	Zhancheng	Zhancheng		CN	Jiangsu	34.1750	117.7629	38164	Asia/Shanghai
 1785412	Zhabei	Zhabei	閘北|闸北	CN	Shanghai	31.2586	121.4597	840000	Asia/Shanghai
 1785453	Zaozhuang	Zaozhuang	棗莊市|棗荘市|棗莊|枣庄市	CN	Shandong	34.8647	117.5542	3855601	Asia/Shanghai
-1785462	Zaoyang	Zaoyang		CN	Hubei	32.1272	112.7542	481004	Asia/Shanghai
+1785462	Zaoyang	Zaoyang	棗陽市|枣阳市	CN	Hubei	32.1272	112.7542	481004	Asia/Shanghai
 1785545	Yuyao	Yuyao	餘姚|余姚	CN	Zhejiang	30.0500	121.1494	114177	Asia/Shanghai
 1785566	Yuzhou	Yuzhou	禹州|潁川|颍川	CN	Henan	34.1547	113.4681	87961	Asia/Shanghai
 1785572	Yuxia	Yuxia	餘下|餘下鎮|余下|余下镇	CN	Shaanxi	34.0615	108.6291	60206	Asia/Shanghai
@@ -5658,7 +5658,7 @@
 1785699	Yunmen	Yunmen	雲門|雲門鎮|云门|云门镇	CN	Chongqing	30.0827	106.3238	68698	Asia/Shanghai
 1785710	Yunjinghong	Yunjinghong	允景洪|景洪|景洪市	CN	Yunnan	22.0148	100.7984	205523	Asia/Shanghai
 1785711	Yunjin	Yunjin	雲錦|云锦	CN	Sichuan	29.0818	105.6433	54385	Asia/Shanghai
-1785716	Pizhou	Pizhou		CN	Jiangsu	34.3114	117.9503	343421	Asia/Shanghai
+1785716	Pizhou	Pizhou	邳州市	CN	Jiangsu	34.3114	117.9503	343421	Asia/Shanghai
 1785725	Yunfu	Yunfu	雲浮|雲浮市|云浮|云浮市	CN	Guangdong	22.9279	112.0381	2612800	Asia/Shanghai
 1785738	Yuncheng	Yuncheng	安邑|運城|運城市|运城|运城市	CN	Shanxi	35.0231	110.9928	680036	Asia/Shanghai
 1785777	Yulinshi	Yulinshi	楡林|楡林市|榆林|榆林市	CN	Shaanxi	38.2918	109.7375	90870	Asia/Shanghai
@@ -5669,7 +5669,7 @@
 1785916	Yuepu	Yuepu	月浦	CN	Shanghai	31.4269	121.4214	139328	Asia/Shanghai
 1785964	Yudong	Yudong		CN	Chongqing	29.3850	106.5194	81408	Asia/Shanghai
 1785974	Yuci	Yuci	榆次|榆次區|榆次区	CN	Shanxi	37.6803	112.7319	235929	Asia/Shanghai
-1785980	Yucheng	Yucheng		CN	Shandong	34.9289	116.4653	62365	Asia/Shanghai
+1785980	Yucheng	Yucheng	禹城市	CN	Shandong	34.9289	116.4653	62365	Asia/Shanghai
 1786016	Yuanyang	Yuanyang	鴛鴦|鴛鴦街道|鸳鸯|鸳鸯街道	CN	Chongqing	29.6657	106.5575	37009	Asia/Shanghai
 1786042	Huaiyang	Huaiyang	槐陽|槐阳	CN	Hebei	37.7615	114.5170	81861	Asia/Shanghai
 1786043	Yuanshang	Yuanshang	院上	CN	Shandong	36.7683	120.3456	74253	Asia/Shanghai
@@ -5680,7 +5680,7 @@
 1786150	Youting	Youting	郵亭|郵亭鎮|邮亭|邮亭镇	CN	Chongqing	29.4313	105.7376	44363	Asia/Shanghai
 1786209	Youchou	Youchou	酉酬|酉酬鎮|酉酬镇	CN	Chongqing	28.9635	109.1415	17763	Asia/Shanghai
 1786217	Yongzhou	Yongzhou	永州|永州市	CN	Hunan	26.4239	111.6131	1020715	Asia/Shanghai
-1786232	Yongxing	Yongxing		CN	Gansu	34.2078	105.3289	22079	Asia/Shanghai
+1786232	Yongxing	Yongxing	永興縣|永兴县	CN	Gansu	34.2078	105.3289	22079	Asia/Shanghai
 1786242	Yongxing	Yongxing	永興|永興鎮|永兴|永兴镇	CN	Chongqing	28.9897	106.1761	32535	Asia/Shanghai
 1786249	Yongxin	Yongxin	永新|永新鎮|永新镇	CN	Chongqing	28.9667	106.5333	49951	Asia/Shanghai
 1786272	Yongqing	Yongqing	永清|清水縣|清水县	CN	Gansu	34.7481	106.1269	55595	Asia/Shanghai
@@ -5691,17 +5691,17 @@
 1786382	Yongbei	Yongbei	永北	CN	Yunnan	26.6462	100.7807	60099	Asia/Shanghai
 1786395	Yong’an	Yong'an	奉節縣|永安|永安鎮|奉节县|永安镇	CN	Chongqing	31.0189	109.4595	144314	Asia/Shanghai
 1786408	Yizhuang	Yizhuang		CN	Jiangsu	34.1565	117.5937	34968	Asia/Shanghai
-1786455	Yishui	Yishui		CN	Shandong	35.7847	118.6281	1007100	Asia/Shanghai
+1786455	Yishui	Yishui	沂水縣|沂水县	CN	Shandong	35.7847	118.6281	1007100	Asia/Shanghai
 1786515	Yinma	Yinma		CN	Shandong	36.6608	119.4625	83872	Asia/Shanghai
-1786546	Zhongxiang	Zhongxiang		CN	Hubei	31.1661	112.5831	439394	Asia/Shanghai
+1786546	Zhongxiang	Zhongxiang	鍾祥市|钟祥市	CN	Hubei	31.1661	112.5831	439394	Asia/Shanghai
 1786577	Yingtan	Yingtan	鷹潭|鷹潭市|鹰潭市	CN	Jiangxi	28.2333	117.0000	214229	Asia/Shanghai
 1786587	Yingshang Chengguanzhen	Yingshang Chengguanzhen	穎上城關鎮|颖上城关镇	CN	Anhui	32.6294	116.2701	61771	Asia/Shanghai
 1786620	Yinggen	Yinggen	瓊中黎族苗族自治縣|營根|營根鎮|琼中黎族苗族自治县|营根|营根镇	CN	Hainan	19.0383	109.8400	41835	Asia/Shanghai
 1786640	Chengzhong	Chengzhong	城中|城中街道|應城|应城	CN	Hubei	30.9445	113.5528	265886	Asia/Shanghai
 1786657	Yinchuan	Yinchuan	銀川|銀川市|银川|银川市	CN	Ningxia	38.4681	106.2731	2859074	Asia/Shanghai
-1786676	Yima	Yima		CN	Henan	34.7381	111.8839	147800	Asia/Shanghai
+1786676	Yima	Yima	義馬市|义马市	CN	Henan	34.7381	111.8839	147800	Asia/Shanghai
 1786720	Yigou	Yigou		CN	Henan	35.8114	114.3167	59073	Asia/Shanghai
-1786731	Qingzhou	Qingzhou		CN	Shandong	36.6967	118.4797	236406	Asia/Shanghai
+1786731	Qingzhou	Qingzhou	青州市	CN	Shandong	36.6967	118.4797	236406	Asia/Shanghai
 1786746	Yichun	Yichun	宜春|宜春市	CN	Jiangxi	27.8333	114.4000	1045952	Asia/Shanghai
 1786759	Yicheng	Yicheng	鄢城|鄢城街道	CN	Hubei	31.7047	112.2561	61027	Asia/Shanghai
 1786760	Yixing	Yixing	宜興市|宜城|宜城街道|宜兴市	CN	Jiangsu	31.3606	119.8202	1285785	Asia/Shanghai
@@ -5714,7 +5714,7 @@
 1786910	Yaowan	Yaowan		CN	Jiangsu	34.1833	118.0667	60668	Asia/Shanghai
 1786969	Yaoji	Yaoji		CN	Jiangsu	34.0667	117.8167	65897	Asia/Shanghai
 1787019	Yanzibu	Yanzibu		CN	Jiangsu	34.5056	117.7022	25714	Asia/Shanghai
-1787031	Yanzhou	Yanzhou		CN	Shandong	35.5528	116.8286	375500	Asia/Shanghai
+1787031	Yanzhou	Yanzhou	兗州區|兖州区	CN	Shandong	35.5528	116.8286	375500	Asia/Shanghai
 1787093	Yantai	Yantai	煙臺|煙臺市|烟台|烟台市|煙台市	CN	Shandong	37.4765	121.4408	7102100	Asia/Shanghai
 1787144	Yanliang	Yanliang	閻良|阎良	CN	Shaanxi	34.6592	109.2292	60891	Asia/Shanghai
 1787162	Yanjing	Yanjing	鹽井|鹽井鎮|盐井|盐井镇	CN	Chongqing	29.9449	106.3503	24680	Asia/Shanghai
@@ -5749,7 +5749,7 @@
 1788046	Xuchang	Xuchang	將官池|許昌市|将官池|许昌市	CN	Henan	34.0319	113.8630	1265536	Asia/Shanghai
 1788061	Xuantan	Xuantan	玄灘|玄滩	CN	Sichuan	29.2086	105.5697	69250	Asia/Shanghai
 1788081	Xuancheng	Xuancheng	宣城市	CN	Anhui	30.9525	118.7553	774332	Asia/Shanghai
-1788206	Xixiang	Xixiang		CN	Henan	35.1628	112.8650	60745	Asia/Shanghai
+1788206	Xixiang	Xixiang	西鄉縣|西乡县	CN	Henan	35.1628	112.8650	60745	Asia/Shanghai
 1788207	Xixiang	Xixiang	西鄉|西鄉縣|西乡|西乡县	CN	Shaanxi	32.9870	107.7640	99867	Asia/Shanghai
 1788245	Xiuying	Xiuying	秀英	CN	Hainan	20.0007	110.2936	290000	Asia/Shanghai
 1788268	Xiulin	Xiulin		CN	Hubei	29.7167	112.4000	240082	Asia/Shanghai
@@ -5758,7 +5758,7 @@
 1788402	Xiongzhou	Xiongzhou	雄州	CN	Guangdong	25.1167	114.3000	79050	Asia/Shanghai
 1788406	Huayuan	Huayuan	花園|貴溪|貴溪市|花园|贵溪|贵溪市	CN	Jiangxi	28.2863	117.2066	73732	Asia/Shanghai
 1788450	Xinzhou	Xinzhou	忻州|忻州市|忻府區|忻府区	CN	Shanxi	38.4092	112.7333	544683	Asia/Shanghai
-1788452	Xinzhou	Xinzhou		CN	Hubei	30.8667	114.8000	78767	Asia/Shanghai
+1788452	Xinzhou	Xinzhou	新洲區|新洲区	CN	Hubei	30.8667	114.8000	78767	Asia/Shanghai
 1788461	Xinzhou	Xinzhou	新州|新州鎮|新州镇	CN	Hainan	19.7145	109.3115	67316	Asia/Shanghai
 1788462	Xinzhi	Xinzhi		CN	Shanxi	36.4989	111.7047	72303	Asia/Shanghai
 1788492	Xinzhai	Xinzhai		CN	Shandong	36.4000	118.6167	100168	Asia/Shanghai
@@ -5768,7 +5768,7 @@
 1788561	Xinxing	Xinxing		CN	Shandong	36.0492	119.5414	38200	Asia/Shanghai
 1788572	Xinxiang	Xinxiang	南幹道|新鄉市|南干道|新乡市	CN	Henan	35.1903	113.8015	1047088	Asia/Shanghai
 1788590	Xintian	Xintian	新田|新田鎮|新田镇	CN	Chongqing	30.6987	108.4019	34145	Asia/Shanghai
-1788618	Xintai	Xintai		CN	Shandong	35.9006	117.7519	222459	Asia/Shanghai
+1788618	Xintai	Xintai	新泰市	CN	Shandong	35.9006	117.7519	222459	Asia/Shanghai
 1788638	Xinshi	Xinshi	新市	CN	Hubei	31.0470	113.1410	98422	Asia/Shanghai
 1788669	Xinqiao	Xinqiao	新橋|新橋鎮|新桥|新桥镇	CN	Shanghai	31.0650	121.3075	155856	Asia/Shanghai
 1788720	Xinmin	Xinmin	新民|新民鎮|新民镇	CN	Chongqing	30.9034	109.4668	21912	Asia/Shanghai
@@ -5778,7 +5778,7 @@
 1788869	Shangmei	Shangmei	上梅	CN	Hunan	27.7428	111.2956	75233	Asia/Shanghai
 1788887	Xinhe	Xinhe	新河	CN	Shandong	36.9250	119.5931	69884	Asia/Shanghai
 1788927	Xingtai	Xingtai	ケイ臺市|邢臺|邢臺市|ケイ台市|邢台|邢台市	CN	Hebei	37.0622	114.4927	798770	Asia/Shanghai
-1788944	Xingren	Xingren		CN	Guizhou	25.4333	105.2333	91579	Asia/Shanghai
+1788944	Xingren	Xingren	興仁市|兴仁市	CN	Guizhou	25.4333	105.2333	91579	Asia/Shanghai
 1788974	Xinglong	Xinglong	興隆|興隆鎮|兴隆|兴隆镇	CN	Chongqing	29.8893	106.7062	20333	Asia/Shanghai
 1788984	Xinglong	Xinglong	三角壩|興隆|興隆鎮|三角坝|兴隆|兴隆镇	CN	Chongqing	30.6572	109.4460	41411	Asia/Shanghai
 1789030	Xingguo	Xingguo	興國|秦安縣|兴国|秦安县	CN	Gansu	34.8586	105.6686	95211	Asia/Shanghai
@@ -5787,7 +5787,7 @@
 1789118	Xindian	Xindian		CN	Shandong	36.7975	118.2944	82555	Asia/Shanghai
 1789133	Xindian	Xindian		CN	Yunnan	25.2814	101.5583	29297	Asia/Shanghai
 1789137	Xindi	Xindi		CN	Hubei	29.8167	113.4667	175761	Asia/Shanghai
-1789176	Feicheng	Feicheng		CN	Shandong	36.2486	116.7658	968100	Asia/Shanghai
+1789176	Feicheng	Feicheng	肥城市	CN	Shandong	36.2486	116.7658	968100	Asia/Shanghai
 1789181	Xincheng	Xincheng	新城	CN	Gansu	34.6743	103.5868	20535	Asia/Shanghai
 1789198	Xinshi	Xinshi	新市|新市鎮|新市镇	CN	Chongqing	29.9600	107.1041	21578	Asia/Shanghai
 1789262	Xinyi	Xinyi	新安|新安鎮|新沂|新安镇	CN	Jiangsu	34.3842	118.3462	300511	Asia/Shanghai
@@ -5798,7 +5798,7 @@
 1789496	Xigang	Xigang	習崗|賀蘭縣|习岗|贺兰县	CN	Ningxia	38.5526	106.3481	112061	Asia/Shanghai
 1789546	Xiema	Xiema	歇馬|歇馬鎮|歇马|歇马镇	CN	Chongqing	29.7741	106.3688	60933	Asia/Shanghai
 1789647	Xichang	Xichang	西昌|西昌市	CN	Sichuan	27.8964	102.2634	481796	Asia/Shanghai
-1789649	Xichang	Xichang		CN	Guangxi	21.6333	108.9500	80064	Asia/Shanghai
+1789649	Xichang	Xichang	西昌市	CN	Guangxi	21.6333	108.9500	80064	Asia/Shanghai
 1789691	Xiazhuang	Xiazhuang		CN	Shandong	36.4492	119.8356	88710	Asia/Shanghai
 1789693	Xiazhuang	Xiazhuang		CN	Shandong	34.9161	118.6389	63285	Asia/Shanghai
 1789699	Xiazhuang	Xiazhuang		CN	Yunnan	25.4000	100.8333	53954	Asia/Shanghai
@@ -5814,7 +5814,7 @@
 1790254	Xiaogan	Xiaogan	孝感|孝感市	CN	Hubei	30.9269	113.9222	908266	Asia/Shanghai
 1790296	Xiaochuan	Xiaochuan	小川|小川鎮|小川镇	CN	Gansu	33.6806	105.5616	18098	Asia/Shanghai
 1790353	Xianyang	Xianyang	咸陽|咸陽市|鹹陽|鹹陽市|咸阳|咸阳市	CN	Shaanxi	34.3378	108.7026	1034081	Asia/Shanghai
-1790371	Xiantao	Xiantao		CN	Hubei	30.3708	113.4429	239406	Asia/Shanghai
+1790371	Xiantao	Xiantao	仙桃市	CN	Hubei	30.3708	113.4429	239406	Asia/Shanghai
 1790379	Xianshuigu	Xianshuigu	鹹水沽|鹹水沽鎮|津南|津南區|咸水沽|咸水沽镇|津南区	CN	Tianjin	38.9850	117.3828	74028	Asia/Shanghai
 1790392	Xiannü	Xiannue	仙女|江都市	CN	Jiangsu	32.4281	119.5605	83936	Asia/Shanghai
 1790396	Xianning	Xianning	咸寧市|咸宁市	CN	Hubei	29.8435	114.3220	512517	Asia/Shanghai
@@ -5835,7 +5835,7 @@
 1790840	Wuzhou	Wuzhou	梧州|梧州市	CN	Guangxi	23.4805	111.2885	761948	Asia/Shanghai
 1790842	Wuzhong	Wuzhong	吳忠|吳忠市|吳忠鎮|吴忠|吴忠市|吴忠镇	CN	Ningxia	37.9867	106.2010	7202654	Asia/Shanghai
 1790848	Wuzhen	Wuzhen	烏鎮|烏鎮鎮|乌镇|乌镇镇	CN	Zhejiang	30.7454	120.4851	60000	Asia/Shanghai
-1790885	Wuyang	Wuyang		CN	Anhui	31.9925	116.2472	79070	Asia/Shanghai
+1790885	Wuyang	Wuyang	舞陽縣|舞阳县	CN	Anhui	31.9925	116.2472	79070	Asia/Shanghai
 1790894	Wuxue	Wuxue	武穴|武穴街道	CN	Hubei	29.8506	115.5525	220661	Asia/Shanghai
 1790920	Wushan	Wushan	巫山縣|巫峽|巫峽鎮|巫山县|巫峡|巫峡镇	CN	Chongqing	31.0775	109.8764	117873	Asia/Shanghai
 1790923	Wuxi	Wuxi	無錫|無錫市|无锡|无锡市	CN	Jiangsu	31.5689	120.2886	4396835	Asia/Shanghai
@@ -5855,10 +5855,10 @@
 1791300	Wudong	Wudong	五洞|五洞鎮|五洞镇	CN	Chongqing	30.2099	107.3413	17190	Asia/Shanghai
 1791325	Wuda	Wuda	烏達|烏達區|巴音賽|乌达|乌达区|巴音赛	CN	Inner Mongolia	39.4994	106.7117	122696	Asia/Shanghai
 1791347	Wucheng	Wucheng	五城|五城鎮|五城镇	CN	Anhui	29.6008	118.1749	60212	Asia/Shanghai
-1791351	Wuchang	Wuchang		CN	Hubei	30.5431	114.3007	1102188	Asia/Shanghai
+1791351	Wuchang	Wuchang	武昌區|武昌区	CN	Hubei	30.5431	114.3007	1102188	Asia/Shanghai
 1791388	Wenzhou	Wenzhou	溫州|溫州市|温州|温州市	CN	Zhejiang	27.9994	120.6668	2650000	Asia/Shanghai
 1791406	Wenxian Chengguanzhen	Wenxian Chengguanzhen	城關鎮|文縣|文縣城關鎮|城关镇|文县|文县城关镇	CN	Gansu	32.9471	104.6814	31339	Asia/Shanghai
-1791428	Wenshang	Wenshang		CN	Shandong	35.7275	116.4961	59455	Asia/Shanghai
+1791428	Wenshang	Wenshang	汶上縣|汶上县	CN	Shandong	35.7275	116.4961	59455	Asia/Shanghai
 1791439	Wenquan	Wenquan	溫泉|溫泉鎮|温泉|温泉镇	CN	Chongqing	31.3591	108.5222	39402	Asia/Shanghai
 1791464	Wenling	Wenling	溫嶺|温岭	CN	Zhejiang	28.3752	121.3842	67433	Asia/Shanghai
 1791484	Wenjiang	Wenjiang	文江	CN	Sichuan	28.3881	104.5634	68433	Asia/Shanghai
@@ -5885,7 +5885,7 @@
 1792087	Yinzhu	Yinzhu	隱珠|隐珠	CN	Shandong	35.8786	119.9753	75656	Asia/Shanghai
 1792105	Wangfen	Wangfen		CN	Shandong	36.5500	118.3833	48052	Asia/Shanghai
 1792232	Waina	Waina	外納|外纳	CN	Gansu	33.2064	105.0497	19394	Asia/Shanghai
-1792260	Wafangdian	Wafangdian		CN	Liaoning	39.6183	122.0081	454338	Asia/Shanghai
+1792260	Wafangdian	Wafangdian	瓦房店市	CN	Liaoning	39.6183	122.0081	454338	Asia/Shanghai
 1792289	Tuxiang	Tuxiang	吐祥|吐祥鎮|熊家塝|吐祥镇	CN	Chongqing	30.7129	109.1556	41011	Asia/Shanghai
 1792301	Tushan	Tushan		CN	Jiangsu	34.2208	117.8369	42853	Asia/Shanghai
 1792359	Huangshan	Huangshan	屯溪|屯溪區|黃山市|黃山|屯溪区|黄山|黄山市	CN	Anhui	29.7114	118.3125	460786	Asia/Shanghai
@@ -5908,7 +5908,7 @@
 1793036	Chengtangcun	Chengtangcun	滕縣|滕州|滕州市|程堂村|滕县	CN	Shandong	35.0836	117.1907	1756300	Asia/Shanghai
 1793089	Taozhuang	Taozhuang		CN	Shandong	34.8500	117.3333	60137	Asia/Shanghai
 1793092	Taozhou	Taozhou	廣德|桃州|桃州鎮|广德|桃州镇	CN	Anhui	30.9064	119.4086	146610	Asia/Shanghai
-1793102	Taoyuan	Taoyuan		CN	Jiangsu	33.8528	117.7703	52861	Asia/Shanghai
+1793102	Taoyuan	Taoyuan	桃源縣|桃源县	CN	Jiangsu	33.8528	117.7703	52861	Asia/Shanghai
 1793139	Taoluo	Taoluo		CN	Shandong	35.2739	119.3703	61852	Asia/Shanghai
 1793142	Taolin	Taolin		CN	Shandong	35.8001	119.5340	31795	Asia/Shanghai
 1793230	Tantou	Tantou	潭頭|潭頭鎮|潭头|潭头镇	CN	Fujian	26.0303	119.5974	69050	Asia/Shanghai
@@ -5946,7 +5946,7 @@
 1794067	Songbai	Songbai	松柏	CN	Hubei	31.7569	110.6725	31207	Asia/Shanghai
 1794103	Shangsi	Shangsi	上思|思陽|思阳	CN	Guangxi	22.1563	107.9795	71468	Asia/Shanghai
 1794126	Sitou	Sitou		CN	Shandong	36.3128	118.4119	56289	Asia/Shanghai
-1794140	Sishui	Sishui		CN	Shandong	35.6489	117.2758	552300	Asia/Shanghai
+1794140	Sishui	Sishui	泗水縣|泗水县	CN	Shandong	35.6489	117.2758	552300	Asia/Shanghai
 1794203	Simen	Simen	四門|四门	CN	Gansu	34.6222	105.0128	27168	Asia/Shanghai
 1794209	Pu'er	Pu'er	思茅|思茅鎮|普洱市|思茅镇	CN	Yunnan	22.7886	100.9748	296565	Asia/Shanghai
 1794227	Dachang Shandao	Dachang Shandao	大長山島|大長山島鎮|大长山岛|大长山岛镇	CN	Liaoning	39.2756	122.6000	29717	Asia/Shanghai
@@ -5958,15 +5958,15 @@
 1794461	Shuikou	Shuikou		CN	Guizhou	25.9128	109.3136	26827	Asia/Shanghai
 1794465	Shuikou	Shuikou	水口|水口鎮|水口镇	CN	Guangdong	23.9837	115.8958	62321	Asia/Shanghai
 1794478	Shuijiang	Shuijiang	水江|水江鎮|水江镇	CN	Chongqing	29.2476	107.2844	50918	Asia/Shanghai
-1794479	Laixi	Laixi		CN	Shandong	36.8592	120.5269	341470	Asia/Shanghai
+1794479	Laixi	Laixi	萊西市|莱西市	CN	Shandong	36.8592	120.5269	341470	Asia/Shanghai
 1794592	Shuangshi	Shuangshi	雙石|雙石鎮|双石|双石镇	CN	Chongqing	29.4003	105.8378	24315	Asia/Shanghai
 1794650	Shuanglong	Shuanglong	雙龍|雙龍鎮|双龙|双龙镇	CN	Chongqing	29.9597	107.2036	29213	Asia/Shanghai
 1794682	Shuangjiang	Shuangjiang	雙江|雙江鎮|向家壩|双江|双江镇|向家坝	CN	Chongqing	30.2175	105.7452	33771	Asia/Shanghai
 1794686	Shuangjiang	Shuangjiang		CN	Guizhou	25.9667	108.9242	16773	Asia/Shanghai
 1794700	Shuanghe	Shuanghe	雙河|雙河鎮|双河|双河镇	CN	Chongqing	29.3207	105.5694	49411	Asia/Shanghai
 1794725	Shuanggou	Shuanggou		CN	Jiangsu	34.0353	117.5781	45697	Asia/Shanghai
-1794782	Shouxian	Shouxian		CN	Jiangsu	34.8465	116.4588	76030	Asia/Shanghai
-1794794	Shouguang	Shouguang		CN	Shandong	36.8800	118.7375	473620	Asia/Shanghai
+1794782	Shouxian	Shouxian	壽縣|寿县	CN	Jiangsu	34.8465	116.4588	76030	Asia/Shanghai
+1794794	Shouguang	Shouguang	壽光市|寿光市	CN	Shandong	36.8800	118.7375	473620	Asia/Shanghai
 1794806	Huinong	Huinong	惠農區|惠农区	CN	Ningxia	39.2333	106.7694	136570	Asia/Shanghai
 1794825	Shizilu	Shizilu		CN	Shandong	35.1711	118.8289	86749	Asia/Shanghai
 1794903	Shiyan	Shiyan	十堰|十堰市	CN	Hubei	32.6475	110.7781	3460000	Asia/Shanghai
@@ -5974,7 +5974,7 @@
 1794948	Shiwan	Shiwan		CN	Guangxi	21.7500	109.2000	40330	Asia/Shanghai
 1794949	Shituo	Shituo	石沱|石沱鎮|石沱镇	CN	Chongqing	29.7161	107.1356	26144	Asia/Shanghai
 1794971	Shitanjing	Shitanjing		CN	Ningxia	39.2342	106.3439	78765	Asia/Shanghai
-1795026	Shiquan	Shiquan		CN	Shaanxi	33.0408	108.2364	53422	Asia/Shanghai
+1795026	Shiquan	Shiquan	石泉縣|石泉县	CN	Shaanxi	33.0408	108.2364	53422	Asia/Shanghai
 1795029	Shiqiaozi	Shiqiaozi		CN	Shandong	36.1617	119.2631	58538	Asia/Shanghai
 1795055	Shiqiao	Shiqiao	市橋|市橋街道|番禺|市桥|市桥街道	CN	Guangdong	22.9464	113.3577	135308	Asia/Shanghai
 1795060	Shiqi	Shiqi	石岐|石岐街道	CN	Guangdong	22.5168	113.3852	257472	Asia/Shanghai
@@ -6008,10 +6008,10 @@
 1795860	Shaoshan	Shaoshan	韶山|韶山市	CN	Hunan	27.9167	112.5167	118000	Asia/Shanghai
 1795874	Shaoguan	Shaoguan	韶關|韶關市|韶関市|韶关|韶关市	CN	Guangdong	24.8000	113.5833	1028460	Asia/Shanghai
 1795880	Shaodian	Shaodian		CN	Jiangsu	34.1333	118.4333	32448	Asia/Shanghai
-1795919	Shancheng	Shancheng		CN	Shandong	34.7953	116.0817	74459	Asia/Shanghai
+1795919	Shancheng	Shancheng	山城區|山城区	CN	Shandong	34.7953	116.0817	74459	Asia/Shanghai
 1795928	Shanwei	Shanwei	汕尾|汕尾市	CN	Guangdong	22.7820	115.3475	491766	Asia/Shanghai
 1795940	Shantou	Shantou	汕頭|汕頭市|潮汕|汕头|汕头市	CN	Guangdong	23.3549	116.6788	3838900	Asia/Shanghai
-1795941	Shanting	Shanting		CN	Shandong	35.0753	117.4578	80843	Asia/Shanghai
+1795941	Shanting	Shanting	山亭區|山亭区	CN	Shandong	35.0753	117.4578	80843	Asia/Shanghai
 1795986	Shankou	Shankou		CN	Guangxi	21.6000	109.7167	70153	Asia/Shanghai
 1795993	Shanji	Shanji		CN	Jiangsu	34.2047	117.5956	50617	Asia/Shanghai
 1796068	Shangluo	Shangluo	商洛市	CN	Shaanxi	33.8667	109.9306	531696	Asia/Shanghai
@@ -6040,7 +6040,7 @@
 1797063	Rui’an	Rui'an	瑞安	CN	Zhejiang	27.7761	120.6586	1125000	Asia/Shanghai
 1797091	Tongren	Tongren	同仁|同仁縣|同仁市|隆務|隆務鎮|同仁县|隆务|隆务镇	CN	Qinghai	35.5148	102.0160	103700	Asia/Shanghai
 1797100	Ronglong	Ronglong	榮隆|榮隆鎮|荣隆|荣隆镇	CN	Chongqing	29.4359	105.4487	32983	Asia/Shanghai
-1797106	Rongjiang	Rongjiang		CN	Yunnan	26.5500	101.2500	32291	Asia/Shanghai
+1797106	Rongjiang	Rongjiang	榕江縣|榕江县	CN	Yunnan	26.5500	101.2500	32291	Asia/Shanghai
 1797120	Fuqing	Fuqing	福清	CN	Fujian	25.7294	119.3747	67397	Asia/Shanghai
 1797121	Jieyang	Jieyang	掲陽市|揭陽|揭陽市|揭阳|揭阳市	CN	Guangdong	23.5418	116.3658	1899394	Asia/Shanghai
 1797126	Rizhuang	Rizhuang	日莊|日庄	CN	Shandong	36.9508	120.3831	43758	Asia/Shanghai
@@ -6048,7 +6048,7 @@
 1797161	Renyi	Renyi	仁義|仁義鎮|仁义|仁义镇	CN	Chongqing	29.5074	105.4783	38864	Asia/Shanghai
 1797172	Renxian	Renxian	仁賢|仁賢鎮|沙河鋪|仁贤|仁贤镇|沙河铺	CN	Chongqing	30.6609	107.6790	21499	Asia/Shanghai
 1797181	Renqiu	Renqiu	任丘|任丘市	CN	Hebei	38.7094	116.1009	98569	Asia/Shanghai
-1797213	Renhe	Renhe		CN	Yunnan	26.4167	101.0167	24903	Asia/Shanghai
+1797213	Renhe	Renhe	仁和區|仁和区	CN	Yunnan	26.4167	101.0167	24903	Asia/Shanghai
 1797264	Quzhou	Quzhou	衢州|衢州市	CN	Zhejiang	28.9594	118.8686	902767	Asia/Shanghai
 1797318	Qujing	Qujing	曲靖|曲靖市	CN	Yunnan	25.4833	103.7833	1408500	Asia/Shanghai
 1797333	Qufu	Qufu	曲阜市	CN	Shandong	35.5967	116.9911	85144	Asia/Shanghai
@@ -6056,12 +6056,12 @@
 1797417	Wuxi	Wuxi	浯溪|浯溪鎮|浯溪镇	CN	Hunan	26.5844	111.8590	66442	Asia/Shanghai
 1797438	Zhuangyuan	Zhuangyuan	莊園|棲霞市|庄园|栖霞市	CN	Shandong	37.3055	120.8275	79106	Asia/Shanghai
 1797471	Qiuji	Qiuji		CN	Jiangsu	33.8000	118.0000	76343	Asia/Shanghai
-1797505	Qishan	Qishan		CN	Jiangsu	34.6333	116.8000	51750	Asia/Shanghai
+1797505	Qishan	Qishan	岐山縣|岐山县	CN	Jiangsu	34.6333	116.8000	51750	Asia/Shanghai
 1797514	Qisha	Qisha		CN	Guangxi	21.5750	108.4790	44561	Asia/Shanghai
 1797535	Qiongshan	Qiongshan	瓊山|瓊山區|琼山|琼山区	CN	Hainan	20.0086	110.3538	87657	Asia/Shanghai
 1797543	Qionghu	Qionghu	沅江市|瓊湖|琼湖	CN	Hunan	28.8412	112.3551	66145	Asia/Shanghai
 1797551	Qinzhou	Qinzhou	欽州|欽州市|钦州|钦州市	CN	Guangxi	21.9825	108.6506	1296300	Asia/Shanghai
-1797575	Qinnan	Qinnan		CN	Jiangsu	33.2531	119.9133	55975	Asia/Shanghai
+1797575	Qinnan	Qinnan	欽南區|钦南区	CN	Jiangsu	33.2531	119.9133	55975	Asia/Shanghai
 1797595	Qinhuangdao	Qinhuangdao	秦皇島|秦皇島市|秦皇岛|秦皇岛市	CN	Hebei	39.9410	119.5894	759718	Asia/Shanghai
 1797632	Yizhou	Yizhou	宜州	CN	Guangxi	24.5000	108.6667	155872	Asia/Shanghai
 1797658	Jinjiang	Jinjiang	晉江|晉江市|青陽|青陽鎮|晋江|晋江市|青阳|青阳镇	CN	Fujian	24.8198	118.5742	1416151	Asia/Shanghai
@@ -6097,8 +6097,8 @@
 1798524	Pudong	Pudong	上海浦東|浦東|浦東新區|上海浦东|浦东|浦东新区|浦東新区	CN	Shanghai	31.2400	121.5009	5681512	Asia/Shanghai
 1798537	Pu’an	Pu'an	劍閣縣|普安|普安鎮|剑阁县|普安镇	CN	Sichuan	32.0373	105.4669	42577	Asia/Shanghai
 1798548	Poyang	Poyang	鄱陽|鄱陽縣|鄱陽鎮|鄱阳|鄱阳县|鄱阳镇	CN	Jiangxi	28.9924	116.6675	70787	Asia/Shanghai
-1798632	Pingyin	Pingyin		CN	Shandong	36.2831	116.4453	374900	Asia/Shanghai
-1798634	Pingyi	Pingyi		CN	Shandong	35.5006	117.6308	78254	Asia/Shanghai
+1798632	Pingyin	Pingyin	平陰縣|平阴县	CN	Shandong	36.2831	116.4453	374900	Asia/Shanghai
+1798634	Pingyi	Pingyi	平邑縣|平邑县	CN	Shandong	35.5006	117.6308	78254	Asia/Shanghai
 1798636	Gutao	Gutao	古陶|古陶鎮|平遙縣|平遙県|古陶镇|平遥县|平遥県	CN	Shanxi	37.2025	112.1781	42000	Asia/Shanghai
 1798654	Pingxiang	Pingxiang	萍鄉|萍鄉市|萍郷|萍郷市|萍乡|萍乡市	CN	Jiangxi	27.6167	113.8535	893550	Asia/Shanghai
 1798655	Pingxiang	Pingxiang	萍鄉|萍乡	CN	Guangxi	22.0969	106.7567	129843	Asia/Shanghai
@@ -6106,12 +6106,12 @@
 1798713	Pingshan	Pingshan	平山	CN	Guangdong	22.9938	114.7131	113631	Asia/Shanghai
 1798733	Pingnan	Pingnan	平南|平南鎮|平南镇	CN	Guangxi	23.5418	110.3893	62483	Asia/Shanghai
 1798760	Pingliang	Pingliang	平涼|平涼市|平凉|平凉市	CN	Gansu	35.5392	106.6861	504848	Asia/Shanghai
-1798763	Pingli	Pingli		CN	Shaanxi	32.3847	109.3456	45493	Asia/Shanghai
+1798763	Pingli	Pingli	平利縣|平利县	CN	Shaanxi	32.3847	109.3456	45493	Asia/Shanghai
 1798778	Pingjin	Pingjin	屏錦|屏錦鎮|屏锦|屏锦镇	CN	Chongqing	30.6118	107.5450	55139	Asia/Shanghai
 1798821	Pingdu	Pingdu	平度	CN	Shandong	36.7844	119.9464	542234	Asia/Shanghai
 1798827	Pingdingshan	Pingdingshan	平頂山|平頂山市|平顶山|平顶山市	CN	Henan	33.7309	113.3155	979130	Asia/Shanghai
 1798886	Pianjiao	Pianjiao		CN	Yunnan	26.0167	100.5833	24575	Asia/Shanghai
-1798900	Pengze	Pengze		CN	Jiangxi	29.8988	116.5457	350000	Asia/Shanghai
+1798900	Pengze	Pengze	彭澤縣|彭泽县	CN	Jiangxi	29.8988	116.5457	350000	Asia/Shanghai
 1798919	Pengpu	Pengpu	彭浦	CN	Shanghai	31.2855	121.4367	152725	Asia/Shanghai
 1798946	Pengcheng	Pengcheng		CN	Hebei	36.4311	114.1700	68442	Asia/Shanghai
 1798972	Peicheng	Peicheng		CN	Jiangsu	34.7361	116.9247	195363	Asia/Shanghai
@@ -6121,7 +6121,7 @@
 1799100	Pan’an	Pan'an	磐安鎮|磐安镇	CN	Gansu	34.7547	105.1117	70072	Asia/Shanghai
 1799117	Paipu	Paipu	排浦|排浦鎮|排浦镇	CN	Hainan	19.6398	109.1586	17577	Asia/Shanghai
 1799194	Guang’an	Guang'an	廣安市|广安市	CN	Sichuan	30.4741	106.6370	858159	Asia/Shanghai
-1799348	Ningyang	Ningyang		CN	Shandong	35.7642	116.7914	82994	Asia/Shanghai
+1799348	Ningyang	Ningyang	寧陽縣|宁阳县	CN	Shandong	35.7642	116.7914	82994	Asia/Shanghai
 1799352	Yutan	Yutan	寧鄉縣|玉潭|宁乡县	CN	Hunan	28.2583	112.5605	55312	Asia/Shanghai
 1799362	Hanyuan	Hanyuan	寧強|寧強縣|漢源|漢源鎮|宁强|宁强县|汉源|汉源镇	CN	Shaanxi	32.8340	106.2503	50440	Asia/Shanghai
 1799383	Ninghai	Ninghai	寧海|寧海街道|宁海|宁海街道	CN	Shandong	37.3842	121.6086	56937	Asia/Shanghai
@@ -6137,7 +6137,7 @@
 1799714	Nantou	Nantou	南頭|南頭街道|南头|南头街道	CN	Guangdong	22.5356	113.9156	25294	Asia/Shanghai
 1799722	Nantong	Nantong	南通|南通市	CN	Jiangsu	32.0303	120.8747	2273326	Asia/Shanghai
 1799749	Nanshu	Nanshu	南墅|南墅鎮|南墅镇	CN	Shandong	37.0201	120.3373	40188	Asia/Shanghai
-1799823	Nanqiao	Nanqiao		CN	Shanghai	30.9161	121.4494	361185	Asia/Shanghai
+1799823	Nanqiao	Nanqiao	南譙區|南谯区	CN	Shanghai	30.9161	121.4494	361185	Asia/Shanghai
 1799832	Pucheng	Pucheng	南浦|南浦鎮|浦城|浦城縣|南浦镇|浦城县	CN	Fujian	27.9233	118.5333	59832	Asia/Shanghai
 1799845	Nanping	Nanping	南平|南平鎮|南平镇	CN	Chongqing	29.0864	106.9872	32888	Asia/Shanghai
 1799846	Nanping	Nanping	南平|南平市	CN	Fujian	26.6450	118.1736	467875	Asia/Shanghai
@@ -6146,7 +6146,7 @@
 1799908	Nanlong	Nanlong	南隆	CN	Sichuan	31.3533	106.0631	63405	Asia/Shanghai
 1799962	Nanjing	Nanjing	南京|南京市	CN	Jiangsu	32.0617	118.7778	9314685	Asia/Shanghai
 1799986	Nanjian	Nanjian	南澗|南涧	CN	Yunnan	25.0449	100.5144	50083	Asia/Shanghai
-1800006	Nanhu	Nanhu		CN	Shandong	35.4878	119.3458	61034	Asia/Shanghai
+1800006	Nanhu	Nanhu	南湖區|南湖区	CN	Shandong	35.4878	119.3458	61034	Asia/Shanghai
 1800065	Nangong	Nangong	南宮|南宫	CN	Hebei	37.3546	115.3888	82386	Asia/Shanghai
 1800088	Nanfeng	Nanfeng	南豐|南豐鎮|南丰|南丰镇	CN	Guangdong	23.7269	111.7972	86129	Asia/Shanghai
 1800089	Nanfeng	Nanfeng	南豐|南豐鎮|南丰|南丰镇	CN	Hainan	19.4102	109.5502	23669	Asia/Shanghai
@@ -6162,8 +6162,8 @@
 1800334	Mudong	Mudong	木洞|木洞鎮|木洞镇	CN	Chongqing	29.5733	106.8393	36704	Asia/Shanghai
 1800430	Miyang	Miyang	彌勒|彌勒縣|彌陽|弥勒|弥勒县|弥阳	CN	Yunnan	24.4042	103.4428	72485	Asia/Shanghai
 1800480	Minhang	Minhang	閔行|闵行	CN	Shanghai	31.1088	121.3747	2716600	Asia/Shanghai
-1800498	Mingshui	Mingshui		CN	Shandong	36.7167	117.5000	114858	Asia/Shanghai
-1800519	Mingguang	Mingguang		CN	Anhui	32.7802	117.9638	645000	Asia/Shanghai
+1800498	Mingshui	Mingshui	明水縣|明水县	CN	Shandong	36.7167	117.5000	114858	Asia/Shanghai
+1800519	Mingguang	Mingguang	明光市	CN	Anhui	32.7802	117.9638	645000	Asia/Shanghai
 1800521	Minggang	Minggang		CN	Henan	32.4586	114.0486	67945	Asia/Shanghai
 1800524	Mingcun	Mingcun	明村	CN	Shandong	36.7536	119.6408	53926	Asia/Shanghai
 1800544	Micheng	Micheng	彌城|弥城	CN	Yunnan	25.3429	100.4873	89144	Asia/Shanghai
@@ -6172,7 +6172,7 @@
 1800627	Mianyang	Mianyang	綿陽|綿陽市|绵阳|绵阳市	CN	Sichuan	31.4678	104.6817	1550000	Asia/Shanghai
 1800629	Mianyang	Mianyang	勉縣|勉陽|勉陽鎮|勉县|勉阳|勉阳镇	CN	Shaanxi	33.1570	106.6945	84606	Asia/Shanghai
 1800657	Mentougou	Mentougou	門頭溝|门头沟	CN	Beijing	39.9382	116.0931	197772	Asia/Shanghai
-1800675	Mengyin	Mengyin		CN	Shandong	35.7069	117.9264	65889	Asia/Shanghai
+1800675	Mengyin	Mengyin	蒙陰縣|蒙阴县	CN	Shandong	35.7069	117.9264	65889	Asia/Shanghai
 1800716	Mengla	Mengla	勐臘|勐腊	CN	Yunnan	21.4623	101.5637	30296	Asia/Shanghai
 1800764	Mengcheng Chengguanzhen	Mengcheng Chengguanzhen	蒙城城關鎮|蒙城城关镇	CN	Anhui	33.2661	116.5661	69916	Asia/Shanghai
 1800770	Meng’a	Meng'a	猛阿	CN	Yunnan	22.1994	100.4169	22540	Asia/Shanghai
@@ -6187,7 +6187,7 @@
 1801243	Maocun	Maocun		CN	Jiangsu	34.3767	117.2506	57649	Asia/Shanghai
 1801355	Malianzhuang	Malianzhuang	馬連莊|馬連莊鎮|马连庄|马连庄镇	CN	Shandong	37.0748	120.4625	42197	Asia/Shanghai
 1801401	Majie	Majie	馬街|马街	CN	Yunnan	25.0319	102.6380	131696	Asia/Shanghai
-1801455	Zhijiang	Zhijiang		CN	Hubei	30.4214	111.7533	408487	Asia/Shanghai
+1801455	Zhijiang	Zhijiang	枝江市	CN	Hubei	30.4214	111.7533	408487	Asia/Shanghai
 1801582	Macheng	Macheng	麻城|麻城市	CN	Hubei	31.1801	115.0221	435076	Asia/Shanghai
 1801615	Maba	Maba	馬壩|马坝	CN	Guangdong	24.6841	113.5984	113609	Asia/Shanghai
 1801620	Ma’anshan	Ma'anshan	馬鞍山|馬鞍山市|马鞍山|马鞍山市	CN	Anhui	31.6858	118.5101	741531	Asia/Shanghai
@@ -6237,10 +6237,10 @@
 1802665	Long’e	Long'e		CN	Guizhou	25.8072	109.2125	16928	Asia/Shanghai
 1802685	Longchi	Longchi	龍池|龍池鎮|龙池|龙池镇	CN	Chongqing	28.6100	109.0492	24814	Asia/Shanghai
 1802686	Longcheng	Longcheng	隴城|陇城	CN	Gansu	35.0010	105.9734	25055	Asia/Shanghai
-1802695	Longchang	Longchang		CN	Guizhou	26.6667	107.9167	18563	Asia/Shanghai
+1802695	Longchang	Longchang	隆昌市	CN	Guizhou	26.6667	107.9167	18563	Asia/Shanghai
 1802788	Licheng	Licheng	凓城|凓城鎮|溧陽市|凓城镇|溧阳市	CN	Jiangsu	31.4281	119.4835	72276	Asia/Shanghai
-1802802	Lixin	Lixin		CN	Gansu	34.9122	105.0806	16753	Asia/Shanghai
-1802811	Lixian	Lixian		CN	Gansu	34.1900	105.1725	58300	Asia/Shanghai
+1802802	Lixin	Lixin	利辛縣|利辛县	CN	Gansu	34.9122	105.0806	16753	Asia/Shanghai
+1802811	Lixian	Lixian	禮縣|礼县	CN	Gansu	34.1900	105.1725	58300	Asia/Shanghai
 1802870	Liuyin	Liuyin	柳蔭|柳蔭鎮|柳荫|柳荫镇	CN	Chongqing	29.9621	106.6100	17505	Asia/Shanghai
 1802875	Guankou	Guankou	關口|瀏陽|瀏陽市|关口|浏阳|浏阳市	CN	Hunan	28.1586	113.6271	1380000	Asia/Shanghai
 1802880	Liuxin	Liuxin		CN	Jiangsu	34.3686	117.1150	65258	Asia/Shanghai
@@ -6254,9 +6254,9 @@
 1803318	Linyi	Linyi	臨沂|臨沂市|临沂|临沂市	CN	Shandong	35.0631	118.3428	2743843	Asia/Shanghai
 1803331	Linxia Chengguanzhen	Linxia Chengguanzhen	臨夏城關鎮|臨夏市|临夏城关镇|临夏市	CN	Gansu	35.6003	103.2064	274466	Asia/Shanghai
 1803334	Linxi	Linxi	林西	CN	Hebei	39.7118	118.4495	100316	Asia/Shanghai
-1803352	Linshui	Linshui		CN	Hebei	36.4247	114.2047	109955	Asia/Shanghai
+1803352	Linshui	Linshui	鄰水縣|邻水县	CN	Hebei	36.4247	114.2047	109955	Asia/Shanghai
 1803353	Linshi	Linshi	藺市|藺市鎮|蔺市|蔺市镇	CN	Chongqing	29.6670	107.1923	41730	Asia/Shanghai
-1803364	Linqu	Linqu		CN	Shandong	36.5156	118.5397	299646	Asia/Shanghai
+1803364	Linqu	Linqu	臨朐縣|临朐县	CN	Shandong	36.5156	118.5397	299646	Asia/Shanghai
 1803365	Linqiong	Linqiong	臨邛|临邛	CN	Sichuan	30.4159	103.4609	55587	Asia/Shanghai
 1803367	Qingnian	Qingnian	臨青|青年|临青	CN	Shandong	36.8409	115.7109	110046	Asia/Shanghai
 1803374	Linping	Linping	臨平|臨平鎮|临平|临平镇	CN	Zhejiang	30.4225	120.2972	78180	Asia/Shanghai
@@ -6264,9 +6264,9 @@
 1803397	Linjiang	Linjiang	臨江|臨江鎮|临江|临江镇	CN	Chongqing	31.0996	108.2196	71149	Asia/Shanghai
 1803402	Linjiacun	Linjiacun		CN	Shandong	35.9939	119.6503	88509	Asia/Shanghai
 1803449	Dongta	Dongta	東塔|東塔鎮|靈武市|东塔|东塔镇|灵武市	CN	Ningxia	38.0814	106.3444	22040	Asia/Shanghai
-1803522	Linghe	Linghe		CN	Shandong	36.3642	119.0769	99069	Asia/Shanghai
-1803549	Lingcheng	Lingcheng		CN	Jiangsu	33.8164	118.1136	53841	Asia/Shanghai
-1803551	Beiliu	Beiliu		CN	Guangxi	22.7072	110.3492	199769	Asia/Shanghai
+1803522	Linghe	Linghe	淩河區|凌河区	CN	Shandong	36.3642	119.0769	99069	Asia/Shanghai
+1803549	Lingcheng	Lingcheng	陵城區|陵城区	CN	Jiangsu	33.8164	118.1136	53841	Asia/Shanghai
+1803551	Beiliu	Beiliu	北流市	CN	Guangxi	22.7072	110.3492	199769	Asia/Shanghai
 1803560	Lingao	Lingao	臨城|臨城鎮|臨高|臨高縣|临城|临城镇|临高|临高县	CN	Hainan	19.9087	109.6872	64874	Asia/Shanghai
 1803564	Linfeng	Linfeng	鄰封|鄰封鎮|邻封|邻封镇	CN	Chongqing	29.8910	107.2197	23868	Asia/Shanghai
 1803567	Linfen	Linfen	臨汾|臨汾市|堯都區|平陽|平陽府|临汾|临汾市|尧都区	CN	Shanxi	36.0889	111.5189	959198	Asia/Shanghai
@@ -6275,7 +6275,7 @@
 1803698	Liji	Liji		CN	Jiangsu	33.7667	117.7833	39691	Asia/Shanghai
 1803728	Ligezhuang	Ligezhuang	李哥莊|李哥庄	CN	Shandong	36.3578	120.1428	65714	Asia/Shanghai
 1803753	Lidu	Lidu	李渡|李渡鎮|李渡镇	CN	Chongqing	29.7386	107.2948	88124	Asia/Shanghai
-1803782	Lichuan	Lichuan		CN	Hubei	30.3000	108.8500	120587	Asia/Shanghai
+1803782	Lichuan	Lichuan	利川市	CN	Hubei	30.3000	108.8500	120587	Asia/Shanghai
 1803791	Licheng	Licheng	曾城|荔城|荔城街道	CN	Guangdong	23.2955	113.8247	172775	Asia/Shanghai
 1803793	Licha	Licha	裡岔|里岔	CN	Shandong	36.0572	119.7833	55140	Asia/Shanghai
 1803822	Liaolan	Liaolan	蓼蘭|蓼兰	CN	Shandong	36.6744	119.8753	84306	Asia/Shanghai
@@ -6297,12 +6297,12 @@
 1804252	Lecheng	Lecheng	樂城|樂城街道|乐城|乐城街道	CN	Guangdong	25.1280	113.3504	124268	Asia/Shanghai
 1804386	Laohekou	Laohekou	老河口	CN	Hubei	32.3858	111.6678	241431	Asia/Shanghai
 1804430	Lanzhou	Lanzhou	蘭州|蘭州市|兰州|兰州市	CN	Gansu	36.0570	103.8399	4359446	Asia/Shanghai
-1804442	Lanxi	Lanxi		CN	Zhejiang	29.2159	119.4716	73706	Asia/Shanghai
+1804442	Lanxi	Lanxi	蘭谿市|兰溪市	CN	Zhejiang	29.2159	119.4716	73706	Asia/Shanghai
 1804451	Lianyuan	Lianyuan	漣源|漣源市|涟源|涟源市	CN	Hunan	27.6883	111.6642	66501	Asia/Shanghai
 1804540	Langfang	Langfang	廊坊|廊坊市	CN	Hebei	39.5208	116.7147	868066	Asia/Shanghai
 1804550	Langao Chengguanzhen	Langao Chengguanzhen	嵐皋縣|嵐皋城關鎮|岚皋县|岚皋城关镇	CN	Shaanxi	32.3003	108.8931	35348	Asia/Shanghai
 1804578	Laizhou	Laizhou	掖縣|文昌路|文昌路街道|萊州|萊州市|掖县|莱州|莱州市	CN	Shandong	37.1807	119.9422	188000	Asia/Shanghai
-1804586	Laiyang	Laiyang		CN	Shandong	36.9758	120.7136	872000	Asia/Shanghai
+1804586	Laiyang	Laiyang	萊陽市|莱阳市	CN	Shandong	36.9758	120.7136	872000	Asia/Shanghai
 1804591	Laiwu	Laiwu	萊蕪市|萊蕪|莱芜市|莱蕪市	CN	Shandong	36.1928	117.6569	989535	Asia/Shanghai
 1804593	Laisu	Laisu	來蘇|來蘇鎮|来苏|来苏镇	CN	Chongqing	29.2660	105.7780	41361	Asia/Shanghai
 1804609	Laibin	Laibin	來賓|來賓市|来宾|来宾市|来賓市	CN	Guangxi	23.7474	109.2222	910282	Asia/Shanghai
@@ -6327,7 +6327,7 @@
 1805175	Xixiang	Xixiang	西鄉|西鄉街道|西乡|西乡街道	CN	Guangdong	22.5931	113.8889	78022	Asia/Shanghai
 1805179	Jiujiang	Jiujiang	九江|九江市	CN	Jiangxi	29.7048	116.0021	1164268	Asia/Shanghai
 1805220	Jiudian	Jiudian	舊店|旧店	CN	Shandong	36.9918	120.2041	97604	Asia/Shanghai
-1805267	Jishui	Jishui		CN	Henan	33.7333	115.4000	77540	Asia/Shanghai
+1805267	Jishui	Jishui	吉水縣|吉水县	CN	Henan	33.7333	115.4000	77540	Asia/Shanghai
 1805270	Jishou	Jishou	乾州|吉首|吉首市	CN	Hunan	28.3193	109.7335	102332	Asia/Shanghai
 1805298	Jinzhou	Jinzhou		CN	Liaoning	39.1000	121.7167	215386	Asia/Shanghai
 1805334	Jinxiang	Jinxiang	金鄉|金乡	CN	Zhejiang	27.4326	120.6063	84231	Asia/Shanghai
@@ -6341,7 +6341,7 @@
 1805528	Jinhua	Jinhua	金華|金華市|金華縣|金华|金华市	CN	Zhejiang	29.1068	119.6442	1463990	Asia/Shanghai
 1805540	Jingzhou	Jingzhou	荊州市|荊州|荆州市	CN	Hubei	30.3503	112.1903	1052282	Asia/Shanghai
 1805543	Jingzhi	Jingzhi		CN	Shandong	36.3100	119.3875	126703	Asia/Shanghai
-1805563	Tianchang	Tianchang		CN	Hebei	37.9981	114.0156	61292	Asia/Shanghai
+1805563	Tianchang	Tianchang	天長市|天长市	CN	Hebei	37.9981	114.0156	61292	Asia/Shanghai
 1805576	Jingui	Jingui		CN	Ningxia	38.5000	106.4167	29796	Asia/Shanghai
 1805611	Jingmen	Jingmen	荊門市|荊門|荆门市	CN	Hubei	31.0336	112.2047	632954	Asia/Shanghai
 1805618	Jingling	Jingling		CN	Hubei	30.6500	113.1000	224871	Asia/Shanghai
@@ -6362,12 +6362,12 @@
 1805935	Jiazi	Jiazi	甲子|甲子鎮|甲子镇	CN	Guangdong	22.8793	116.0732	130298	Asia/Shanghai
 1805947	Jiayue	Jiayue		CN	Shandong	36.0236	119.1761	93228	Asia/Shanghai
 1805953	Jiaxing	Jiaxing	嘉興|嘉興市|嘉兴|嘉兴市	CN	Zhejiang	30.7522	120.7500	1180000	Asia/Shanghai
-1805962	Jiawang	Jiawang		CN	Jiangsu	34.4328	117.4419	133861	Asia/Shanghai
+1805962	Jiawang	Jiawang	賈汪區|贾汪区	CN	Jiangsu	34.4328	117.4419	133861	Asia/Shanghai
 1805967	Jiasi	Jiasi	賈嗣|賈嗣鎮|贾嗣|贾嗣镇	CN	Chongqing	29.1157	106.4469	27327	Asia/Shanghai
 1805987	Jiaozuo	Jiaozuo	焦作|焦作市	CN	Henan	35.2392	113.2391	865413	Asia/Shanghai
 1806020	Jiaoshi	Jiaoshi	焦石|焦石鎮|焦石镇	CN	Chongqing	29.7161	107.5976	23454	Asia/Shanghai
 1806079	Jiaogong	Jiaogong	角弓	CN	Gansu	33.5655	104.6464	19083	Asia/Shanghai
-1806096	Jiaozhou	Jiaozhou		CN	Shandong	36.2839	120.0033	619266	Asia/Shanghai
+1806096	Jiaozhou	Jiaozhou	膠州市|胶州市	CN	Shandong	36.2839	120.0033	619266	Asia/Shanghai
 1806097	Ningde	Ningde	寧德|寧德市|宁德|宁德市	CN	Fujian	26.6617	119.5228	429260	Asia/Shanghai
 1806155	Jianshan	Jianshan	尖山|尖山鎮|枇杷大店|尖山镇	CN	Chongqing	31.4340	108.8953	17334	Asia/Shanghai
 1806167	Jian’ou	Jian'ou	建甌|建甌市|芝城|建瓯|建瓯市	CN	Fujian	27.0415	118.3190	59187	Asia/Shanghai
@@ -6402,18 +6402,18 @@
 1806881	Huicheng	Huicheng	惠城	CN	Guangdong	23.0385	116.2899	125919	Asia/Shanghai
 1806900	Huguo	Huguo	護國|护国	CN	Sichuan	28.5863	105.3666	54795	Asia/Shanghai
 1806912	Hufeng	Hufeng	虎峰|虎峰鎮|虎峰镇	CN	Chongqing	29.7155	106.1109	30248	Asia/Shanghai
-1806960	Huazhou	Huazhou		CN	Guangdong	21.6333	110.5833	91701	Asia/Shanghai
-1806988	Huayin	Huayin		CN	Shaanxi	34.5653	110.0664	263352	Asia/Shanghai
-1807035	Huashan	Huashan		CN	Jiangsu	34.6300	116.7358	71281	Asia/Shanghai
+1806960	Huazhou	Huazhou	化州市	CN	Guangdong	21.6333	110.5833	91701	Asia/Shanghai
+1806988	Huayin	Huayin	華陰市|华阴市	CN	Shaanxi	34.5653	110.0664	263352	Asia/Shanghai
+1807035	Huashan	Huashan	花山區|花山区	CN	Jiangsu	34.6300	116.7358	71281	Asia/Shanghai
 1807090	Huankou	Huankou		CN	Jiangsu	34.8700	116.6697	77758	Asia/Shanghai
-1807112	Huangzhou	Huangzhou		CN	Hubei	30.4500	114.8000	122563	Asia/Shanghai
+1807112	Huangzhou	Huangzhou	黃州區|黄州区	CN	Hubei	30.4500	114.8000	122563	Asia/Shanghai
 1807234	Huangshi	Huangshi	黃石市|黃石|黄石|黄石市	CN	Hubei	30.2471	115.0481	688090	Asia/Shanghai
 1807259	Huangshan	Huangshan	黃山|黄山	CN	Yunnan	26.8263	100.2191	20136	Asia/Shanghai
 1807301	Dasha	Dasha	大沙|大沙街道	CN	Guangdong	23.1104	113.4418	116307	Asia/Shanghai
 1807308	Huangpi	Huangpi	黃陂|黃陂區|黄陂|黄陂区	CN	Hubei	30.8845	114.3779	57554	Asia/Shanghai
 1807339	Huangmei	Huangmei	黃梅|黄梅	CN	Hubei	30.1924	116.0250	77633	Asia/Shanghai
 1807452	Huangji	Huangji		CN	Jiangsu	34.4333	116.9833	43038	Asia/Shanghai
-1807467	Huanghua	Huanghua		CN	Shandong	35.8892	119.4578	65646	Asia/Shanghai
+1807467	Huanghua	Huanghua	黃驊市|黄骅市	CN	Shandong	35.8892	119.4578	65646	Asia/Shanghai
 1807508	Huanggang	Huanggang	黃岡|黄冈	CN	Guangdong	23.6770	116.9996	225956	Asia/Shanghai
 1807544	Daxing	Daxing	大興|大兴	CN	Beijing	39.7403	116.3269	104904	Asia/Shanghai
 1807553	Huangchuan	Huangchuan	定城|潢川	CN	Henan	32.1390	115.0429	72663	Asia/Shanghai
@@ -6430,8 +6430,8 @@
 1808075	Honglu	Honglu	紅爐|紅爐鎮|红炉|红炉镇	CN	Chongqing	29.3520	105.7268	21618	Asia/Shanghai
 1808090	Hongkou	Hongkou	虹口	CN	Shanghai	31.2500	121.4892	687500	Asia/Shanghai
 1808103	Donghe	Donghe	東河|東河鎮|旺蒼|旺蒼縣|东河|东河镇|旺苍|旺苍县	CN	Sichuan	32.2334	106.3013	81953	Asia/Shanghai
-1808106	Hongjiang	Hongjiang		CN	Hunan	27.1100	109.9956	476000	Asia/Shanghai
-1808133	Honghe	Honghe		CN	Shandong	36.4028	118.9181	88458	Asia/Shanghai
+1808106	Hongjiang	Hongjiang	洪江市	CN	Hunan	27.1100	109.9956	476000	Asia/Shanghai
+1808133	Honghe	Honghe	紅河縣|红河县	CN	Shandong	36.4028	118.9181	88458	Asia/Shanghai
 1808176	Hong’an	Hong'an	洪安|洪安鎮|洪安镇	CN	Chongqing	28.5023	109.2666	18235	Asia/Shanghai
 1808181	Hezuo	Hezuo	合作|合作市|合作鎮|合作镇	CN	Gansu	34.9856	102.9094	59148	Asia/Shanghai
 1808198	Heze	Heze	カ沢市|菏澤|菏澤市|菏泽|菏泽市	CN	Shandong	35.2393	115.4736	1346717	Asia/Shanghai
@@ -6465,8 +6465,8 @@
 1808950	Hanfeng	Hanfeng	開縣|漢豐|漢豐街道|开县|汉丰|汉丰街道	CN	Chongqing	31.1695	108.4031	196528	Asia/Shanghai
 1808956	Changzhi	Changzhi	潞安|潞安府|長治|長治市|长治|长治市	CN	Shanxi	36.1839	113.1053	1214940	Asia/Shanghai
 1808963	Handan	Handan	邯鄲|邯鄲市|邯郸|邯郸市	CN	Hebei	36.6100	114.4876	1358318	Asia/Shanghai
-1808977	Hanchuan	Hanchuan		CN	Hubei	30.6500	113.7667	87737	Asia/Shanghai
-1808981	Hancheng	Hancheng		CN	Shaanxi	35.4603	110.4292	397020	Asia/Shanghai
+1808977	Hanchuan	Hanchuan	漢川市|汉川市	CN	Hubei	30.6500	113.7667	87737	Asia/Shanghai
+1808981	Hancheng	Hancheng	韓城市|韩城市	CN	Shaanxi	35.4603	110.4292	397020	Asia/Shanghai
 1809003	Haizhou	Haizhou	海州	CN	Jiangsu	34.5817	119.1289	59098	Asia/Shanghai
 1809023	Haiyang	Haiyang	休寧|海陽|海陽鎮|休宁|海阳|海阳镇	CN	Anhui	29.7861	118.1770	48928	Asia/Shanghai
 1809034	Haitou	Haitou	海頭|海頭鎮|海头|海头镇	CN	Hainan	19.5056	108.9505	34648	Asia/Shanghai
@@ -6512,7 +6512,7 @@
 1810295	Gaozhou	Gaozhou	高州	CN	Guangdong	21.9197	110.8568	292164	Asia/Shanghai
 1810309	Gaoyou	Gaoyou	高郵|高郵市|高郵鎮|高邮|高邮市|高邮镇	CN	Jiangsu	32.7893	119.4418	90911	Asia/Shanghai
 1810437	Gaoping	Gaoping	高坪	CN	Sichuan	30.7758	106.1029	204368	Asia/Shanghai
-1810458	Gaomi	Gaomi		CN	Shandong	36.3833	119.7528	391986	Asia/Shanghai
+1810458	Gaomi	Gaomi	高密市	CN	Shandong	36.3833	119.7528	391986	Asia/Shanghai
 1810472	Gaoliu	Gaoliu		CN	Shandong	36.8000	118.5000	67339	Asia/Shanghai
 1810473	Gaoliu	Gaoliu		CN	Jiangsu	34.3167	118.5167	48485	Asia/Shanghai
 1810509	Gaojia	Gaojia	高家|高家鎮|高家镇	CN	Chongqing	30.0204	107.8600	43944	Asia/Shanghai
@@ -6546,11 +6546,11 @@
 1811327	Fengjia	Fengjia	馮家|馮家街道|冯家|冯家街道	CN	Chongqing	29.3931	108.7846	21810	Asia/Shanghai
 1811374	Fenggao	Fenggao	峰高|峰高鎮|峰高镇	CN	Chongqing	29.4269	105.6751	31859	Asia/Shanghai
 1811378	Fenggang	Fenggang	宜黃縣|風岡|風岡鎮|宜黄县|风冈|风冈镇	CN	Jiangxi	27.5457	116.2146	64715	Asia/Shanghai
-1811440	Feicheng	Feicheng		CN	Shandong	35.2606	117.9675	80929	Asia/Shanghai
+1811440	Feicheng	Feicheng	肥城市	CN	Shandong	35.2606	117.9675	80929	Asia/Shanghai
 1811542	Fangshan	Fangshan	房山	CN	Beijing	39.6870	115.9966	97026	Asia/Shanghai
 1811583	Fangcun	Fangcun		CN	Jiangsu	34.0864	117.4736	54035	Asia/Shanghai
 1811594	Fangcheng	Fangcheng	方城|方城城關鎮|方城城关镇	CN	Henan	33.2569	113.0010	93808	Asia/Shanghai
-1811619	Ezhou	Ezhou		CN	Hubei	30.4000	114.8333	193652	Asia/Shanghai
+1811619	Ezhou	Ezhou	鄂州市	CN	Hubei	30.4000	114.8333	193652	Asia/Shanghai
 1811720	Enshi	Enshi	恩施|恩施市	CN	Hubei	30.3000	109.4833	279185	Asia/Shanghai
 1811729	Encheng	Encheng	思城|恩城街道|恩平	CN	Guangdong	22.1866	112.3042	110921	Asia/Shanghai
 1811737	Eman	Eman	峨蔓|峨蔓鎮|峨蔓镇	CN	Hainan	19.8572	109.2627	17317	Asia/Shanghai
@@ -6558,14 +6558,14 @@
 1811758	Duzhou	Duzhou	渡舟|渡舟鎮|渡舟镇	CN	Chongqing	29.8785	107.0784	51888	Asia/Shanghai
 1811764	Duyun	Duyun	都勻|都勻市|都匀|都匀市	CN	Guizhou	26.2667	107.5167	198516	Asia/Shanghai
 1811786	Dushi	Dushi	杜市|杜市鎮|杜市镇	CN	Chongqing	29.1500	106.5328	26879	Asia/Shanghai
-1811794	Dushan	Dushan		CN	Guizhou	25.8333	107.5333	80045	Asia/Shanghai
+1811794	Dushan	Dushan	獨山縣|独山县	CN	Guizhou	25.8333	107.5333	80045	Asia/Shanghai
 1811829	Duobao	Duobao	多寶|多寶鎮|多宝|多宝镇	CN	Hubei	30.6700	112.6895	90257	Asia/Shanghai
 1811844	Dunhou	Dunhou	吉安縣|敦厚|敦厚鎮|吉安县|敦厚镇	CN	Jiangxi	27.0500	114.9000	94445	Asia/Shanghai
 1811929	Ducheng	Ducheng	都城|都城鎮|都城镇	CN	Guangdong	23.2421	111.5284	95525	Asia/Shanghai
 1811970	Duoba	Duoba	多巴|多巴鎮|多巴镇	CN	Qinghai	36.6579	101.5337	66767	Asia/Shanghai
 1812057	Xinyi	Xinyi	信宜	CN	Guangdong	22.3730	110.9475	1014577	Asia/Shanghai
 1812101	Dongying	Dongying	東營市|東営市|東營|勝利|勝利街道|东营市|胜利|胜利街道	CN	Shandong	37.4627	118.4917	998968	Asia/Shanghai
-1812138	Dongxing	Dongxing		CN	Guangxi	21.5500	107.9667	130000	Asia/Shanghai
+1812138	Dongxing	Dongxing	東興市|东兴市	CN	Guangxi	21.5500	107.9667	130000	Asia/Shanghai
 1812168	Dongxi	Dongxi		CN	Chongqing	28.7614	106.6611	58169	Asia/Shanghai
 1812228	Dongtai	Dongtai	東臺|東臺市|東臺鎮|东台|东台市|东台镇	CN	Jiangsu	32.8523	120.3095	262873	Asia/Shanghai
 1812256	Dongsheng	Dongsheng	東勝|東勝區|东胜|东胜区	CN	Inner Mongolia	39.8161	109.9776	574242	Asia/Shanghai
@@ -6588,24 +6588,24 @@
 1812990	Dengzhou	Dengzhou	花洲|鄧州|邓州	CN	Henan	32.6827	112.0887	285032	Asia/Shanghai
 1813016	Songyang	Songyang	嵩陽|嵩阳	CN	Henan	34.4555	113.0319	62375	Asia/Shanghai
 1813032	Degan	Degan	德感|德感街道	CN	Chongqing	29.2785	106.2316	83950	Asia/Shanghai
-1813033	Liping	Liping		CN	Guizhou	26.2311	109.1314	82710	Asia/Shanghai
+1813033	Liping	Liping	黎平縣|黎平县	CN	Guizhou	26.2311	109.1314	82710	Asia/Shanghai
 1813088	Dazhong	Dazhong	大中|大中鎮|大中镇	CN	Jiangsu	33.1997	120.4578	84323	Asia/Shanghai
 1813171	Zhangjiajie	Zhangjiajie	張家界|張家界市|永定|永定區|张家界|张家界市|永定区	CN	Hunan	29.1294	110.4783	441804	Asia/Shanghai
-1813206	Daye	Daye		CN	Hubei	30.0833	114.9500	871214	Asia/Shanghai
+1813206	Daye	Daye	大冶市	CN	Hubei	30.0833	114.9500	871214	Asia/Shanghai
 1813253	Lijiang	Lijiang	麗江市|麗江|丽江市	CN	Yunnan	26.8688	100.2207	211151	Asia/Shanghai
 1813299	Daxing	Daxing	大興|大兴	CN	Yunnan	27.2637	100.8639	52568	Asia/Shanghai
 1813315	Daxie	Daxie	大歇|大歇鄉|大歇乡	CN	Chongqing	30.0729	108.1103	15466	Asia/Shanghai
 1813325	Dazhou	Dazhou	達州|達州市|达州|达州市	CN	Sichuan	31.2106	107.4631	1589435	Asia/Shanghai
-1813344	Dawukou	Dawukou		CN	Ningxia	39.0419	106.3958	131880	Asia/Shanghai
+1813344	Dawukou	Dawukou	大武口區|大武口区	CN	Ningxia	39.0419	106.3958	131880	Asia/Shanghai
 1813425	Datun	Datun		CN	Jiangsu	34.8092	116.9017	110258	Asia/Shanghai
-1813451	Datong	Datong		CN	Anhui	32.6208	117.0632	61085	Asia/Shanghai
+1813451	Datong	Datong	大通區|大通区	CN	Anhui	32.6208	117.0632	61085	Asia/Shanghai
 1813520	Dashun	Dashun	大順|大顺	CN	Chongqing	29.5701	107.0454	18844	Asia/Shanghai
 1813591	Dashan	Dashan		CN	Yunnan	23.0024	100.1149	15980	Asia/Shanghai
 1813658	Fenghua	Fenghua	奉化|奉化市	CN	Zhejiang	29.6563	121.4064	76653	Asia/Shanghai
 1813755	Daotian	Daotian		CN	Shandong	36.8339	118.8978	93728	Asia/Shanghai
 1813775	Daokou	Daokou	道口	CN	Henan	35.5690	114.5159	56637	Asia/Shanghai
 1813812	Danshui	Danshui	惠陽區|淡水|惠阳区	CN	Guangdong	22.7984	114.4672	126701	Asia/Shanghai
-1813828	Danjiangkou	Danjiangkou		CN	Hubei	32.5428	111.5086	92008	Asia/Shanghai
+1813828	Danjiangkou	Danjiangkou	丹江口市	CN	Hubei	32.5428	111.5086	92008	Asia/Shanghai
 1813851	Gushu	Gushu	姑熟	CN	Anhui	31.5605	118.4815	60335	Asia/Shanghai
 1813868	Dangjiang	Dangjiang		CN	Guangxi	21.6500	109.1167	45408	Asia/Shanghai
 1813875	Tanchang Chengguanzhen	Tanchang Chengguanzhen	城關鎮|宕昌|宕昌縣|宕昌城關鎮|城关镇|宕昌县|宕昌城关镇	CN	Gansu	34.0446	104.3946	31861	Asia/Shanghai
@@ -6637,12 +6637,12 @@
 1814928	Chóngfú	Chongfu	崇福|崇福鎮|崇福镇	CN	Zhejiang	30.5311	120.4309	112060	Asia/Shanghai
 1814934	Chizhou	Chizhou	池州|池州市	CN	Anhui	30.6613	117.4778	615274	Asia/Shanghai
 1815059	Chenzhou	Chenzhou	郴州	CN	Hunan	25.8000	113.0333	822534	Asia/Shanghai
-1815184	Chengyang	Chengyang		CN	Shandong	35.5794	118.8328	66588	Asia/Shanghai
+1815184	Chengyang	Chengyang	城陽區|城阳区	CN	Shandong	35.5794	118.8328	66588	Asia/Shanghai
 1815188	Chengxian Chengguanzhen	Chengxian Chengguanzhen	城關鎮|成縣|成縣城關鎮|城关镇|成县|成县城关镇	CN	Gansu	33.7478	105.7329	69427	Asia/Shanghai
 1815193	Chengxi	Chengxi	澄溪|澄溪鎮|澄溪镇	CN	Chongqing	30.2092	107.2589	41321	Asia/Shanghai
 1815249	Chengjiang	Chengjiang	澂江|澂江鎮|澄江|澄江镇	CN	Chongqing	29.8719	106.3847	28056	Asia/Shanghai
 1815251	Jiangyin	Jiangyin	江陰市|澂江|澂江街道|江阴市|澄江|澄江街道	CN	Jiangsu	31.9110	120.2630	1779515	Asia/Shanghai
-1815276	Chenggu	Chenggu		CN	Shaanxi	33.1492	107.3258	116375	Asia/Shanghai
+1815276	Chenggu	Chenggu	城固縣|城固县	CN	Shaanxi	33.1492	107.3258	116375	Asia/Shanghai
 1815286	Chengdu	Chengdu	天府|成都|成都市	CN	Sichuan	30.6667	104.0667	20937757	Asia/Shanghai
 1815302	Chenghua	Chenghua	澄華|澄海|澄华	CN	Guangdong	23.4613	116.7701	152453	Asia/Shanghai
 1815345	Chefushan	Chefushan		CN	Jiangsu	34.4753	117.7512	45844	Asia/Shanghai
@@ -6650,17 +6650,17 @@
 1815413	Chaotian	Chaotian	朝天	CN	Sichuan	32.6446	105.8850	29424	Asia/Shanghai
 1815427	Chaohu	Chaohu	巢湖市	CN	Anhui	31.6000	117.8667	138463	Asia/Shanghai
 1815456	Changzhou	Changzhou	常州|常州市	CN	Jiangsu	31.7736	119.9540	3290918	Asia/Shanghai
-1815463	Changzhi	Changzhi		CN	Shanxi	35.2089	111.7386	699514	Asia/Shanghai
+1815463	Changzhi	Changzhi	長治市|长治市	CN	Shanxi	35.2089	111.7386	699514	Asia/Shanghai
 1815477	Changyuan	Changyuan	昌元|昌元街道|榮昌縣|荣昌县	CN	Chongqing	29.4050	105.5883	186653	Asia/Shanghai
 1815482	Changyi	Changyi	奎聚|昌邑	CN	Shandong	36.8536	119.3908	302072	Asia/Shanghai
 1815494	Changxin	Changxin		CN	Ningxia	38.6747	106.3297	25095	Asia/Shanghai
 1815577	Changsha	Changsha	長沙|長沙市|长沙|长沙市	CN	Hunan	28.1987	112.9709	3093980	Asia/Shanghai
-1815585	Changqing	Changqing		CN	Shandong	36.5575	116.7272	82598	Asia/Shanghai
+1815585	Changqing	Changqing	長清區|长清区	CN	Shandong	36.5575	116.7272	82598	Asia/Shanghai
 1815611	Changning	Changning	長寧|长宁	CN	Shanghai	31.2174	121.4210	694900	Asia/Shanghai
 1815617	Changning	Changning	長寧|长宁	CN	Sichuan	28.5777	104.9209	81248	Asia/Shanghai
 1815656	Changli	Changli	昌黎	CN	Hebei	39.7065	119.1603	64476	Asia/Shanghai
 1815667	Changleng	Changleng		CN	Jiangxi	28.7000	115.8167	56429	Asia/Shanghai
-1815669	Changle	Changle		CN	Shandong	36.7058	118.8275	259161	Asia/Shanghai
+1815669	Changle	Changle	昌樂縣|昌乐县	CN	Shandong	36.7058	118.8275	259161	Asia/Shanghai
 1815678	Changle	Changle		CN	Guangxi	21.8333	109.4167	62763	Asia/Shanghai
 1815758	Changdian	Changdian		CN	Jiangsu	34.7759	116.5834	49772	Asia/Shanghai
 1815779	Changcheng	Changcheng		CN	Shandong	36.0906	119.4517	63208	Asia/Shanghai
@@ -6677,7 +6677,7 @@
 1816221	Buhe	Buhe	埠河|埠河鎮|埠河镇	CN	Hubei	30.2876	112.2298	106347	Asia/Shanghai
 1816234	Bozhou	Bozhou	亳州|亳州市	CN	Anhui	33.8772	115.7703	1409436	Asia/Shanghai
 1816256	Botou	Botou	泊頭|泊头	CN	Hebei	38.0737	116.5667	63045	Asia/Shanghai
-1816265	Boshan	Boshan		CN	Shandong	36.4833	117.8333	153596	Asia/Shanghai
+1816265	Boshan	Boshan	博山區|博山区	CN	Shandong	36.4833	117.8333	153596	Asia/Shanghai
 1816269	Baise	Baise	百城|百城街道|百色|百色市|百色鎮|百色镇	CN	Guangxi	23.8901	106.6268	686078	Asia/Shanghai
 1816316	Biyang	Biyang	碧陽|碧陽鎮|黟縣|碧阳|碧阳镇|黟县	CN	Anhui	29.9289	117.9464	36905	Asia/Shanghai
 1816329	Bishan	Bishan	璧城|璧城街道|璧山縣|璧山县	CN	Chongqing	29.5949	106.2248	204702	Asia/Shanghai
@@ -6702,7 +6702,7 @@
 1816858	Basuo	Basuo	東方市|八所|八所鎮|东方市|八所镇	CN	Hainan	19.1027	108.6656	444458	Asia/Shanghai
 1816865	Bashan	Bashan	崇仁縣|巴山|巴山鎮|崇仁县|巴山镇	CN	Jiangxi	27.7682	116.0502	103748	Asia/Shanghai
 1816868	Barkam	Barkam	馬爾康市|马尔康市	CN	Sichuan	31.9006	102.2209	58390	Asia/Shanghai
-1816890	Baoying	Baoying		CN	Jiangsu	33.2292	119.3092	80292	Asia/Shanghai
+1816890	Baoying	Baoying	寶應縣|宝应县	CN	Jiangsu	33.2292	119.3092	80292	Asia/Shanghai
 1816904	Baocheng	Baocheng	保亭黎族苗族自治縣|保城|保亭黎族苗族自治县	CN	Hainan	18.6403	109.6994	33138	Asia/Shanghai
 1816917	Baoshan	Baoshan	寶山|宝山	CN	Shanghai	31.4084	121.4896	2265900	Asia/Shanghai
 1816920	Shaoyang	Shaoyang	邵陽市|邵陽|邵阳市	CN	Hunan	27.2382	111.4621	753194	Asia/Shanghai
@@ -6728,7 +6728,7 @@
 1817720	Shangyu	Shangyu	上虞|上虞區|上虞縣|上虞市|上虞区|上虞县	CN	Zhejiang	30.0156	120.8711	839747	Asia/Shanghai
 1817762	Baichihe	Baichihe		CN	Shandong	36.1156	119.5333	42913	Asia/Shanghai
 1817848	Bachuan	Bachuan	巴川|巴川街道|銅梁縣|铜梁县	CN	Chongqing	29.8486	106.0505	208520	Asia/Shanghai
-1817858	Babu	Babu		CN	Guangxi	24.4167	111.5167	65603	Asia/Shanghai
+1817858	Babu	Babu	八步區|八步区	CN	Guangxi	24.4167	111.5167	65603	Asia/Shanghai
 1817862	Qilian	Qilian	八寶|祁連縣|八宝|祁连县	CN	Qinghai	38.1806	100.2403	25603	Asia/Shanghai
 1817884	Aoxi	Aoxi	樂安縣|鰲溪|鰲溪鎮|乐安县|鳌溪|鳌溪镇	CN	Jiangxi	27.4259	115.8364	82717	Asia/Shanghai
 1817925	Qingyang	Qingyang	安鎮壩|青羊|青羊鎮|安镇坝|青羊镇	CN	Chongqing	29.5274	107.2007	16197	Asia/Shanghai
@@ -6736,12 +6736,12 @@
 1817952	Shenliu	Shenliu	安鄉|安鄉城關鎮|深柳|安乡|安乡城关镇	CN	Hunan	29.4137	112.1643	57769	Asia/Shanghai
 1817958	Ānwén	Anwen	安文|安文鎮|安文镇	CN	Zhejiang	29.0595	120.4377	51994	Asia/Shanghai
 1817968	Anshun	Anshun	安順|安順市|安顺市	CN	Guizhou	26.2500	105.9333	765313	Asia/Shanghai
-1817990	Anqiu	Anqiu		CN	Shandong	36.4342	119.1925	364208	Asia/Shanghai
+1817990	Anqiu	Anqiu	安丘市	CN	Shandong	36.4342	119.1925	364208	Asia/Shanghai
 1817993	Anqing	Anqing	安慶|安慶市|安庆|安庆市	CN	Anhui	30.5136	117.0472	804493	Asia/Shanghai
 1818002	Anping	Anping	安坪|安坪鄉|安坪乡	CN	Chongqing	30.9638	109.3450	24767	Asia/Shanghai
 1818004	Mabai	Mabai	馬白|马白	CN	Yunnan	23.0128	104.4508	63569	Asia/Shanghai
 1818016	Anlu	Anlu	安陸|安陆	CN	Hubei	31.2575	113.6783	71198	Asia/Shanghai
-1818019	Anlong	Anlong		CN	Guizhou	25.1000	105.5167	86416	Asia/Shanghai
+1818019	Anlong	Anlong	安龍縣|安龙县	CN	Guizhou	25.1000	105.5167	86416	Asia/Shanghai
 1818020	Anliu	Anliu	安流|安流鎮|安流镇	CN	Guangdong	23.6982	115.6795	115560	Asia/Shanghai
 1818042	Anju	Anju	安居|安居鎮|安居镇	CN	Chongqing	29.9907	106.0319	21000	Asia/Shanghai
 1818051	Anjiang	Anjiang		CN	Hunan	27.3194	110.1031	55421	Asia/Shanghai
@@ -6751,7 +6751,7 @@
 1818116	Anbu	Anbu	庵埠	CN	Guangdong	23.4489	116.6809	162964	Asia/Shanghai
 1818165	Ahu	Ahu		CN	Jiangsu	34.3766	118.6031	55298	Asia/Shanghai
 1885400	Zhonghe	Zhonghe	中和|中和鎮|中和镇	CN	Hainan	19.7428	109.3449	31646	Asia/Shanghai
-1885823	Jiangyou	Jiangyou		CN	Sichuan	31.7667	104.7167	127225	Asia/Shanghai
+1885823	Jiangyou	Jiangyou	江油市	CN	Sichuan	31.7667	104.7167	127225	Asia/Shanghai
 1886760	Suzhou	Suzhou	蘇州|蘇州市|苏州|苏州市	CN	Jiangsu	31.3041	120.5954	6715559	Asia/Shanghai
 1886762	Zhoushan	Zhoushan	定海|定海區|舟山|舟山市|定海区	CN	Zhejiang	29.9887	122.2049	882932	Asia/Shanghai
 1893316	Nalong	Nalong	那龍|那龍鎮|那龙|那龙镇	CN	Guangdong	22.0370	112.2089	29615	Asia/Shanghai
@@ -6784,13 +6784,13 @@
 1905846	Bibo	Bibo		CN	Guizhou	26.5308	107.6314	18121	Asia/Shanghai
 1906074	Jiuchao	Jiuchao		CN	Guizhou	26.0908	108.7653	18314	Asia/Shanghai
 1906095	Zhaoxing	Zhaoxing		CN	Guizhou	25.9108	109.1764	16737	Asia/Shanghai
-1907959	Anfu	Anfu		CN	Gansu	34.9728	105.6303	32146	Asia/Shanghai
+1907959	Anfu	Anfu	安福縣|安福县	CN	Gansu	34.9728	105.6303	32146	Asia/Shanghai
 1907960	Baijiawan	Baijiawan		CN	Gansu	34.6958	105.2889	20486	Asia/Shanghai
 1907961	Baliwan	Baliwan		CN	Gansu	34.8476	105.3704	31856	Asia/Shanghai
 1907965	Dashi	Dashi		CN	Gansu	34.8975	105.1864	27474	Asia/Shanghai
 1907966	Dazhuang	Dazhuang		CN	Gansu	34.9589	105.3361	16156	Asia/Shanghai
 1907969	Guochuan	Guochuan	郭川	CN	Gansu	34.6838	105.8100	15276	Asia/Shanghai
-1907975	Jinshan	Jinshan		CN	Gansu	34.8114	105.4344	37727	Asia/Shanghai
+1907975	Jinshan	Jinshan	金山區|金山区	CN	Gansu	34.8114	105.4344	37727	Asia/Shanghai
 1907976	Jutou	Jutou	嘴頭|嘴头	CN	Gansu	34.8208	105.0339	16390	Asia/Shanghai
 1907977	Kuanchuan	Kuanchuan		CN	Gansu	34.1664	105.5411	27438	Asia/Shanghai
 1907979	Liuping	Liuping	劉坪|刘坪	CN	Gansu	34.8914	105.7192	21406	Asia/Shanghai
@@ -6804,7 +6804,7 @@
 1908010	Xinglong	Xinglong	興隆|兴隆	CN	Gansu	34.0382	105.3442	19803	Asia/Shanghai
 1908011	Xinxing	Xinxing	新興|新興鎮|新兴|新兴镇	CN	Gansu	34.7760	105.3222	97483	Asia/Shanghai
 1908015	Yebao	Yebao	葉堡|葉堡鎮|叶堡|叶堡镇	CN	Gansu	34.9372	105.6467	30091	Asia/Shanghai
-1908016	Yongping	Yongping		CN	Gansu	34.2899	105.2722	18279	Asia/Shanghai
+1908016	Yongping	Yongping	永平縣|永平县	CN	Gansu	34.2899	105.2722	18279	Asia/Shanghai
 1908018	Zhongshan	Zhongshan	中山	CN	Gansu	34.9381	105.8775	27147	Asia/Shanghai
 1909053	Shima	Shima	石蟆|石蟆鎮|石蟆镇	CN	Chongqing	28.9877	105.9244	69881	Asia/Shanghai
 1909733	Banan	Banan	巴南區|龍洲灣|巴南区|龙洲湾	CN	Chongqing	29.3786	106.5400	508703	Asia/Shanghai
@@ -6874,12 +6874,12 @@
 2033574	Xuanhua	Xuanhua	宣化|張家口市宣化區|张家口市宣化区	CN	Hebei	40.6121	115.0646	373422	Asia/Shanghai
 2033602	Xiuyan	Xiuyan	岫巖|岫岩	CN	Liaoning	40.2928	123.2744	71614	Asia/Shanghai
 2033667	Xinqing	Xinqing	新青	CN	Heilongjiang	48.2870	129.5234	55415	Asia/Shanghai
-2033675	Xinmin	Xinmin		CN	Liaoning	41.9908	122.8253	565634	Asia/Shanghai
-2033685	Xinlin	Xinlin		CN	Heilongjiang	51.6667	124.4000	23533	Asia/Shanghai
+2033675	Xinmin	Xinmin	新民市	CN	Liaoning	41.9908	122.8253	565634	Asia/Shanghai
+2033685	Xinlin	Xinlin	新林區|新林区	CN	Heilongjiang	51.6667	124.4000	23533	Asia/Shanghai
 2033739	Xinglongshan	Xinglongshan		CN	Jilin	43.9561	125.4661	58432	Asia/Shanghai
-2033766	Xingcheng	Xingcheng		CN	Liaoning	40.6167	120.7167	98968	Asia/Shanghai
+2033766	Xingcheng	Xingcheng	興城市|兴城市	CN	Liaoning	40.6167	120.7167	98968	Asia/Shanghai
 2033824	Xilin Hot	Xilin Hot	錫林浩特|錫林浩特市|阿巴哈納爾旗|锡林浩特|锡林浩特市|阿巴哈纳尔旗	CN	Inner Mongolia	43.9667	116.0333	213000	Asia/Shanghai
-2033866	Xifeng	Xifeng		CN	Liaoning	42.7372	124.7222	61087	Asia/Shanghai
+2033866	Xifeng	Xifeng	西豐縣|西丰县	CN	Liaoning	42.7372	124.7222	61087	Asia/Shanghai
 2033934	Xiaoshi	Xiaoshi	小市|小市鎮|本溪|本溪縣|小市镇|本溪县	CN	Liaoning	41.2971	124.1209	68994	Asia/Shanghai
 2034135	Wūdān	Wudan	烏丹|烏丹鎮|翁牛特旗|乌丹|乌丹镇	CN	Inner Mongolia	42.9344	119.0239	138695	Asia/Shanghai
 2034141	Wuchang	Wuchang	五常|五常市|五常鎮|五常镇	CN	Heilongjiang	44.9275	127.1604	94786	Asia/Shanghai
@@ -6897,7 +6897,7 @@
 2034599	Tailai	Tailai	泰來|泰來縣|泰來鎮|泰来|泰来县|泰来镇	CN	Heilongjiang	46.3900	123.4085	66623	Asia/Shanghai
 2034600	Dorbod	Dorbod	杜爾伯特|杜爾伯特蒙古族自治縣|泰康|泰康鎮|杜尔伯特|杜尔伯特蒙古族自治县|泰康镇	CN	Heilongjiang	46.8614	124.4420	55316	Asia/Shanghai
 2034615	Tahe	Tahe	塔河	CN	Heilongjiang	52.3215	124.6976	60874	Asia/Shanghai
-2034638	Sujiatun	Sujiatun		CN	Liaoning	41.6592	123.3392	148113	Asia/Shanghai
+2034638	Sujiatun	Sujiatun	蘇家屯區|苏家屯区	CN	Liaoning	41.6592	123.3392	148113	Asia/Shanghai
 2034651	Suiling	Suiling	綏稜|綏稜縣|綏稜鎮|绥棱|绥棱县|绥棱镇	CN	Heilongjiang	47.2349	127.1077	57124	Asia/Shanghai
 2034655	Suihua	Suihua	綏化|綏化市|绥化|绥化市	CN	Heilongjiang	46.6481	126.9666	252245	Asia/Shanghai
 2034657	Suifenhe	Suifenhe	綏芬河|绥芬河	CN	Heilongjiang	44.3998	131.1478	100000	Asia/Shanghai
@@ -6922,7 +6922,7 @@
 2035399	Songyuan	Songyuan	松原|松原市	CN	Jilin	45.1290	124.8277	113611	Asia/Shanghai
 2035453	Pingzhuang	Pingzhuang	元寶山區|平莊|平莊鎮|元宝山区|平庄|平庄镇	CN	Inner Mongolia	42.0372	119.2889	67273	Asia/Shanghai
 2035511	Panshi	Panshi	磐石	CN	Jilin	42.9372	126.0574	80200	Asia/Shanghai
-2035513	Panshan	Panshan		CN	Liaoning	41.1881	122.0494	625040	Asia/Shanghai
+2035513	Panshan	Panshan	盤山縣|盘山县	CN	Liaoning	41.1881	122.0494	625040	Asia/Shanghai
 2035593	Nianzishan	Nianzishan	碾子山	CN	Heilongjiang	47.5134	122.8879	62131	Asia/Shanghai
 2035601	Nenjiang	Nenjiang	嫩江|嫩江縣|嫩江县	CN	Heilongjiang	49.1741	125.2197	87236	Asia/Shanghai
 2035610	Nehe	Nehe	訥河|讷河	CN	Heilongjiang	48.4793	124.8702	108253	Asia/Shanghai
@@ -6931,7 +6931,7 @@
 2035669	Lianhe	Lianhe	南岔|南岔區|聯合|聯合街道|南岔区|联合|联合街道	CN	Heilongjiang	47.1333	129.2743	121367	Asia/Shanghai
 2035707	Mujiayingzi	Mujiayingzi		CN	Inner Mongolia	42.1167	118.7833	60627	Asia/Shanghai
 2035715	Mudanjiang	Mudanjiang	牡丹江|牡丹江市	CN	Heilongjiang	44.5480	129.6259	665915	Asia/Shanghai
-2035746	Mishan	Mishan		CN	Heilongjiang	45.5500	131.8833	87257	Asia/Shanghai
+2035746	Mishan	Mishan	密山市	CN	Heilongjiang	45.5500	131.8833	87257	Asia/Shanghai
 2035754	Antu	Antu	安圖|明月|安图	CN	Jilin	43.1025	128.9085	58872	Asia/Shanghai
 2035758	Mingshui	Mingshui	明水|明水縣|明水鎮|明水县|明水镇	CN	Heilongjiang	47.1794	125.9028	59369	Asia/Shanghai
 2035801	Meihekou	Meihekou	梅河口	CN	Jilin	42.5287	125.6788	99419	Asia/Shanghai
@@ -6944,9 +6944,9 @@
 2036062	Linxi	Linxi	西林|西林鎮|西林镇	CN	Inner Mongolia	43.5167	118.0333	25878	Asia/Shanghai
 2036066	Linkou	Linkou	林口|林口縣|林口县	CN	Heilongjiang	45.2762	130.2733	77754	Asia/Shanghai
 2036069	Linjiang	Linjiang	臨江|临江	CN	Jilin	41.8069	126.9078	69149	Asia/Shanghai
-2036075	Lingyuan	Lingyuan		CN	Liaoning	41.2400	119.4011	646000	Asia/Shanghai
+2036075	Lingyuan	Lingyuan	凌源市	CN	Liaoning	41.2400	119.4011	646000	Asia/Shanghai
 2036081	Lingdong	Lingdong	嶺東|岭东	CN	Heilongjiang	46.5543	131.1449	83636	Asia/Shanghai
-2036106	Liaozhong	Liaozhong		CN	Liaoning	41.5061	122.7242	395017	Asia/Shanghai
+2036106	Liaozhong	Liaozhong	遼中區|辽中区	CN	Liaoning	41.5061	122.7242	395017	Asia/Shanghai
 2036109	Longshan	Longshan	遼源|遼源市|龍山|辽源|辽源市|龙山	CN	Jilin	42.8854	125.1367	465249	Asia/Shanghai
 2036113	Liaoyang	Liaoyang	遼陽市|遼陽|辽阳市	CN	Liaoning	41.2719	123.1731	687890	Asia/Shanghai
 2036226	Lanxi	Lanxi	蘭西|蘭西縣|蘭西鎮|兰西|兰西县|兰西镇	CN	Heilongjiang	46.2577	126.2806	72528	Asia/Shanghai
@@ -6954,7 +6954,7 @@
 2036241	Langtoucun	Langtoucun	浪頭|浪頭村|浪头|浪头村	CN	Liaoning	40.0407	124.3353	59046	Asia/Shanghai
 2036266	E’erguna	E'erguna	拉布大林|拉布達林|額爾古納|額爾古納右旗|額爾古納市|拉布达林|额尔古纳|额尔古纳右旗	CN	Inner Mongolia	50.2236	120.1709	42435	Asia/Shanghai
 2036283	Kuandian	Kuandian		CN	Liaoning	40.7286	124.7847	70867	Asia/Shanghai
-2036337	Kaiyuan	Kaiyuan		CN	Liaoning	42.5331	124.0403	112462	Asia/Shanghai
+2036337	Kaiyuan	Kaiyuan	開原市|开原市	CN	Liaoning	42.5331	124.0403	112462	Asia/Shanghai
 2036338	Kaitong	Kaitong	開通|开通	CN	Jilin	44.8091	123.0811	62537	Asia/Shanghai
 2036389	Jixi	Jixi	鶏西|鶏西市|鷄西|雞西|雞西市|鸡西|鸡西市	CN	Heilongjiang	45.2932	130.9622	403759	Asia/Shanghai
 2036401	Jiutai	Jiutai	九臺|九台	CN	Jilin	44.1513	125.8298	175115	Asia/Shanghai
@@ -6975,7 +6975,7 @@
 2036662	Huludao	Huludao	葫蘆島|葫蘆島市|葫芦岛|葫芦岛市	CN	Liaoning	40.7524	120.8355	944495	Asia/Shanghai
 2036670	Hulan Ergi	Hulan Ergi		CN	Heilongjiang	47.2042	123.6333	265344	Asia/Shanghai
 2036671	Hulan	Hulan	呼蘭|呼兰	CN	Heilongjiang	45.8933	126.5784	109104	Asia/Shanghai
-2036685	Huinan	Huinan		CN	Jilin	42.6225	126.2614	66315	Asia/Shanghai
+2036685	Huinan	Huinan	輝南縣|辉南县	CN	Jilin	42.6225	126.2614	66315	Asia/Shanghai
 2036713	Huanren	Huanren		CN	Liaoning	41.2647	125.3667	229953	Asia/Shanghai
 2036734	Huangnihe	Huangnihe		CN	Jilin	43.5583	128.0239	54959	Asia/Shanghai
 2036753	Huanan	Huanan	樺南|樺南縣|樺南鎮|桦南|桦南县|桦南镇	CN	Heilongjiang	46.2362	130.5464	66087	Asia/Shanghai
@@ -6984,7 +6984,7 @@
 2036892	Hohhot	Hohhot	フフホト市|呼和浩特|呼和浩特市|呼市	CN	Inner Mongolia	40.8106	111.6522	3446100	Asia/Shanghai
 2036920	Hengshan	Hengshan	奮鬥|恆山|恆山區|奋斗|恒山|恒山区	CN	Heilongjiang	45.2084	130.8981	164844	Asia/Shanghai
 2036933	Helong	Helong	和龍|和龍市|和龍鎮|龍城鎮|和龙|和龙市|和龙镇|龙城镇	CN	Jilin	42.5397	128.9972	85756	Asia/Shanghai
-2036959	Heishan	Heishan		CN	Liaoning	41.6892	122.1128	68603	Asia/Shanghai
+2036959	Heishan	Heishan	黑山縣|黑山县	CN	Liaoning	41.6892	122.1128	68603	Asia/Shanghai
 2036973	Heihe	Heihe	黑河|黑河市|黒河|黒河市	CN	Heilongjiang	50.2441	127.4902	223832	Asia/Shanghai
 2036986	Hegang	Hegang	鶴崗|鶴崗市|鹤岗|鹤岗市	CN	Heilongjiang	47.3473	130.2903	743307	Asia/Shanghai
 2037013	Harbin	Harbin	ハルビン市|哈爾濱|哈爾濱市|哈尔滨|哈尔滨市	CN	Heilongjiang	45.7500	126.6500	10009854	Asia/Shanghai
@@ -6993,23 +6993,23 @@
 2037078	Hailar	Hailar	ハイラル區|海拉爾區|ハイラル区|海拉尔区	CN	Inner Mongolia	49.2000	119.7000	211066	Asia/Shanghai
 2037086	Haicheng	Haicheng	海城|海城市	CN	Liaoning	40.8516	122.7475	191651	Asia/Shanghai
 2037201	Beining	Beining		CN	Liaoning	41.5956	121.7928	152033	Asia/Shanghai
-2037222	Gongzhuling	Gongzhuling		CN	Jilin	43.5007	124.8198	180700	Asia/Shanghai
-2037240	Gongchangling	Gongchangling		CN	Liaoning	41.1167	123.4500	70761	Asia/Shanghai
+2037222	Gongzhuling	Gongzhuling	公主嶺市|公主岭市	CN	Jilin	43.5007	124.8198	180700	Asia/Shanghai
+2037240	Gongchangling	Gongchangling	弓長嶺區|弓长岭区	CN	Liaoning	41.1167	123.4500	70761	Asia/Shanghai
 2037252	Genhe	Genhe	根河|根河市|河西|河西街道|額爾古納左旗|额尔古纳左旗	CN	Inner Mongolia	50.7833	121.5167	73631	Asia/Shanghai
 2037311	Gannan	Gannan	甘南|甘南縣|甘南鎮|甘南县|甘南镇	CN	Heilongjiang	47.9204	123.5005	59239	Asia/Shanghai
 2037330	Fuyuan	Fuyuan	撫遠|抚远	CN	Heilongjiang	48.3635	134.2984	30000	Asia/Shanghai
 2037334	Fuyu	Fuyu	富裕|富裕縣|富裕鎮|富裕县|富裕镇	CN	Heilongjiang	47.7949	124.4577	75147	Asia/Shanghai
-2037335	Fuyu	Fuyu		CN	Jilin	45.1833	124.8167	138704	Asia/Shanghai
+2037335	Fuyu	Fuyu	扶餘市|扶余市	CN	Jilin	45.1833	124.8167	138704	Asia/Shanghai
 2037346	Fuxin	Fuxin	阜新|阜新市	CN	Liaoning	42.0156	121.6589	689050	Asia/Shanghai
 2037355	Fushun	Fushun	撫順市|撫順|抚顺市	CN	Liaoning	41.8867	123.9436	1400646	Asia/Shanghai
 2037370	Jixian	Jixian	集賢|集贤	CN	Heilongjiang	46.7259	131.1331	59160	Asia/Shanghai
 2037375	Fujin	Fujin	富錦|富锦	CN	Heilongjiang	47.2472	132.0296	89442	Asia/Shanghai
 2037391	Beichengqu	Beichengqu	豐鎮|豐鎮市|北城區|北城區街道|豊鎮|豊鎮市|丰镇|丰镇市	CN	Inner Mongolia	40.4394	113.1536	72444	Asia/Shanghai
 2037393	Luobei	Luobei	鳳翔|鳳翔鎮|蘿北|蘿北縣|凤翔|凤翔镇|萝北|萝北县	CN	Heilongjiang	47.5760	130.8131	42109	Asia/Shanghai
-2037411	Fengcheng	Fengcheng		CN	Liaoning	40.4536	124.0717	195700	Asia/Shanghai
+2037411	Fengcheng	Fengcheng	鳳城市|凤城市	CN	Liaoning	40.4536	124.0717	195700	Asia/Shanghai
 2037416	Fate	Fate		CN	Jilin	44.4833	126.5000	38105	Asia/Shanghai
 2037485	Erenhot	Erenhot	烏蘭|烏蘭街道|二連浩特|二連浩特市|乌兰|乌兰街道|二连浩特|二连浩特市	CN	Inner Mongolia	43.6475	111.9767	16427	Asia/Shanghai
-2037494	Erdaojiang	Erdaojiang		CN	Jilin	41.7764	126.0319	60831	Asia/Shanghai
+2037494	Erdaojiang	Erdaojiang	二道江區|二道江区	CN	Jilin	41.7764	126.0319	60831	Asia/Shanghai
 2037534	Dunhua	Dunhua	敦化	CN	Jilin	43.3695	128.2286	148844	Asia/Shanghai
 2037611	Dongning	Dongning	東寧|東寧縣|東寧鎮|东宁|东宁县|东宁镇	CN	Heilongjiang	44.0844	131.1184	61440	Asia/Shanghai
 2037620	Dongling	Dongling		CN	Liaoning	41.8144	123.5758	171454	Asia/Shanghai
@@ -7022,7 +7022,7 @@
 2037823	Dashiqiao	Dashiqiao	大石橋|大石橋市|大石桥|大石桥市	CN	Liaoning	40.6373	122.5025	80223	Asia/Shanghai
 2037860	Daqing	Daqing	大慶|大慶市|大庆|大庆市	CN	Heilongjiang	46.5833	125.0000	1604027	Asia/Shanghai
 2037886	Dandong	Dandong	丹東市|丹東|丹东市	CN	Liaoning	40.1292	124.3947	815858	Asia/Shanghai
-2037913	Linghai	Linghai		CN	Liaoning	41.1653	121.3667	56176	Asia/Shanghai
+2037913	Linghai	Linghai	凌海市	CN	Liaoning	41.1653	121.3667	56176	Asia/Shanghai
 2037927	Dalain Hob	Dalain Hob	達來呼布|達來呼布鎮|額濟納旗|达来呼布|达来呼布镇|额济纳旗	CN	Inner Mongolia	41.9653	101.0639	16927	Asia/Shanghai
 2037930	Dalai	Dalai		CN	Jilin	45.5000	124.3000	93297	Asia/Shanghai
 2038067	Chifeng	Chifeng	紅山區|赤峰|赤峰市|红山区	CN	Inner Mongolia	42.2683	118.9636	346654	Asia/Shanghai
@@ -7039,8 +7039,8 @@
 2038274	Boli	Boli	勃利|勃利縣|勃利县	CN	Heilongjiang	45.7529	130.5845	95260	Asia/Shanghai
 2038283	Bin Xian	Bin Xian	賓縣|賓州|賓州鎮|宾县|宾州|宾州镇	CN	Heilongjiang	45.7427	127.4605	62017	Asia/Shanghai
 2038300	Benxi	Benxi	本渓|本渓市|本溪|本溪市	CN	Liaoning	41.2886	123.7650	865215	Asia/Shanghai
-2038342	Beipiao	Beipiao		CN	Liaoning	41.7919	120.7792	190315	Asia/Shanghai
-2038365	Bei’an	Bei'an		CN	Heilongjiang	48.2667	126.6000	436444	Asia/Shanghai
+2038342	Beipiao	Beipiao	北票市	CN	Liaoning	41.7919	120.7792	190315	Asia/Shanghai
+2038365	Bei’an	Bei'an	北安市	CN	Heilongjiang	48.2667	126.6000	436444	Asia/Shanghai
 2038421	Bayan	Bayan	巴彥|巴彥縣|巴彥鎮|巴彦|巴彦县|巴彦镇	CN	Heilongjiang	46.0762	127.3937	55186	Asia/Shanghai
 2038432	Baotou	Baotou	包頭|包頭市|包头|包头市	CN	Inner Mongolia	40.6516	109.8439	2761700	Asia/Shanghai
 2038438	Baoshan	Baoshan	寶山|宝山	CN	Heilongjiang	46.5747	131.3932	123791	Asia/Shanghai
@@ -7057,7 +7057,7 @@
 2038679	Acheng	Acheng	阿城|阿城市	CN	Heilongjiang	45.5456	126.9519	144665	Asia/Shanghai
 2047837	Songlingcun	Songlingcun	松嶺|松嶺村|松岭|松岭村	CN	Hebei	40.2939	118.2714	52277	Asia/Shanghai
 2050970	Hondlon	Hondlon		CN	Inner Mongolia	40.6483	109.7939	787681	Asia/Shanghai
-2050971	Qingshan	Qingshan		CN	Inner Mongolia	40.6631	109.8817	719255	Asia/Shanghai
+2050971	Qingshan	Qingshan	青山區|青山区	CN	Inner Mongolia	40.6631	109.8817	719255	Asia/Shanghai
 6310890	Shigang	Shigang	石崗|石崗鄉|石岗|石岗乡	CN	Chongqing	31.1361	109.3643	22126	Asia/Shanghai
 6559683	Doilungdêqên	Doilungdeqen	東嘎|东嘎	CN	Tibet	29.6550	90.9918	137451	Asia/Shanghai
 6642286	E’zhou	E'zhou	鄂州|鄂州市	CN	Hubei	30.3961	114.8865	668727	Asia/Shanghai
@@ -7077,10 +7077,10 @@
 6986104	Zhongshan	Zhongshan	中山|中山市	CN	Guangdong	22.5231	113.3791	3841873	Asia/Shanghai
 7001297	Gangxia	Gangxia	岡廈|冈厦	CN	Guangdong	22.5403	114.0614	28600	Asia/Shanghai
 7064006	Tongchuan	Tongchuan	銅官|銅川|銅川市|铜官|铜川|铜川市	CN	Shaanxi	34.8988	108.9506	417740	Asia/Shanghai
-7283386	Changshu	Changshu		CN	Jiangsu	31.6461	120.7422	1677050	Asia/Shanghai
-7290013	Shixing	Shixing		CN	Guangdong	24.9482	114.0657	72996	Asia/Shanghai
-7303248	Jiashan	Jiashan		CN	Zhejiang	30.8492	120.9258	137112	Asia/Shanghai
-7304020	Fenghuang	Fenghuang		CN	Hunan	27.9356	109.5996	370000	Asia/Shanghai
+7283386	Changshu	Changshu	常熟市	CN	Jiangsu	31.6461	120.7422	1677050	Asia/Shanghai
+7290013	Shixing	Shixing	始興縣|始兴县	CN	Guangdong	24.9482	114.0657	72996	Asia/Shanghai
+7303248	Jiashan	Jiashan	嘉善縣|嘉善县	CN	Zhejiang	30.8492	120.9258	137112	Asia/Shanghai
+7304020	Fenghuang	Fenghuang	鳳凰縣|凤凰县	CN	Hunan	27.9356	109.5996	370000	Asia/Shanghai
 7326405	Baiguan	Baiguan	白關|白关	CN	Gansu	33.9662	104.9144	18129	Asia/Shanghai
 7326411	Zhongba	Zhongba	中壩|中坝	CN	Gansu	34.0351	105.0329	16160	Asia/Shanghai
 7328899	Dengbu	Dengbu	餘江縣|鄧埠|余江县|邓埠	CN	Jiangxi	28.2084	116.8172	63814	Asia/Shanghai
@@ -7115,7 +7115,7 @@
 7517497	Yuanyang	Yuanyang	鴛鴦鎮|鸳鸯镇	CN	Gansu	34.7877	104.7753	26352	Asia/Shanghai
 7517557	Hualin	Hualin	樺林|樺林鄉|桦林|桦林乡	CN	Gansu	34.8256	104.7520	16103	Asia/Shanghai
 7576887	Hezhou	Hezhou	賀州|賀州市|贺州市	CN	Guangxi	24.4036	111.5667	1005490	Asia/Shanghai
-7602670	Zhu Cheng City	Zhu Cheng City		CN	Shandong	35.9950	119.4026	1000000	Asia/Shanghai
+7602670	Zhu Cheng City	Zhu Cheng City	諸城市|诸城市	CN	Shandong	35.9950	119.4026	1000000	Asia/Shanghai
 7735165	Xingqiao	Xingqiao	星橋|星橋街道|星橋鎮|星桥|星桥街道|星桥镇	CN	Zhejiang	30.3994	120.2517	52400	Asia/Shanghai
 7843633	Gaojing	Gaojing	高境	CN	Shanghai	31.3223	121.4751	127512	Asia/Shanghai
 7843638	Changzheng	Changzheng	長征|長征鎮|长征|长征镇	CN	Shanghai	31.2391	121.3678	229925	Asia/Shanghai
@@ -7333,13 +7333,13 @@
 10188419	Hongguang Qidui	Hongguang Qidui	洪廣七隊|洪广七队	CN	Ningxia	38.7332	106.2872	17409	Asia/Shanghai
 10189869	Linhe	Linhe	臨河|临河	CN	Ningxia	38.3214	106.3680	16723	Asia/Shanghai
 10315178	Sansheng	Sansheng	三聖|三圣	CN	Chongqing	29.8926	106.6265	19305	Asia/Shanghai
-10378130	Gongqingcheng	Gongqingcheng		CN	Jiangxi	29.2492	115.8095	47284	Asia/Shanghai
+10378130	Gongqingcheng	Gongqingcheng	共青城市	CN	Jiangxi	29.2492	115.8095	47284	Asia/Shanghai
 10429089	Xiping	Xiping	西坪	CN	Gansu	34.6057	105.1150	15165	Asia/Shanghai
 10630003	Xuzhou	Xuzhou	徐州|徐州市	CN	Jiangsu	34.2044	117.2839	1253991	Asia/Shanghai
 10741023	Xichuan	Xichuan	西川	CN	Gansu	35.0305	106.0630	29394	Asia/Shanghai
 10794003	Panjin	Panjin	盤錦市|盘锦市	CN	Liaoning	41.1210	122.0739	1166481	Asia/Shanghai
 10859300	Lianyungang	Lianyungang	連雲港|連雲港市|连云港|连云港市	CN	Jiangsu	34.5984	119.2156	2001009	Asia/Shanghai
-10942183	Rugao	Rugao		CN	Jiangsu	32.3704	120.5765	257400	Asia/Shanghai
+10942183	Rugao	Rugao	如皋市	CN	Jiangsu	32.3704	120.5765	257400	Asia/Shanghai
 10942283	Jinzhong	Jinzhong	晉中市|晋中市	CN	Shanxi	37.6840	112.7547	1226617	Asia/Shanghai
 10942359	Baoji	Baoji	寶鶏市|寶雞|寶雞市|宝鶏市|宝鸡|宝鸡市	CN	Shaanxi	34.3678	107.2370	1437802	Asia/Shanghai
 11072148	Puxi	Puxi	浦西	CN	Shanghai	31.2441	121.4659	6683712	Asia/Shanghai
@@ -7363,7 +7363,7 @@
 12277236	Haidong Zhen	Haidong Zhen		CN	Yunnan	25.7098	100.2606	21274	Asia/Shanghai
 12277237	Yinqiao Zhen	Yinqiao Zhen		CN	Yunnan	25.7543	100.1235	28002	Asia/Shanghai
 12277238	Wanqiao Zhen	Wanqiao Zhen		CN	Yunnan	25.7892	100.1228	20784	Asia/Shanghai
-12277239	Yunlong	Yunlong		CN	Jiangsu	34.2528	117.2517	345393	Asia/Shanghai
+12277239	Yunlong	Yunlong	雲龍區|云龙区	CN	Jiangsu	34.2528	117.2517	345393	Asia/Shanghai
 12277242	Shuangtang	Shuangtang		CN	Jiangsu	34.3653	118.4747	30958	Asia/Shanghai
 12277243	Xindian	Xindian		CN	Jiangsu	34.1428	118.3353	44409	Asia/Shanghai
 12277244	Xinhe	Xinhe		CN	Jiangsu	34.1861	117.9878	48712	Asia/Shanghai
@@ -7397,13 +7397,13 @@
 12324473	Shaozhuang	Shaozhuang		CN	Shandong	36.7470	118.3166	66728	Asia/Shanghai
 12324474	Tanfang	Tanfang		CN	Shandong	36.6998	118.6709	91460	Asia/Shanghai
 12324486	Gucheng	Gucheng		CN	Shandong	36.9535	118.7625	60149	Asia/Shanghai
-12324487	Hualong	Hualong		CN	Shandong	36.9459	118.5886	52660	Asia/Shanghai
+12324487	Hualong	Hualong	華龍區|华龙区	CN	Shandong	36.9459	118.5886	52660	Asia/Shanghai
 12324507	Jitai	Jitai		CN	Shandong	36.7572	118.7387	52144	Asia/Shanghai
 12324508	Taitou	Taitou		CN	Shandong	37.0273	118.6339	60354	Asia/Shanghai
 12324512	Yingli	Yingli		CN	Shandong	37.0650	118.8103	57091	Asia/Shanghai
 12324548	Siwei	Siwei		CN	Hebei	38.0166	114.1533	17200	Asia/Shanghai
 12324549	Ligang	Ligang		CN	Ningxia	38.6464	106.4304	24165	Asia/Shanghai
-12324550	Lingwu	Lingwu		CN	Ningxia	38.1019	106.3402	52863	Asia/Shanghai
+12324550	Lingwu	Lingwu	靈武市|灵武市	CN	Ningxia	38.1019	106.3402	52863	Asia/Shanghai
 12324552	Ningdong	Ningdong		CN	Ningxia	38.1614	106.5850	48587	Asia/Shanghai
 12324553	Wangyuan	Wangyuan		CN	Ningxia	38.3841	106.2720	42022	Asia/Shanghai
 12324554	Minning	Minning		CN	Ningxia	38.2487	105.9707	24696	Asia/Shanghai
@@ -7420,35 +7420,35 @@
 12358504	Fubang	Fubang		CN	Yunnan	22.9042	99.8029	21828	Asia/Shanghai
 12358505	Huimin	Huimin		CN	Yunnan	22.2614	100.0829	17303	Asia/Shanghai
 12358507	Mujia	Mujia		CN	Yunnan	22.9910	99.6345	16180	Asia/Shanghai
-12358508	Nanling	Nanling		CN	Yunnan	22.7112	99.9956	24059	Asia/Shanghai
+12358508	Nanling	Nanling	南陵縣|南陵县	CN	Yunnan	22.7112	99.9956	24059	Asia/Shanghai
 12358509	Nuofu	Nuofu		CN	Yunnan	22.2200	99.6996	18529	Asia/Shanghai
 12358510	Nuozhadu	Nuozhadu		CN	Yunnan	22.5782	100.2692	29703	Asia/Shanghai
 12358511	Zhutang	Zhutang		CN	Yunnan	22.7152	99.8071	35766	Asia/Shanghai
 12358512	Menghuan	Menghuan	芒市	CN	Yunnan	24.4353	98.5837	99970	Asia/Shanghai
 12358513	Fengping	Fengping		CN	Yunnan	24.3973	98.5177	69586	Asia/Shanghai
 12358514	Nongzhang	Nongzhang		CN	Yunnan	24.6160	97.8822	45270	Asia/Shanghai
-12358515	Taiping	Taiping		CN	Yunnan	24.6612	97.8526	30032	Asia/Shanghai
-12358538	Beihai	Beihai		CN	Yunnan	25.0800	98.5775	22668	Asia/Shanghai
+12358515	Taiping	Taiping	太平區|太平区	CN	Yunnan	24.6612	97.8526	30032	Asia/Shanghai
+12358538	Beihai	Beihai	北海市	CN	Yunnan	25.0800	98.5775	22668	Asia/Shanghai
 12358539	Hehua	Hehua		CN	Yunnan	24.9702	98.3937	24814	Asia/Shanghai
 12358540	Mangbang	Mangbang		CN	Yunnan	24.9319	98.6701	39273	Asia/Shanghai
 12358541	Mazhan	Mazhan		CN	Yunnan	25.2114	98.4840	27373	Asia/Shanghai
-12358542	Mingguang	Mingguang		CN	Yunnan	25.4931	98.5415	40221	Asia/Shanghai
+12358542	Mingguang	Mingguang	明光市	CN	Yunnan	25.4931	98.5415	40221	Asia/Shanghai
 12358543	Puchuan	Puchuan		CN	Yunnan	24.7031	98.5701	27049	Asia/Shanghai
-12358564	Wuhe	Wuhe		CN	Yunnan	24.8591	98.6678	32858	Asia/Shanghai
+12358564	Wuhe	Wuhe	五河縣|五河县	CN	Yunnan	24.8591	98.6678	32858	Asia/Shanghai
 12358565	Xinhua	Xinhua		CN	Yunnan	24.7525	98.4830	16336	Asia/Shanghai
 12358566	Miaojie	Miaojie		CN	Yunnan	25.3123	100.2798	62540	Asia/Shanghai
 12358567	Yongjian	Yongjian		CN	Yunnan	25.4254	100.2124	53970	Asia/Shanghai
 12358568	Yousuo	Yousuo		CN	Yunnan	26.0253	100.0677	53233	Asia/Shanghai
 12358569	Sanchuan	Sanchuan		CN	Yunnan	26.7504	100.6589	56345	Asia/Shanghai
-12358570	Chenghai	Chenghai		CN	Yunnan	26.4617	100.6786	39766	Asia/Shanghai
+12358570	Chenghai	Chenghai	澄海區|澄海区	CN	Yunnan	26.4617	100.6786	39766	Asia/Shanghai
 12358571	Shunzhou	Shunzhou		CN	Yunnan	26.6212	100.5543	32074	Asia/Shanghai
 12358572	Jiuhe	Jiuhe		CN	Yunnan	26.7627	99.9918	23680	Asia/Shanghai
 12358573	Xinyingpan	Xinyingpan		CN	Yunnan	27.1676	100.9201	21008	Asia/Shanghai
 12358574	Shilongba	Shilongba		CN	Yunnan	26.5793	101.3632	20074	Asia/Shanghai
-12358575	Hongqiao	Hongqiao		CN	Yunnan	27.4298	100.7970	20060	Asia/Shanghai
+12358575	Hongqiao	Hongqiao	紅橋區|红桥区	CN	Yunnan	27.4298	100.7970	20060	Asia/Shanghai
 12358576	Wanzhou	Wanzhou	萬州區|万州区	CN	Chongqing	30.7645	108.3959	1545900	Asia/Shanghai
 12358614	Zhuyi	Zhuyi		CN	Chongqing	31.0254	109.3856	55627	Asia/Shanghai
-12358616	Yintai	Yintai		CN	Shaanxi	35.1152	109.0970	217509	Asia/Shanghai
+12358616	Yintai	Yintai	印臺區|印台区	CN	Shaanxi	35.1152	109.0970	217509	Asia/Shanghai
 12358632	Jifeng	Jifeng		CN	Gansu	33.6553	105.6579	16273	Asia/Shanghai
 12358707	Changdao	Changdao	長道|長道鎮|长道|长道镇	CN	Gansu	34.2049	105.3365	23940	Asia/Shanghai
 12358729	Liufeng	Liufeng	六峰|六峰鎮|六峰镇	CN	Gansu	34.7345	105.3861	36718	Asia/Shanghai
@@ -7518,9 +7518,9 @@
 12489815	Shihao	Shihao	石壕|石壕鎮|石壕镇	CN	Chongqing	28.5408	106.6807	43680	Asia/Shanghai
 12489817	Yongcheng	Yongcheng	永城|永城鎮|永城镇	CN	Chongqing	29.0213	106.8201	17634	Asia/Shanghai
 12489819	Zhuantang	Zhuantang	篆塘|篆塘鎮|篆塘镇	CN	Chongqing	28.8963	106.6684	21048	Asia/Shanghai
-12492660	Longling County	Longling County		CN	Yunnan	24.5866	98.6893	270000	Asia/Shanghai
-12492662	Mianzhu, Deyang, Sichuan	Mianzhu, Deyang, Sichuan		CN	Sichuan	31.3379	104.2206	510000	Asia/Shanghai
-12492669	Pingwu County	Pingwu County		CN	Sichuan	32.4073	104.5274	180000	Asia/Shanghai
+12492660	Longling County	Longling County	龍陵縣|龙陵县	CN	Yunnan	24.5866	98.6893	270000	Asia/Shanghai
+12492662	Mianzhu, Deyang, Sichuan	Mianzhu, Deyang, Sichuan	綿竹市|绵竹市	CN	Sichuan	31.3379	104.2206	510000	Asia/Shanghai
+12492669	Pingwu County	Pingwu County	平武縣|平武县	CN	Sichuan	32.4073	104.5274	180000	Asia/Shanghai
 12492805	Tianjia	Tianjia	田家|田家鎮|田家镇	CN	Chongqing	30.0896	105.8567	16368	Asia/Shanghai
 12493241	Changling	Changling	長嶺|长岭	CN	Chongqing	30.7684	108.4844	34962	Asia/Shanghai
 12495683	Weixinghu	Weixinghu	衛星湖|卫星湖	CN	Chongqing	29.2445	105.8800	38112	Asia/Shanghai
@@ -7528,7 +7528,7 @@
 12548253	Hulunbuir	Hulunbuir	呼倫貝爾|呼倫貝爾市|呼伦贝尔|呼伦贝尔市	CN	Inner Mongolia	49.2114	119.7558	349400	Asia/Shanghai
 13308593	Shajing Residential District	Shajing Residential District		CN	Guangdong	22.7318	113.8119	17093	Asia/Shanghai
 13308594	Shajing Town	Shajing Town		CN	Guangdong	22.7385	113.8076	67093	Asia/Shanghai
-13308620	Bao'an	Bao'an		CN	Guangdong	22.5521	113.8829	4476554	Asia/Shanghai
+13308620	Bao'an	Bao'an	寶安區|宝安区	CN	Guangdong	22.5521	113.8829	4476554	Asia/Shanghai
 13308625	Shenzhen City Centre	Shenzhen City Centre		CN	Guangdong	22.5359	114.0771	70826	Asia/Shanghai
 13308643	Lequn	Lequn		CN	Guangdong	22.5776	113.8739	39271	Asia/Shanghai
 13308659	Bao'an Centre	Bao'an Centre		CN	Guangdong	22.5795	113.9163	120170	Asia/Shanghai
@@ -7537,18 +7537,18 @@
 13308740	Shawei	Shawei		CN	Guangdong	22.5200	114.0338	32980	Asia/Shanghai
 13308748	Zhuzilin	Zhuzilin		CN	Guangdong	22.5381	114.0150	16800	Asia/Shanghai
 13308755	Wushipai	Wushipai		CN	Guangdong	22.5238	113.9097	18400	Asia/Shanghai
-13405906	Luohu District	Luohu District		CN	Guangdong	22.5472	114.1315	1143801	Asia/Shanghai
+13405906	Luohu District	Luohu District	羅湖區|罗湖区	CN	Guangdong	22.5472	114.1315	1143801	Asia/Shanghai
 13512502	Mengzi	Mengzi	蒙自市	CN	Yunnan	23.3678	103.3821	595100	Asia/Shanghai
 13512503	Lushui	Lushui	瀘水市|泸水市	CN	Yunnan	25.8232	98.8585	197000	Asia/Shanghai
 13512505	Lüliang	Lueliang	呂梁市|吕梁市	CN	Shanxi	37.5192	111.1444	3346500	Asia/Shanghai
 13512708	Nyingchi	Nyingchi	林芝	CN	Tibet	29.6488	94.3551	200000	Asia/Shanghai
 13527051	Lhünzhub	Lhuenzhub		CN	Tibet	29.8931	91.2617	50596	Asia/Shanghai
-13527052	Chéngguān Qū	Chengguan Qu		CN	Tibet	29.6384	91.0444	478275	Asia/Shanghai
+13527052	Chéngguān Qū	Chengguan Qu	城關區|城关区	CN	Tibet	29.6384	91.0444	478275	Asia/Shanghai
 13527308	Nossa Senhora de Fátima	Nossa Senhora de Fatima	花地瑪堂區	CN	Guangdong	22.2077	113.5483	126000	Asia/Macau
 13527315	Santo António	Santo Antonio	聖安多尼堂區|花王堂區	CN	Guangdong	22.2021	113.5439	129800	Asia/Macau
 13527316	São Lázaro	Sao Lazaro	望德堂區|望德堂区	CN	Guangdong	22.1999	113.5490	33100	Asia/Macau
 13527318	São Lourenço	Sao Lourenco	風順堂區|风顺堂区	CN	Guangdong	22.1885	113.5349	51700	Asia/Macau
-13535802	Yùmén	Yumen		CN	Gansu	40.2914	97.0454	15612	Asia/Shanghai
+13535802	Yùmén	Yumen	玉門市|玉门市	CN	Gansu	40.2914	97.0454	15612	Asia/Shanghai
 13561750	Huyanghe	Huyanghe	胡楊河|胡杨河	CN	Xinjiang	44.6984	84.8336	29891	Asia/Urumqi
 13561768	Tianducheng	Tianducheng	天都城	CN	Zhejiang	30.3887	120.2426	30000	Asia/Shanghai
 13608000	Jinshan	Jinshan	金山|金山區|金山区	CN	Shanghai	30.8356	121.2937	822776	Asia/Shanghai

@@ -285,12 +285,20 @@ tr.clickable:hover td { background: rgba(212,178,106,.05); }
 .spinner { width: 16px; height: 16px; border: 1.5px solid var(--line-2); border-top-color: var(--gold); border-radius: 50%; animation: spin 1s linear infinite; display: inline-block; vertical-align: middle; }
 @keyframes spin { to { transform: rotate(360deg); } }
 
+/* 列印／存成 PDF：A4、留白邊；把 App 為了「一屏」做的固定高度與捲動全部解除，內容才會自然分頁 */
+@page { size: A4; margin: 18mm 17mm 20mm; }
 @media print {
-  :root { --bg: #fff; --text: #1a1a1a; --text-2: #333; --muted: #666; --gold: #7a5c1e; --gold-2: #5a4210; --line: #ccc; --line-2: #999; }
-  body { background: #fff !important; color: #111; }
-  .no-print, nav.side { display: none !important; }
-  main { margin: 0 !important; overflow: visible !important; height: auto !important; }
+  :root { --bg: #fff; --text: #1a1a1a; --text-2: #333; --muted: #666; --gold: #7a5c1e; --gold-2: #5a4210; --gold-dim: #a88a4a; --line: #ccc; --line-2: #999; --top: 0px; }
+  html, body { height: auto !important; overflow: visible !important; background: #fff !important; color: #111; }
+  .shell { display: block !important; height: auto !important; overflow: visible !important; }
+  .drag, .toast, .no-print, nav.side { display: none !important; }
+  main { display: block !important; margin: 0 !important; overflow: visible !important; height: auto !important; position: static !important; }
   .card { background: #fff !important; border-color: #ddd; break-inside: avoid; }
-  .prose { color: #111; max-width: none; }
-  h1, h2, h3 { -webkit-text-stroke: 0; }
+  .prose { color: #111; max-width: none !important; }
+  h1, h2, h3 { -webkit-text-stroke: 0; break-after: avoid; }
+  h1 { font-size: 30px !important; }
+  p { orphans: 3; widows: 3; }
+  .motif, .advice, article { break-inside: avoid; }
+  section { break-inside: auto; }
+  a { color: inherit; }
 }

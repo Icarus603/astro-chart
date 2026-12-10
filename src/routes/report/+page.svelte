@@ -102,5 +102,5 @@
   .evidence { font-family: var(--sans); font-size: var(--fs-note); color: var(--muted); }
   .evidence-inline { font-family: var(--sans); font-size: var(--fs-note); color: var(--muted); margin-left: 6px; }
   .colophon { margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: var(--fs-note); }
-  @media print { .layout { display: block; padding: 0; } }
+  @media print { .layout { display: block !important; padding: 0 !important; max-width: none !important; margin: 0 !important; } section { margin-top: 28px; } }
 </style>
