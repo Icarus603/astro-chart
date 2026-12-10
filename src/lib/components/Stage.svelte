@@ -85,5 +85,15 @@
     position: relative; z-index: 2; margin-top: -100vh; padding-top: 56px;
     background: linear-gradient(180deg, rgba(7, 9, 15, 0) 0, var(--bg) 72px);
   }
+  /* 列印：捲動場景整個攤平成一般版面，星盤不旋轉、不縮小，內容接在它下面 */
+  @media print {
+    .stage { height: auto; }
+    .pin { position: static; height: auto; overflow: visible; }
+    .wheel, .head { transform: none !important; opacity: 1 !important; height: auto; }
+    .wheel { width: min(100%, 460px); }
+    .glow { display: none; }
+    .below { opacity: 1 !important; }
+    :global(.cover) { margin-top: 0; padding-top: 0; background: none; }
+  }
   .still ~ :global(.cover) { margin-top: 0; padding-top: 0; background: none; }
 </style>

@@ -9,6 +9,8 @@
   import Stage from "$lib/components/Stage.svelte";
   import Segmented from "$lib/components/Segmented.svelte";
   import PersonPicker from "$lib/components/PersonPicker.svelte";
+  import Icon from "$lib/components/Icon.svelte";
+  import { printDoc } from "$lib/print";
   import { fly } from "svelte/transition";
   import { cubicOut } from "svelte/easing";
   import { HOUSE_NAMES } from "$lib/labels";
@@ -67,7 +69,10 @@
               {#if loading}<span class="spinner"></span>{/if}
             </div>
           </div>
-          <Segmented bind:value={tab} options={[["synastry", "比較盤"], ["composite", "組合中點盤"], ["davison", "時空中點盤"]]} />
+          <div class="actions no-print">
+            <Segmented bind:value={tab} options={[["synastry", "比較盤"], ["composite", "組合中點盤"], ["davison", "時空中點盤"]]} />
+            <button class="ghost" disabled={!data} onclick={() => printDoc()}><Icon name="export" size={16} />存成 PDF</button>
+          </div>
         </header>
         {#if error}<p class="err">{error}</p>{/if}
       {/snippet}
@@ -156,6 +161,7 @@
 <style>
   .wide { max-width: 1240px; margin: 0 auto; }
   .head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; margin-bottom: 8px; }
+  .actions { display: flex; align-items: center; gap: 12px; }
   .pair { display: flex; align-items: center; gap: 12px; margin-top: 14px; }
   .and { font-family: var(--display); font-size: 22px; color: var(--gold-dim); }
   .err { color: var(--danger); font-size: var(--fs-small); }
