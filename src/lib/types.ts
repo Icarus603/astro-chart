@@ -13,6 +13,8 @@ export interface BirthInput {
   tz?: string | null;
   offsetMinutes?: number | null;
   lmt?: boolean;
+  /** 1582-10-15 以前的日期：true 表示輸入的是推算格里曆；省略或 false 依儒略曆 */
+  gregorian?: boolean;
 }
 
 export interface AspectSetting {

@@ -827,7 +827,7 @@ mod tests {
         // J2000.0 太陽約在摩羯 10°（黃經 280.37）
         let input = BirthInput {
             year: 2000, month: 1, day: 1, hour: 12, minute: 0, second: 0, time_precision: "exact".into(),
-            lat: 51.4779, lon: 0.0, tz: Some("UTC".into()), offset_minutes: None, lmt: false,
+            lat: 51.4779, lon: 0.0, tz: Some("UTC".into()), offset_minutes: None, lmt: false, gregorian: false,
         };
         let c = compute(&input, &ChartSettings::default()).unwrap();
         let sun = c.body("sun").unwrap();
@@ -849,7 +849,7 @@ mod tests {
         init();
         let input = BirthInput {
             year: 1990, month: 5, day: 5, hour: 0, minute: 0, second: 0, time_precision: "unknown".into(),
-            lat: 25.0, lon: 121.5, tz: Some("Asia/Taipei".into()), offset_minutes: None, lmt: false,
+            lat: 25.0, lon: 121.5, tz: Some("Asia/Taipei".into()), offset_minutes: None, lmt: false, gregorian: false,
         };
         let c = compute(&input, &ChartSettings::default()).unwrap();
         assert!(!c.time_known);

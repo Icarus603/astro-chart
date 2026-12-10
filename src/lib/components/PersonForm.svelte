@@ -21,6 +21,8 @@
   let p = $state<Person>(person ? snap(person) : blank());
   let dateStr = $state(`${String(p.birth.year).padStart(4, "0")}-${String(p.birth.month).padStart(2, "0")}-${String(p.birth.day).padStart(2, "0")}`);
   let timeStr = $state(`${String(p.birth.hour).padStart(2, "0")}:${String(p.birth.minute).padStart(2, "0")}`);
+  // 1582-10-15 以前，各資料來源用的曆法不一致，需要讓使用者選
+  const beforeReform = $derived(!!dateStr && dateStr < "1582-10-15");
   let tzMode = $state<"auto" | "manual" | "lmt">(p.birth.offsetMinutes != null ? "manual" : p.birth.lmt ? "lmt" : "auto");
   let manualOffset = $state(p.birth.offsetMinutes != null ? p.birth.offsetMinutes / 60 : 8);
   let tagText = $state(p.tags.join("、"));
@@ -87,7 +89,16 @@
   </div>
 
   <div class="grid3">
-    <label class="field">出生日期<input type="date" bind:value={dateStr} min="0100-01-01" max="2399-12-31" /></label>
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <label class="field">出生日期<input type="date" bind:value={dateStr} min="0100-01-01" max="2399-12-31" /></label>
+      {#if beforeReform}
+        <div class="row small" style="gap:6px;flex-wrap:wrap">
+          <span class="dim">曆法</span>
+          <button type="button" class="chip" class:on={!p.birth.gregorian} onclick={() => (p.birth.gregorian = false)}>儒略曆（歷史文獻）</button>
+          <button type="button" class="chip" class:on={!!p.birth.gregorian} onclick={() => (p.birth.gregorian = true)}>格里曆（推算）</button>
+        </div>
+      {/if}
+    </div>
     <label class="field">出生時間<input type="time" bind:value={timeStr} disabled={p.birth.timePrecision === "unknown"} /></label>
     <label class="field">時間精確度
       <select bind:value={p.birth.timePrecision}>

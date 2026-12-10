@@ -29,6 +29,9 @@ pub struct BirthInput {
     /// 使用地方平時（依經度）
     #[serde(default)]
     pub lmt: bool,
+    /// 1582-10-15 以前的日期：true 表示輸入的是推算格里曆；預設 false，依儒略曆解讀
+    #[serde(default)]
+    pub gregorian: bool,
 }
 
 fn default_precision() -> String {
@@ -52,17 +55,37 @@ pub struct TimeResolution {
     pub warnings: Vec<String>,
 }
 
+/// 1582-10-15 以前的日期按儒略曆解讀（歷史文獻與占星軟體的通行寫法），換算成其餘計算使用的格里曆。
+/// 例：宋徽宗生於儒略曆 1082-11-02，對應格里曆 1082-11-08。
+pub fn calendar_date(year: i32, month: u32, day: u32) -> (i32, u32, u32) {
+    calendar_date_in(year, month, day, false)
+}
+
+pub fn calendar_date_in(year: i32, month: u32, day: u32, gregorian: bool) -> (i32, u32, u32) {
+    if gregorian || (year, month, day) >= (1582, 10, 15) {
+        return (year, month, day);
+    }
+    let (y, m) = if month <= 2 { (year - 1, month as i32 + 12) } else { (year, month as i32) };
+    let jdn = (365.25 * (y as f64 + 4716.0)).floor() + (30.6001 * (m as f64 + 1.0)).floor() + day as f64 - 1524.0;
+    let (gy, gm, gd, _) = swe::revjul(jdn);
+    (gy, gm, gd)
+}
+
 pub fn resolve(input: &BirthInput) -> Result<TimeResolution, String> {
+    let (cy, cm, cd) = calendar_date_in(input.year, input.month, input.day, input.gregorian);
     let (h, mi, se) = if input.time_known() { (input.hour, input.minute, input.second) } else { (12, 0, 0) };
-    let date = NaiveDate::from_ymd_opt(input.year, input.month, input.day).ok_or("日期無效")?;
+    let date = NaiveDate::from_ymd_opt(cy, cm, cd).ok_or("日期無效")?;
     let local = date.and_hms_opt(h, mi, se).ok_or("時間無效")?;
     let mut warnings = vec![];
     if !input.time_known() {
         warnings.push("出生時間未知：以當地正午計算，上升、宮位與月亮度數僅供參考".into());
     }
 
+    if (cy, cm, cd) != (input.year, input.month, input.day) {
+        warnings.push(format!("依儒略曆解讀：儒略曆 {}-{:02}-{:02} = 格里曆 {}-{:02}-{:02}。若資料來源給的已經是格里曆，請把「曆法」改成格里曆。", input.year, input.month, input.day, cy, cm, cd));
+    }
     if input.year < 1800 {
-        warnings.push("1800 年以前沒有內附的精密星曆，改用內建的低精度星曆（行星約 1 角秒、月亮約 3 角秒），星座與相位仍然可用。1582 年以前請以推算公曆輸入日期。".into());
+        warnings.push("1800 年以前沒有內附的精密星曆，改用內建的低精度星曆（行星約 1 角秒、月亮約 3 角秒），星座與相位仍然可用。".into());
     }
     let (offset_min, dst, source) = if let Some(off) = input.offset_minutes {
         (off as f64, false, "manual".to_string())
@@ -133,7 +156,7 @@ mod tests {
     fn input(y: i32, m: u32, d: u32, h: u32, tz: &str) -> BirthInput {
         BirthInput {
             year: y, month: m, day: d, hour: h, minute: 0, second: 0, time_precision: "exact".into(),
-            lat: 0.0, lon: 0.0, tz: Some(tz.into()), offset_minutes: None, lmt: false,
+            lat: 0.0, lon: 0.0, tz: Some(tz.into()), offset_minutes: None, lmt: false, gregorian: false,
         }
     }
 

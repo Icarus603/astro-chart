@@ -7,7 +7,7 @@ fn init() {
 fn birth(y: i32, m: u32, d: u32, h: u32, mi: u32) -> BirthInput {
     BirthInput {
         year: y, month: m, day: d, hour: h, minute: mi, second: 0, time_precision: "exact".into(),
-        lat: 25.0531, lon: 121.5264, tz: Some("Asia/Taipei".into()), offset_minutes: None, lmt: false,
+        lat: 25.0531, lon: 121.5264, tz: Some("Asia/Taipei".into()), offset_minutes: None, lmt: false, gregorian: false,
     }
 }
 
@@ -84,4 +84,25 @@ fn ancient_date_before_ephemeris_range() {
     // 11 月初太陽應在天蠍座（黃經 210–240）；公曆 11 月 2 日對應的回歸黃經約 220°
     let sun = c.bodies.iter().find(|x| x.key == "sun").unwrap();
     assert!(sun.lon > 210.0 && sun.lon < 240.0, "sun lon {}", sun.lon);
+}
+
+#[test]
+fn julian_dates_before_1582_are_converted() {
+    // 宋徽宗：儒略曆 1082-11-02（元豐五年十月初十），對應格里曆 1082-11-08
+    assert_eq!(astro_chart_lib::time::calendar_date(1082, 11, 2), (1082, 11, 8));
+    assert_eq!(astro_chart_lib::time::calendar_date(1582, 10, 4), (1582, 10, 14));
+    assert_eq!(astro_chart_lib::time::calendar_date(1582, 10, 15), (1582, 10, 15));
+    assert_eq!(astro_chart_lib::time::calendar_date(1925, 1, 14), (1925, 1, 14));
+    init();
+    let s = chart::ChartSettings::default();
+    let mut b = birth(1082, 11, 2, 12, 0);
+    b.time_precision = "unknown".into();
+    b.lat = 34.797;
+    b.lon = 114.307;
+    b.tz = None;
+    b.lmt = true;
+    let c = chart::compute(&b, &s).unwrap();
+    let sun = c.bodies.iter().find(|x| x.key == "sun").unwrap().lon;
+    // 格里曆 11 月 8 日的太陽應比 11 月 2 日大約多走 6°
+    assert!(sun > 225.0 && sun < 232.0, "sun lon {sun}");
 }

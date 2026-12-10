@@ -425,7 +425,7 @@ mod tests {
         swe::init(concat!(env!("CARGO_MANIFEST_DIR"), "/resources/ephe"));
         let input = BirthInput {
             year: 1990, month: 6, day: 15, hour: 14, minute: 30, second: 0, time_precision: "exact".into(),
-            lat: 25.05, lon: 121.53, tz: Some("Asia/Taipei".into()), offset_minutes: None, lmt: false,
+            lat: 25.05, lon: 121.53, tz: Some("Asia/Taipei".into()), offset_minutes: None, lmt: false, gregorian: false,
         };
         chart::compute(&input, &ChartSettings::default()).unwrap()
     }
